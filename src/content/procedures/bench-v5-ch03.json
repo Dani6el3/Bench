@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v5-ch03",
+  "departmentId": "microbiology",
+  "benchId": "parasitology",
+  "title": "Stool microscopy",
+  "subtitle": "Volume 5 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Stool microscopy",
+    "Parasitology and Medical Mycology"
+  ],
+  "sources": [
+    {
+      "id": "v5-p1",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen diagnostic procedures. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html"
+    },
+    {
+      "id": "v5-p2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen microscopic examination. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html"
+    },
+    {
+      "id": "v5-p3",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Malaria. https://www.cdc.gov/dpdx/malaria/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+    },
+    {
+      "id": "v5-p4",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen collection. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "v5-p5",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen processing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "v5-p6",
+      "title": "[STD] WHO Essential Diagnostics List. Fungal microscopy by KOH preparation. https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "3.1 Fresh wet mounts",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Obtain stool free from urine, soil and water contamination. Examine fresh material promptly if motility is required; CDC specifies examination within about 30 minutes for liquid stool and one hour for soft stool after passage. Preserved specimens follow their own procedures. [P4]",
+          "sourceIds": [
+            "v5-p4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Inspect and record consistency, blood, mucus and visible worms/segments.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Make a thin saline mount from representative material, including mucus when relevant; add a coverslip without excessive thickness.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Prepare a separate iodine mount if indicated. Iodine improves internal detail but destroys motility; do not assess motility on it.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Scan systematically at low power, then examine suspicious structures at higher power. Measure structures with calibrated equipment where morphology requires size.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Describe identified cysts, trophozoites, eggs, larvae and other relevant findings using the validated terminology. Seek a second reader for doubtful or significant positives.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Saline mounts help assess motility and eggs/larvae; they are less sensitive than appropriate concentration and staining for many low-burden infections. Vegetable cells, pollen, fibres, air bubbles and fat globules can resemble parasites. A single negative specimen may not exclude intermittently shed organisms. Additional specimens and assays should be requested according to the diagnostic pathway, not a universal fixed number for every patient.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "3.2 Concentration and permanent stains",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sedimentation concentrates many eggs, larvae and cysts into a pellet; flotation can recover selected forms but has method-specific losses and distortion. For formalin–ethyl acetate or another approved concentration method, use the specified specimen/preservative ratio, filtration, solvent volume and centrifugation expressed as RCF. Process in suitable containment with chemical safety controls. Separate layers carefully and examine the sediment using the prescribed mounts. Do not use a concentrated fixed specimen for a motility result.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trichrome or iron haematoxylin methods improve protozoal morphology but require suitable fixation and stain controls. Modified acid-fast or other target-specific methods can help detect intestinal coccidia; morphology and staining variability require validated identification criteria. Record the method and stain rather than reporting every bright object as an oocyst. Cryptosporidium antigen or molecular methods may be appropriate; Cyclospora and Cystoisospora need explicit inclusion in the investigation when suspected. [P5]",
+          "sourceIds": [
+            "v5-p5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "3.3 Identification limits and egg counts",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Differentiate eggs by size, shell, operculum, plugs, spine and contents. Ancylostoma/Necator eggs generally cannot be reliably separated by routine egg morphology; report hookworm eggs at the supported level. Taenia eggs do not reliably distinguish T. solium from T. saginata. Entamoeba histolytica and related nonpathogenic species require methods that support species distinction; do not assign invasive amoebiasis from an ambiguous cyst.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Kato–Katz or other calibrated egg-count methods estimate eggs per gram using the template's measured stool mass and multiplication factor. Example: 24 eggs in a validated 41.7 mg template corresponds to approximately 576 eggs/g using a factor of 24. Use the supplied template's actual factor, species-specific reading window and method limitations; this example is not a universal count conversion. Record the preparation and count, not only an intensity category.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

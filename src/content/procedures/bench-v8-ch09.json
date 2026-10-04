@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v8-ch09",
+  "departmentId": "immunology",
+  "benchId": "serology",
+  "title": "Cases competency and local settings",
+  "subtitle": "Volume 8 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Cases competency and local settings",
+    "Immunology and Serology"
+  ],
+  "sources": [
+    {
+      "id": "v8-i1",
+      "title": "[STD] WHO. Preventing HIV misdiagnosis, 2024. https://www.who.int/publications/i/item/9789240092136",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240092136"
+    },
+    {
+      "id": "v8-i2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Clinical testing and diagnosis for hepatitis B. https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html"
+    },
+    {
+      "id": "v8-i3",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Clinical screening and diagnosis for hepatitis C. https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
+    },
+    {
+      "id": "v8-i4",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Laboratory recommendations for syphilis testing, 2024. https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Cases competency and local settings",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Case 1: one HIV rapid test is reactive. Treat it as the stage-specific result and complete the authorised algorithm. A single strip is not a final diagnosis.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 2: anti-HCV is reactive and RNA is not detected. Report both findings and the no-current-viraemia interpretation with relevant limitations; do not call active hepatitis C from antibody alone.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 3: RPR falls from 1:64 to 1:16 using the same method. This is a fourfold fall. Clinical interpretation belongs to the treatment follow-up pathway.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 4: an ANA is positive in a person without supporting clinical features. Report the validated laboratory findings; avoid independently diagnosing systemic autoimmune disease.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Competency includes an ELISA plate map and valid run, a rapid-test read with invalid examples, serial dilution and endpoint interpretation, an HIV algorithm exercise, HBV/HCV pattern interpretation, discordant-result investigation and confidential reporting. Review errors involving specimen identity, controls, windows and unsupported diagnostic statements.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Configure each assay's specimen/stability, IFU/version, dilution, volumes, timing, reader settings, calibration/cutoff, controls, equivocal zone, interference, target list, algorithm/reflex sequence, reporting text and referral contacts. Document the national infection-testing algorithm separately from the device IFU. Advanced immune function, transplant immunology and allergy component testing require specialist modules and approved methods.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Sources",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[I1] WHO. Preventing HIV misdiagnosis, 2024. https://www.who.int/publications/i/item/9789240092136",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[I2] CDC. Clinical testing and diagnosis for hepatitis B. https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[I3] CDC. Clinical screening and diagnosis for hepatitis C. https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[I4] CDC. Laboratory recommendations for syphilis testing, 2024. https://www.cdc.gov/mmwr/volumes/73/rr/rr7301a1.htm",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reviewed 2 October 2026. Current national algorithms and method-specific instructions must be checked before clinical use.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

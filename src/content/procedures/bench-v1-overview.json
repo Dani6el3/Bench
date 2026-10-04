@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v1-overview",
+  "departmentId": "phlebotomy",
+  "benchId": "collection",
+  "title": "Phlebotomy and Specimen Management · introduction & local checklist",
+  "subtitle": "Volume 1 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Phlebotomy and Specimen Management · introduction & local checklist",
+    "Phlebotomy and Specimen Management"
+  ],
+  "sources": [
+    {
+      "id": "source-01",
+      "title": "[STD] World Health Organization. WHO guidelines on drawing blood best practices in phlebotomy. Geneva: WHO; 2010. Foundational collection and safety guidance. https://www.who.int/publications/i/item/9789241599221",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241599221"
+    },
+    {
+      "id": "source-02",
+      "title": "[STD] World Health Organization. Laboratory quality management system handbook. Geneva: WHO; 2011. Quality systems, specimen management and document control. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "source-03",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Clinical safety hand hygiene for healthcare workers. Hand hygiene and glove use. https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+    },
+    {
+      "id": "source-04",
+      "title": "[STD] World Health Organization. Guidelines for HIV post exposure prophylaxis. Geneva: WHO; 2024. ISBN 9789240095137. Timely clinical assessment and PEP initiation. https://www.who.int/publications/i/item/9789240095137",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240095137"
+    },
+    {
+      "id": "source-05",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Responding to HBV exposures in health care settings. Vaccination, immunity and exposure management. https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html"
+    },
+    {
+      "id": "source-06",
+      "title": "[SOURCE TIER UNCONFIRMED] Moorman AC, de Perio MA, Goldschmidt R, et al. Testing and clinical management of health care personnel potentially exposed to hepatitis C virus CDC guidance United States 2020. MMWR Recomm Rep. 2020;69(6):1–8. doi:10.15585/mmwr.rr6906a1. https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm"
+    },
+    {
+      "id": "source-07",
+      "title": "[SOURCE TIER UNCONFIRMED] Oxford University Hospitals. Tips for blood collection. Identification, collection technique, citrate dead space and bedside labelling. https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/"
+    },
+    {
+      "id": "source-08",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal United Hospitals Bath. Adult phlebotomy quick reference. Examples of locally specified additives and test allocation. https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp"
+    },
+    {
+      "id": "source-09",
+      "title": "[SOURCE TIER UNCONFIRMED] Mayo Clinic Laboratories. Glucose Random Serum GLURA. Specimen handling and continued glycolysis after collection. This catalogue applies to its own method and must not be used as a universal stability table. https://www.mayocliniclabs.com/test-catalog/Overview/89115",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/89115"
+    },
+    {
+      "id": "source-10",
+      "title": "[SOURCE TIER UNCONFIRMED] Simundic AM, Bölenius K, Cadamuro J, et al. Joint EFLM COLABIOCLI recommendation for venous blood sampling. Clin Chem Lab Med. 2018;56(12):2015–2038. doi:10.1515/cclm-2018-0602. https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf"
+    },
+    {
+      "id": "source-11",
+      "title": "[SOURCE TIER UNCONFIRMED] University of Florida Health Pathology Laboratories. Blood collection procedure capillary. Site selection, suitability and capillary collection. https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/"
+    },
+    {
+      "id": "source-12",
+      "title": "[SOURCE TIER UNCONFIRMED] Krleza JL, Dorotic A, Grzunov A, Maradin M. Capillary blood sampling national recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine. Biochem Med. 2015;25(3):335–358. doi:10.11613/BM.2015.034. https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/"
+    },
+    {
+      "id": "source-13",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Prevent adult blood culture contamination and Collect adult blood culture sets. Updated 31 March 2026. Volume, contamination and collection quality monitoring. https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html and https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html"
+    },
+    {
+      "id": "source-14",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen collection. Container and contamination prevention. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "source-15",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen processing. Fresh parasitology examination timing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "source-16",
+      "title": "[SOURCE TIER UNCONFIRMED] Ercan S, Ramadan B, Gerenli O. Order of draw of blood samples affect potassium results without K EDTA contamination during routine workflow. Biochem Med. 2021;31(2):020704. doi:10.11613/BM.2021.020704. https://pubmed.ncbi.nlm.nih.gov/33927554/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33927554/"
+    },
+    {
+      "id": "source-17",
+      "title": "[SOURCE TIER UNCONFIRMED] University Hospitals Sussex. Specimens requests reports. Local identification and acceptance policy examples. https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports"
+    },
+    {
+      "id": "source-18",
+      "title": "[SOURCE TIER UNCONFIRMED] Gloucestershire Hospitals. Clotting screen. High haematocrit and modified citrate collection advice. https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Volume introduction",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Bench Manual of Medical Laboratory Practice",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Volume 1 Phlebotomy and Specimen Management",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Prepared for Daniel James and the Bench project. Educational manuscript version 1.0. Prepared 2 October 2026. Status: editorial draft for specialist and institutional review before clinical adoption.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "This volume teaches how to obtain a specimen that represents the patient, preserve its suitability for testing, and document its journey through the laboratory. It is intended for students beginning clinical posting, candidates preparing for professional examinations, interns, and practising medical laboratory scientists. It provides a common educational foundation with practical workflows. Each institution must pair it with its approved standard operating procedures, current test directory, device instructions, and staff authorisation requirements.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The supplied ten week logbook establishes the rotation sequence and familiar bench activities. It is a starting record of exposure, rather than evidence of independent competence. The procedures, cases, forms, and app structure below expand that record into a teaching manual. Volumes 2 to 9 provide core test workflows and interpretation within the individual departments.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "How to use this volume",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Start with Chapters 1 to 5 before performing a collection. Read the relevant procedure chapter before supervised practice. Use Chapters 12 to 15 to make decisions about specimen quality and investigate errors. Use Chapter 16 for examination preparation and Chapter 17 for observed competency assessment. Chapter 18 contains reusable forms and Chapter 19 explains how to represent the material in Bench.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Procedure descriptions identify the purpose, principle, preparation, sequence, acceptance criteria, and escalation points. Numerical settings described as local must be obtained from a validated local document; a blank local setting is not permission to improvise. Completing an app lesson does not confer authority to collect specimens or release patient results.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Reader",
+            "Main learning task",
+            "Evidence of progress"
+          ],
+          "rows": [
+            [
+              "New posting student",
+              "Identify the patient, select the specimen, explain each step and recognise unsafe conditions",
+              "Observation, simulation and supervised collection with feedback"
+            ],
+            [
+              "Professional exam candidate",
+              "Connect specimen choice and collection errors to the test principle and result",
+              "Worked cases, calculations and oral explanations"
+            ],
+            [
+              "Intern",
+              "Manage routine collections and handovers within authorised supervision",
+              "Direct observation, documented error management and sign off"
+            ],
+            [
+              "Scientist",
+              "Assess exceptions, investigate trends and maintain local procedures",
+              "Audits, competency reassessment and corrective action records"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Contents",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Manual architecture and department roadmap",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Laboratory foundations and professional responsibility",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Safety and occupational exposure",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Patient identification and preparation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Specimen types and collection containers",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6. Routine adult venepuncture",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7. Difficult collections and special populations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8. Capillary blood sampling",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9. Blood culture collection",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "10. Timed and special blood specimens",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "11. Collection of other common specimens",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "12. Reception and specimen acceptance",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "13. Processing storage and transport",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "14. Preanalytical errors and troubleshooting",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "15. Quality management and bench calculations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "16. Examination practice and clinical cases",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "17. Competency assessment and posting progression",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "18. Reusable documentation and local configuration",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "19. Bench app content model and publication workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "20. Glossary sources and editorial corrections",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "UITH department configuration",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: bench available at uith]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: location or room]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: supervisor name and designation]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: staff authorised to release results]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: equipment inventory]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: waste handling and disposal]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: emergency contacts]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: controlled sop index reference]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: eqa or proficiency scheme]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: tube types brands and additives stocked]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: order of draw used locally]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: rejection criteria]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: exposure pathway and contacts]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: blood culture bottle brand and fill volumes]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: patient identification requirements]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

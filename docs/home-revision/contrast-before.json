@@ -1,0 +1,451 @@
+{
+  "failures": [],
+  "minimum": 3.44,
+  "results": [
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Skip to content"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 3,
+      "text": "bench"
+    },
+    {
+      "pass": true,
+      "ratio": 3.44,
+      "required": 3,
+      "text": "."
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "LABORATORY COMPANION"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "UITH ILORIN"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "2026"
+    },
+    {
+      "pass": true,
+      "ratio": 10.76,
+      "required": 4.5,
+      "text": "Home"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Benches"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Search"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Study"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Me"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "DEPARTMENTS"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Phlebotomy"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Microbiology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Chemical Pathology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Histopathology"
+    },
+    {
+      "pass": true,
+      "ratio": 10.76,
+      "required": 4.5,
+      "text": "DJ"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Daniel James"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "MLS student · University of Ilorin"
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "Your laboratory, at hand."
+    },
+    {
+      "pass": true,
+      "ratio": 10.76,
+      "required": 4.5,
+      "text": "Offline ready"
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "UITH ILORIN / SIWES FIELD MANUAL"
+    },
+    {
+      "pass": true,
+      "ratio": 11.34,
+      "required": 3,
+      "text": "Ready for your"
+    },
+    {
+      "pass": true,
+      "ratio": 4.56,
+      "required": 3,
+      "text": "next bench."
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "Less searching. More understanding. Practical knowledge, right where you need it."
+    },
+    {
+      "pass": true,
+      "ratio": 6.6,
+      "required": 4.5,
+      "text": "YOUR POSTING"
+    },
+    {
+      "pass": true,
+      "ratio": 7.1,
+      "required": 4.5,
+      "text": "2026 EDITION"
+    },
+    {
+      "pass": true,
+      "ratio": 9.6,
+      "required": 3,
+      "text": "Make this your bench."
+    },
+    {
+      "pass": true,
+      "ratio": 7.07,
+      "required": 4.5,
+      "text": "Pin your current bench for a faster start to every shift."
+    },
+    {
+      "pass": true,
+      "ratio": 9.64,
+      "required": 4.5,
+      "text": "Choose a bench"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "PICK UP WHERE YOU LEFT OFF"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Crossmatch"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Results / interpretation"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Continue reading"
+    },
+    {
+      "pass": true,
+      "ratio": 11.34,
+      "required": 4.5,
+      "text": "Find your department"
+    },
+    {
+      "pass": true,
+      "ratio": 11.34,
+      "required": 4.5,
+      "text": "View all"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "0 1"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Phlebotomy"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "1 bench · 0 manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "0 2"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "2 benches · 1 manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "0 3"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Medical Microbiology & Parasitology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "2 benches · 1 manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "0 4"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Chemical Pathology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "1 bench · 0 manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "0 5"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Histopathology"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "1 bench · 0 manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 11.34,
+      "required": 4.5,
+      "text": "At your fingertips"
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "LOCAL REFERENCE TOOLS"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Dilution calculator"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "C₁V₁ = C₂V₂ · arithmetic only"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Gram-stain guide"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "GNB · GPB · GNC · GPC"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Compatibility checks"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Interpretation & control validity"
+    },
+    {
+      "pass": true,
+      "ratio": 11.34,
+      "required": 4.5,
+      "text": "Your manual library"
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "2 educational manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Crossmatch"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Tube method · IS / 37°C / AHG"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "7 steps"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Educational · local review needed"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Microbiology"
+    },
+    {
+      "pass": true,
+      "ratio": 12.32,
+      "required": 4.5,
+      "text": "Urine MCS"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Microscopy · Culture · Sensitivity"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "8 steps"
+    },
+    {
+      "pass": true,
+      "ratio": 6.09,
+      "required": 4.5,
+      "text": "Educational · local review needed"
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "Made for learning at the bench."
+    },
+    {
+      "pass": true,
+      "ratio": 5.6,
+      "required": 4.5,
+      "text": "Daniel James · UITH Ilorin · 2026"
+    }
+  ],
+  "tested": 74
+}

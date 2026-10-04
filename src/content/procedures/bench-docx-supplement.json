@@ -1,0 +1,1380 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-docx-supplement",
+  "departmentId": "molecular-systems",
+  "benchId": "lab-systems",
+  "title": "Word manual · additional notes & assessment forms",
+  "subtitle": "Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Word manual · additional notes & assessment forms",
+    ""
+  ],
+  "sources": [
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Additional passages 1",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bench Complete Medical Laboratory Manual",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volumes 1 to 9",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Prepared for Daniel James and the Bench project. Educational edition 1.0 • 2 October 2026. About 31,000 words of core bench education for posting students, professional examination candidates, interns and scientists.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "This manual expands the supplied posting logbook into nine department volumes, connecting specimen selection and procedures with quality control, calculations, interpretation, troubleshooting and supervised competence. Begin with the foundations in Volume 1, then use the department relevant to your posting or examination.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The series provides a common teaching foundation across institutions. An operational method requires the laboratory's approved SOP, current reagent or instrument instructions, verified settings, local clinical algorithms and authorised staff. Specialist and institutional review are required before clinical adoption. Advanced and high-risk investigations are mapped to appropriate specialist pathways; this edition does not contain every possible laboratory assay.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "How to study and use the manual",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "For each bench, explain the principle and specimen first; observe and record raw data; perform supervised work with valid controls; then practise calculations, cases and error investigation. The department's competence criteria determine what you must demonstrate. Lesson completion records learning, while the institution separately grants clinical authorisation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Department contents",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 2  Haematology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 3  Blood Transfusion Science",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 4  Medical Microbiology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 5  Parasitology and Medical Mycology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Additional passages 2",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Volume 6  Histopathology and Cytology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 7  Chemical Pathology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 8  Immunology and Serology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 9  Molecular Diagnostics and Laboratory Systems",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The companion package contains individual Word volumes, editable manuscripts, structured JSON for the app, a method configuration worksheet and an integration guide. Sources appear within each department. Historical sources are identified; numerical clinical settings are not inferred from them.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Volume",
+            "Department",
+            "Core bench coverage"
+          ],
+          "rows": [
+            [
+              "1",
+              "Phlebotomy and specimen management",
+              "Patient preparation, collection, reception, processing, transport and specimen quality"
+            ],
+            [
+              "2",
+              "Haematology",
+              "Full blood count, films, differential count, reticulocytes, PCV, ESR, haemoglobin investigations and coagulation"
+            ],
+            [
+              "3",
+              "Blood transfusion science",
+              "ABO and RhD, antibody screening, compatibility testing, components, storage, issue and reaction investigation"
+            ],
+            [
+              "4",
+              "Medical microbiology",
+              "Media, microscopy, specimen processing, culture, organism identification, susceptibility testing and molecular methods"
+            ],
+            [
+              "5",
+              "Parasitology and medical mycology",
+              "Blood and stool parasites, concentration methods, identification, fungal microscopy and culture"
+            ],
+            [
+              "6",
+              "Histopathology and cytology",
+              "Reception, fixation, processing, embedding, sectioning, stains, cytology preparation, adequacy and reporting pathways"
+            ],
+            [
+              "7",
+              "Chemical pathology",
+              "Glucose, renal and liver panels, lipids, proteins, electrolytes, blood gases, endocrine tests, cardiac markers and special chemistry"
+            ],
+            [
+              "8",
+              "Immunology and serology",
+              "Antigen antibody reactions, immunoassays, infection serology, autoimmunity, complement and protein investigations"
+            ],
+            [
+              "9",
+              "Molecular diagnostics and laboratory systems",
+              "Extraction, amplification, contamination control, validation, equipment, quality systems and laboratory information management"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 2 Haematology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 3 Blood Transfusion Science",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Learning outcomes and daily preparation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Patient and sample identification",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Principle and expected reactions",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 2 Tube or column workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Additional passages 3",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2 3 Discrepancy investigation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 1 Screen workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 Identification reasoning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 DAT",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 2 IAT",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 1 Workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 2 ABO compatibility teaching table",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 3 Special circumstances",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8 1 Immediate laboratory response",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 1 Cases with reasoning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 2 Competency evidence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 3 Local configuration sheet",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Additional passages 4",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Volume 4 Medical Microbiology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Safety and readiness",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Specimen decision",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Gram stain workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 2 Wet preparations and acid fast microscopy",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 1 Media purposes",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 QC and colony reading",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 Workflow and calculation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 1 Blood culture pathway",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 2 CSF and other sterile fluids",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6 1 Respiratory specimens",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6 2 Stool investigation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "Additional passages 5",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "6 3 Swabs aspirates and tissues",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 1 Conventional tests",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 2 Automated and mass spectrometry systems",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8 1 Standardised disk diffusion",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "8 2 MIC and problem results",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 1 Reporting discipline",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 2 Cases and assessment",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 5 Parasitology and Medical Mycology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Thick and thin blood films",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 2 Density calculations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 3 Recognition and reporting",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 4 Malaria rapid diagnostic tests",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Additional passages 6",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "3 1 Fresh wet mounts",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 Concentration and permanent stains",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 3 Identification limits and egg counts",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 Urine schistosomiasis",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 2 Microfilariae and tissue parasites",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 3 Enterobius and Strongyloides",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 1 KOH preparation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 2 Yeast and cryptococcal investigations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 6 Histopathology and Cytology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Bench readiness",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Allocation before fixation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Fixation principle",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Additional passages 7",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "2 2 Gross bench sequence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 3 Decalcification",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 1 Processing sequence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 Embedding workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 Routine paraffin sections",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 2 Troubleshooting table",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 3 Frozen sections",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 1 H and E principle and workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 2 Common special stains",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 1 Collection and preparation choices",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 2 Papanicolaou and Romanowsky stains",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 3 FNA and rapid assessment",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Additional passages 8",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Volume 7 Chemical Pathology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Daily sequence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Measurement principles",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Workable generic bench card",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 2 QC calculations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 1 Glucose methods and specimens",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 HbA1c",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 Urea and creatinine",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 2 eGFR and urine albumin",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 3 Creatinine clearance and timed urine",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 1 Electrolytes",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5 2 Blood gases and lactate",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "title": "Additional passages 9",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "6 1 Common methods and interpretation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 1 Lipids",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 2 Calcium phosphate magnesium and urate",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 3 Pancreatic and cardiac assays",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 8 Immunology and Serology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Preparation and specimen handling",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Assay formats",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 ELISA workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 2 Automated chemiluminescence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 3 Rapid test workflow",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 1 Hepatitis B panel",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4 2 Hepatitis C sequence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "title": "Additional passages 10",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "7 1 ANA and related tests",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7 2 Complement and immunoglobulins",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 9 Molecular Diagnostics and Laboratory Systems",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 1 Workflow and contamination control",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1 2 Specimen requirements",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2 1 Principle and procedure",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 1 Principles",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 2 Working sequence",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3 3 Quantification and limitations",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6 1 Pipette practice",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6 2 Centrifuges and other equipment",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 1 Learning progression",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-11",
+      "title": "Additional passages 11",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "9 2 Cases",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "9 3 Competency rubric",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Appendix Local method worksheet",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Complete this worksheet for each operational test. An approved local worksheet accompanies the shared educational module. Keep the test name, method and IFU version visible so students learn the method actually used in their laboratory.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Method identity and authorisation",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Method name: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Method version: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sop reference: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Instrument or kit: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ifu revision: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Approved by: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Effective date: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-12",
+      "title": "Additional passages 12",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Review date: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Specimen equipment and working settings",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Specimen type: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Minimum volume: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Collection requirements: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Transport and stability: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reagent preparation: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sample and reagent volumes: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Wavelength or detection channels: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Temperature: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Incubation and read times: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Centrifugation rcf time: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-13",
+      "title": "Additional passages 13",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Calibration model: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Control materials and frequency: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Controls calculations and reporting",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Control acceptance: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Counting or reading endpoint: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Calculation and units: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Measuring and reporting limits: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dilution method: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Interference limits: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reference intervals: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Clinical decision limits: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Critical limits and contacts: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-14",
+      "title": "Additional passages 14",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Result comments: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Referral pathway: ____________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Appendix Practical record and competency review",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Date and department: __________________  Module and SOP version: __________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Activity: observed / assisted / performed under supervision / competency assessed",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "De-identified specimen description and acceptance: __________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Controls and raw observations: __________________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Calculation including units and dilution factor: _______________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Result interpretation and limitations: _______________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Problem action escalation and learning point: ________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Supervisor evidence feedback and assessment: ______________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Authorised scope and next assessment date: _________________________________________",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

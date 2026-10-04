@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v7-ch10",
+  "departmentId": "chemical-pathology",
+  "benchId": "chemistry",
+  "title": "Troubleshooting cases and competency",
+  "subtitle": "Volume 7 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Troubleshooting cases and competency",
+    "Chemical Pathology"
+  ],
+  "sources": [
+    {
+      "id": "v7-c1",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results and method-specific interference tables. https://ngsp.org/factors.asp and https://ngsp.org/interf.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v7-c2",
+      "title": "[SOURCE TIER UNCONFIRMED] NIDDK. eGFR equations for adults. https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "v7-c3",
+      "title": "[SOURCE TIER UNCONFIRMED] KDIGO. 2024 CKD evaluation and management guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "id": "v7-c4",
+      "title": "[SOURCE TIER UNCONFIRMED] Manchester University NHS Foundation Trust. Potential for biotin interference in immunoassays. https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Troubleshooting cases and competency",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Case 1: potassium is unexpectedly high with low calcium and a possible tube-order error. Consider contamination and haemolysis, review collection and indices, contact the clinical team and recollect when appropriate. Do not mathematically “correct” potassium from a visual estimate.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 2: a sample above assay range is diluted 1 part sample plus 4 parts permitted diluent. Dilution factor is 5. A rerun concentration of 30 gives 150 in the same unit, provided dilution recovery and range are valid.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 3: eGFR falls abruptly during an acute creatinine rise. Report the measured creatinine and appropriately qualified estimate; creatinine is not in steady state, so the usual equation can misrepresent current filtration.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case 4: troponin results from two platforms differ. Check units, assay identity and decision limits; do not average the values or apply one platform's threshold to the other.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Competency includes a complete manual assay record, control chart interpretation, a dilution calculation, a unit conversion, interference review, a timed urine calculation, a critical-call simulation and documented analyser maintenance. Exam preparation should connect principle, preanalytic error, QC and clinical limitation for each profile, rather than memorising one universal normal range.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

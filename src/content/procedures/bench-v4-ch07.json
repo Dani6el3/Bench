@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v4-ch07",
+  "departmentId": "microbiology",
+  "benchId": "bacteriology",
+  "title": "Organism identification",
+  "subtitle": "Volume 4 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Organism identification",
+    "Medical Microbiology"
+  ],
+  "sources": [
+    {
+      "id": "v4-m1",
+      "title": "[STD] WHO. Laboratory biosafety manual, fourth edition. https://www.who.int/publications/i/item/9789240011311",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240011311"
+    },
+    {
+      "id": "v4-m2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Clinical and laboratory diagnosis for tuberculosis. https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+    },
+    {
+      "id": "v4-m3",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal College of Pathologists. UK SMI B 41, Investigation of urine, December 2025. https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html"
+    },
+    {
+      "id": "v4-m4",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Disk diffusion and quality control, including method manual and current QC tables. https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/"
+    },
+    {
+      "id": "v4-m5",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Clinical breakpoint tables. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "7.1 Conventional tests",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Catalase detects hydrogen peroxide breakdown. Test suitable colonies with the specified reagent and controls; blood agar carryover can produce a false-positive reaction. Do not use an uncontained slide reaction when it creates unacceptable aerosol risk. Coagulase methods distinguish clumping activity from free coagulase; slide autoagglutination requires a saline control and confirmatory testing under policy. Neither reaction should stand alone when the organism's other features conflict.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Oxidase detects a component of the electron transport chain. Use suitable colony age, an approved applicator and the reagent's reading window; a late colour change is not a valid positive. Indole, urease, citrate and carbohydrate/TSI reactions form a pattern interpreted with growth conditions and controls. Record slope and butt separately in TSI, as well as gas and H2S. Do not use these reactions to manipulate a suspected high-risk organism outside containment.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "7.2 Automated and mass spectrometry systems",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use a pure culture and an adequate inoculum. Check the identification confidence and database limitations. Resolve low confidence, discordant morphology and unusual identification with repeat extraction, alternative tests or referral. MALDI-TOF identifies a protein pattern; it generally does not provide a complete susceptibility profile. Identification panels can misidentify organisms not represented in their database. Record the method and qualify genus-level identifications when species resolution is not established.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

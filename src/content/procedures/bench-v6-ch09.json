@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v6-ch09",
+  "departmentId": "histopathology",
+  "benchId": "tissue",
+  "title": "Local configuration",
+  "subtitle": "Volume 6 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Local configuration",
+    "Histopathology and Cytology"
+  ],
+  "sources": [
+    {
+      "id": "v6-a1",
+      "title": "[SOURCE TIER UNCONFIRMED] College of American Pathologists. Practical guide to specimen handling in surgical pathology. https://documents.cap.org/documents/practical-guide-specimen-handling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://documents.cap.org/documents/practical-guide-specimen-handling.pdf"
+    },
+    {
+      "id": "v6-a2",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Uniform labeling of blocks and slides in surgical pathology. https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/"
+    },
+    {
+      "id": "v6-a3",
+      "title": "[SOURCE TIER UNCONFIRMED] Leica Biosystems. 101 steps to better histology, technical educational guide. https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf"
+    },
+    {
+      "id": "v6-a4",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Principles of analytic validation of immunohistochemical assays. https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/"
+    },
+    {
+      "id": "v6-a5",
+      "title": "[SOURCE TIER UNCONFIRMED] IARC. Histopathology and cytopathology of the uterine cervix, digital atlas, 2004. https://screening.iarc.fr/atlascyto.php",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://screening.iarc.fr/atlascyto.php"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Local configuration",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Populate authorised grossing limits; specimen allocation rules; fixatives and timing by specimen/biomarker; cassette labelling; decalcification endpoint; processing schedules; embedding orientation; section thickness; bath/oven settings; staining recipes and controls; IHC assay validation/scoring; cytology media/adequacy; retention; chemical controls; emergency frozen-section contacts; and pathologist release requirements. These operational values remain blank until approved.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Sources",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[A1] College of American Pathologists. Practical guide to specimen handling in surgical pathology. https://documents.cap.org/documents/practical-guide-specimen-handling.pdf",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[A2] CAP. Uniform labeling of blocks and slides in surgical pathology. https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[A3] Leica Biosystems. 101 steps to better histology, technical educational guide. https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[A4] CAP. Principles of analytic validation of immunohistochemical assays. https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[A5] IARC. Histopathology and cytopathology of the uterine cervix, digital atlas, 2004. https://screening.iarc.fr/atlascyto.php",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reviewed 2 October 2026. Histology schedules and diagnostic protocols require local specialist authorisation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

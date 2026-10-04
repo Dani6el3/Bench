@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v7-ch03",
+  "departmentId": "chemical-pathology",
+  "benchId": "chemistry",
+  "title": "Glucose and glycated haemoglobin",
+  "subtitle": "Volume 7 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Glucose and glycated haemoglobin",
+    "Chemical Pathology"
+  ],
+  "sources": [
+    {
+      "id": "v7-c1",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results and method-specific interference tables. https://ngsp.org/factors.asp and https://ngsp.org/interf.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v7-c2",
+      "title": "[SOURCE TIER UNCONFIRMED] NIDDK. eGFR equations for adults. https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "v7-c3",
+      "title": "[SOURCE TIER UNCONFIRMED] KDIGO. 2024 CKD evaluation and management guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "id": "v7-c4",
+      "title": "[SOURCE TIER UNCONFIRMED] Manchester University NHS Foundation Trust. Potential for biotin interference in immunoassays. https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "3.1 Glucose methods and specimens",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hexokinase assays commonly link glucose phosphorylation to NAD(P)H production. Glucose oxidase/peroxidase methods generate a coloured product through peroxide chemistry. Oxygen availability, reducing substances and other interference differ between methods. Follow the assay-specific sample and blanking requirements.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Separate cells promptly or use a validated glycolysis-inhibiting collection/handling system. Fluoride alone does not instantly stop early glycolysis. Record fasting status only when known; an unverified request label is not evidence the patient fasted. Oral glucose tolerance testing requires the prescribed preparation, dose, timed collections and clinical supervision; do not improvise it as an ordinary random-glucose draw.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Run appropriate low and high controls, review haemolysis/lipaemia/icterus and dilution rules, and use the correct plasma/serum/whole-blood calibration basis. Convert glucose mg/dL to mmol/L by dividing by approximately 18.0; 126 mg/dL is about 7.0 mmol/L. Diagnostic thresholds and confirmation requirements depend on the clinical guideline, pregnancy status and symptoms; they are decision limits, not ordinary reference intervals. A critical result requires prompt clinical notification under local limits.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "3.2 HbA1c",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "HbA1c reflects haemoglobin glycation over red-cell survival. Methods include HPLC, immunoassay, enzymatic and boronate-affinity approaches. EDTA whole blood is commonly used, but verify the platform's requirements. Check chromatograms/flags where available and do not release an uninterpretable variant result as a normal HbA1c.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Haemoglobin variants can interfere in a method-dependent way. Shortened red-cell survival, recent transfusion and other conditions can alter clinical meaning even without analytical interference. Iron deficiency can also affect interpretation. Use the current NGSP interference information for the actual analyser; alternative glycaemic markers require their own limitations. [C1]",
+          "sourceIds": [
+            "v7-c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "NGSP% = 0.09148 × IFCC mmol/mol + 2.152. For 53 mmol/mol, the result is approximately 7.0%. Display the units explicitly: mmol/mol is not mmol/L. A change in HbA1c method should be assessed for comparability before trending patient results.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

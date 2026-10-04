@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v6-ch05",
+  "departmentId": "histopathology",
+  "benchId": "tissue",
+  "title": "H and E and special stains",
+  "subtitle": "Volume 6 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "H and E and special stains",
+    "Histopathology and Cytology"
+  ],
+  "sources": [
+    {
+      "id": "v6-a1",
+      "title": "[SOURCE TIER UNCONFIRMED] College of American Pathologists. Practical guide to specimen handling in surgical pathology. https://documents.cap.org/documents/practical-guide-specimen-handling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://documents.cap.org/documents/practical-guide-specimen-handling.pdf"
+    },
+    {
+      "id": "v6-a2",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Uniform labeling of blocks and slides in surgical pathology. https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/"
+    },
+    {
+      "id": "v6-a3",
+      "title": "[SOURCE TIER UNCONFIRMED] Leica Biosystems. 101 steps to better histology, technical educational guide. https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf"
+    },
+    {
+      "id": "v6-a4",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Principles of analytic validation of immunohistochemical assays. https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/"
+    },
+    {
+      "id": "v6-a5",
+      "title": "[SOURCE TIER UNCONFIRMED] IARC. Histopathology and cytopathology of the uterine cervix, digital atlas, 2004. https://screening.iarc.fr/atlascyto.php",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://screening.iarc.fr/atlascyto.php"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "5.1 H&E principle and workflow",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Haematoxylin-based systems demonstrate nuclei after the appropriate oxidation/mordant and bluing steps; eosin stains many cytoplasmic and extracellular proteins. The visual balance matters more than memorising one brand's timing.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Confirm slide identity and tissue presence. Deparaffinise completely and rehydrate through the method's solvent/alcohol sequence to water.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Apply haematoxylin. Differentiate if the system requires it, then blue appropriately.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Apply eosin using the validated sequence. Dehydrate, clear and coverslip in a compatible mounting medium.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Inspect nuclear detail, eosin contrast, uniformity, remaining wax, precipitate, bubbles and tissue loss. Check a suitable control/known tissue and review batch problems before delivery.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Weak nuclei may reflect staining, fixation or decalcification; muddy colour can reflect reagent carryover or poor differentiation. Water remaining at clearing can cause cloudiness. A stain should not be used to conceal a processing problem. Document restaining or recutting and preserve the specimen identity at every step.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "5.2 Common special stains",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Method",
+            "Main teaching purpose",
+            "Required interpretive caution"
+          ],
+          "rows": [
+            [
+              "PAS, with/without diastase",
+              "Carbohydrate-rich structures, selected fungi; glycogen assessment",
+              "Compare appropriate control and digestion where indicated"
+            ],
+            [
+              "Alcian blue",
+              "Acid mucins under the selected pH method",
+              "pH and combined methods determine specificity"
+            ],
+            [
+              "Masson trichrome",
+              "Collagen/connective tissue contrast",
+              "Colours depend on the validated formulation"
+            ],
+            [
+              "Reticulin silver",
+              "Reticulin network",
+              "Precipitate and background can mimic fibres"
+            ],
+            [
+              "Perls Prussian blue",
+              "Ferric iron deposits",
+              "Appropriate positive control is essential"
+            ],
+            [
+              "GMS",
+              "Fungal walls and selected organisms",
+              "Staining is not species identification"
+            ],
+            [
+              "Tissue acid-fast stain",
+              "Acid-fast organisms",
+              "Sensitivity is limited; correlate with other tests"
+            ],
+            [
+              "Congo red",
+              "Amyloid demonstration with appropriate optical assessment",
+              "Colour alone is insufficient; interpret validated birefringence"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Use the complete approved recipe/IFU, not a mixture of individual steps from different recipes. Select control tissue with the target, check expected localisation and document validity. A failed positive control invalidates a negative patient interpretation. Keep special-stain chemistry, hazards and disposal instructions alongside the SOP.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v1-ch16",
+  "departmentId": "phlebotomy",
+  "benchId": "collection",
+  "title": "Examination practice and clinical cases",
+  "subtitle": "Volume 1 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Examination practice and clinical cases",
+    "Phlebotomy and Specimen Management"
+  ],
+  "sources": [
+    {
+      "id": "source-01",
+      "title": "[STD] World Health Organization. WHO guidelines on drawing blood best practices in phlebotomy. Geneva: WHO; 2010. Foundational collection and safety guidance. https://www.who.int/publications/i/item/9789241599221",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241599221"
+    },
+    {
+      "id": "source-02",
+      "title": "[STD] World Health Organization. Laboratory quality management system handbook. Geneva: WHO; 2011. Quality systems, specimen management and document control. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "source-03",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Clinical safety hand hygiene for healthcare workers. Hand hygiene and glove use. https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+    },
+    {
+      "id": "source-04",
+      "title": "[STD] World Health Organization. Guidelines for HIV post exposure prophylaxis. Geneva: WHO; 2024. ISBN 9789240095137. Timely clinical assessment and PEP initiation. https://www.who.int/publications/i/item/9789240095137",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240095137"
+    },
+    {
+      "id": "source-05",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Responding to HBV exposures in health care settings. Vaccination, immunity and exposure management. https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html"
+    },
+    {
+      "id": "source-06",
+      "title": "[SOURCE TIER UNCONFIRMED] Moorman AC, de Perio MA, Goldschmidt R, et al. Testing and clinical management of health care personnel potentially exposed to hepatitis C virus CDC guidance United States 2020. MMWR Recomm Rep. 2020;69(6):1–8. doi:10.15585/mmwr.rr6906a1. https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm"
+    },
+    {
+      "id": "source-07",
+      "title": "[SOURCE TIER UNCONFIRMED] Oxford University Hospitals. Tips for blood collection. Identification, collection technique, citrate dead space and bedside labelling. https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/"
+    },
+    {
+      "id": "source-08",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal United Hospitals Bath. Adult phlebotomy quick reference. Examples of locally specified additives and test allocation. https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp"
+    },
+    {
+      "id": "source-09",
+      "title": "[SOURCE TIER UNCONFIRMED] Mayo Clinic Laboratories. Glucose Random Serum GLURA. Specimen handling and continued glycolysis after collection. This catalogue applies to its own method and must not be used as a universal stability table. https://www.mayocliniclabs.com/test-catalog/Overview/89115",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/89115"
+    },
+    {
+      "id": "source-10",
+      "title": "[SOURCE TIER UNCONFIRMED] Simundic AM, Bölenius K, Cadamuro J, et al. Joint EFLM COLABIOCLI recommendation for venous blood sampling. Clin Chem Lab Med. 2018;56(12):2015–2038. doi:10.1515/cclm-2018-0602. https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf"
+    },
+    {
+      "id": "source-11",
+      "title": "[SOURCE TIER UNCONFIRMED] University of Florida Health Pathology Laboratories. Blood collection procedure capillary. Site selection, suitability and capillary collection. https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/"
+    },
+    {
+      "id": "source-12",
+      "title": "[SOURCE TIER UNCONFIRMED] Krleza JL, Dorotic A, Grzunov A, Maradin M. Capillary blood sampling national recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine. Biochem Med. 2015;25(3):335–358. doi:10.11613/BM.2015.034. https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/"
+    },
+    {
+      "id": "source-13",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Prevent adult blood culture contamination and Collect adult blood culture sets. Updated 31 March 2026. Volume, contamination and collection quality monitoring. https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html and https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html"
+    },
+    {
+      "id": "source-14",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen collection. Container and contamination prevention. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "source-15",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen processing. Fresh parasitology examination timing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "source-16",
+      "title": "[SOURCE TIER UNCONFIRMED] Ercan S, Ramadan B, Gerenli O. Order of draw of blood samples affect potassium results without K EDTA contamination during routine workflow. Biochem Med. 2021;31(2):020704. doi:10.11613/BM.2021.020704. https://pubmed.ncbi.nlm.nih.gov/33927554/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33927554/"
+    },
+    {
+      "id": "source-17",
+      "title": "[SOURCE TIER UNCONFIRMED] University Hospitals Sussex. Specimens requests reports. Local identification and acceptance policy examples. https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports"
+    },
+    {
+      "id": "source-18",
+      "title": "[SOURCE TIER UNCONFIRMED] Gloucestershire Hospitals. Clotting screen. High haematocrit and modified citrate collection advice. https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Core viva prompts with answer points",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Prompt",
+            "Answer points"
+          ],
+          "rows": [
+            [
+              "Why must a citrate tube reach its fill mark",
+              "The assay depends on the intended blood to citrate ratio; underfilling increases relative citrate and can distort clotting time"
+            ],
+            [
+              "Why can EDTA be suitable for FBC but unsuitable for calcium",
+              "It preserves anticoagulated cellular material but binds calcium; matrix suitability is test dependent"
+            ],
+            [
+              "Why is serum different from plasma",
+              "Serum follows clotting; anticoagulated plasma retains fibrinogen; the validated assay matrix must match"
+            ],
+            [
+              "Why can haemolysis alter potassium",
+              "Red cells contain potassium, so breakdown may elevate the measured concentration; the effect and response require method and clinical review"
+            ],
+            [
+              "Why label at the patient side",
+              "It links the collected container to the confirmed patient while the collector can verify the match"
+            ],
+            [
+              "Why is capillary order different",
+              "Small specimens clot quickly and cellular specimens need prompt collection and mixing; follow the validated capillary sequence"
+            ],
+            [
+              "Why is fluoride not enough for every glucose collection",
+              "Its early inhibition is incomplete; prompt separation or a validated effective inhibitor system is needed"
+            ],
+            [
+              "What is wrong with removing a clot and reporting an FBC",
+              "Removing visible clot does not restore trapped cells or make the original counts representative"
+            ],
+            [
+              "Why is culture volume important",
+              "Organisms may be sparse in blood; an inadequate inoculum reduces detection potential"
+            ],
+            [
+              "Why record the last drug dose",
+              "Therapeutic drug interpretation depends on timing relative to dose and the requested sampling target"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Case 1 Unexpected potassium and calcium",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A chemistry specimen has unexpectedly high potassium and low calcium. The patient has no documented explanation, and the collector reports transferring blood from an EDTA tube into a plain tube.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: potassium EDTA contamination is a credible explanation, but the clinical risk remains until assessed. Do not release results as unquestioned evidence of the patient's physiology. Escalate promptly, document the transfer, arrange correct recollection, and communicate potentially urgent findings through the authorised pathway. Repeating this same sample will not remove its additive.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Case 2 Underfilled citrate specimen",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A citrate tube is visibly below its required fill mark. The first diagnostic tube was collected through a winged set with no dead space priming.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: the tube may have drawn tubing air instead of the full blood volume. Follow coagulation acceptance policy and recollect using the correct system instructions. Do not top up the old tube or combine partially filled tubes. Review the collector's understanding of dead space and the difference between a winged and straight needle system.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Case 3 Delayed glucose specimen",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A sample for glucose remained unseparated on the bench for several hours. The reported result appears lower than a contemporaneous clinical measurement.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: ongoing cellular glycolysis is one possible explanation, alongside differences between methods and specimen types. Check the collection container, times and processing history. Apply the laboratory's stability policy, involve the testing scientist, and arrange a correctly preserved specimen if required. Avoid “correcting” the glucose with an assumed percentage loss.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "title": "Case 4 A patient becomes faint",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "During venepuncture the patient becomes pale, sweaty and unresponsive to ordinary conversation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Action: terminate collection safely, release the tourniquet, protect the puncture site and dispose of the sharp, call for help, and protect against a fall. Follow the emergency procedure and clinical assessment. Do not continue collecting because one tube remains. Record the event and ensure recovery or handover before the patient leaves.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "title": "Case 5 A labelled request and an unlabelled biopsy",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An unlabelled biopsy arrives with a request bearing a patient's name. The tissue cannot easily be recollected.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: the request does not prove the specimen identity. Isolate it without losing its condition, contact the responsible service immediately, and request senior assessment under the irreplaceable specimen policy. Any authorised exception must preserve the uncertainty and documentation. A student's memory or assumption is insufficient.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "title": "Case 6 Haemolysis in a renal panel",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A renal panel sample has a haemolysis flag. The laboratory can quantify an interference index and has assay specific limits.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: assess each requested analyte against its validated limit. Withhold or qualify affected results under policy and recollect when necessary. Do not automatically discard every unaffected result. Do not assume that all haemolysis occurred during collection; clinical review may be needed for suspected in vivo haemolysis.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "title": "Case 7 A culture with only a small inoculum",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An adult bottle receives 2 mL when the selected system's prescribed volume is substantially greater. Collection was difficult and no second set was obtained.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Action: record the actual volume and incomplete episode, notify the responsible team, and determine whether an additional collection is appropriate. Process according to microbiology policy rather than automatically discarding a potentially useful specimen. A negative result must be interpreted with the collection limitation in mind.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "title": "Case 8 A specimen from the infusion arm",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Glucose is unexpectedly very high and several other analytes appear diluted. The sample came from a limb receiving glucose containing fluid.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reasoning: infusion contamination is plausible. Check clinical status and collection details, escalate, and arrange a correctly collected specimen. Do not suppress urgent clinical communication solely because contamination seems likely. Record the cause and use the case to review alternative site selection.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "title": "Practical examination station",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Task: demonstrate a planned FBC and chemistry collection on a simulation arm, then explain how you would handle an underfilled coagulation specimen. Assess identification, explanation, materials, safety, preparation, collection sequence, mixing, haemostasis, labelling, transport and reasoning. The examiner should use the competency rubric in Chapter 17 and the actual device instructions.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "title": "Q&A bank",
+      "summary": "Original supplied questions and answer points",
+      "blocks": []
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": [
+    {
+      "id": "import-qa-1",
+      "question": "Why must a citrate tube reach its fill mark",
+      "answer": "The assay depends on the intended blood to citrate ratio; underfilling increases relative citrate and can distort clotting time",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-2",
+      "question": "Why can EDTA be suitable for FBC but unsuitable for calcium",
+      "answer": "It preserves anticoagulated cellular material but binds calcium; matrix suitability is test dependent",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-3",
+      "question": "Why is serum different from plasma",
+      "answer": "Serum follows clotting; anticoagulated plasma retains fibrinogen; the validated assay matrix must match",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-4",
+      "question": "Why can haemolysis alter potassium",
+      "answer": "Red cells contain potassium, so breakdown may elevate the measured concentration; the effect and response require method and clinical review",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-5",
+      "question": "Why label at the patient side",
+      "answer": "It links the collected container to the confirmed patient while the collector can verify the match",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-6",
+      "question": "Why is capillary order different",
+      "answer": "Small specimens clot quickly and cellular specimens need prompt collection and mixing; follow the validated capillary sequence",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-7",
+      "question": "Why is fluoride not enough for every glucose collection",
+      "answer": "Its early inhibition is incomplete; prompt separation or a validated effective inhibitor system is needed",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-8",
+      "question": "What is wrong with removing a clot and reporting an FBC",
+      "answer": "Removing visible clot does not restore trapped cells or make the original counts representative",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-9",
+      "question": "Why is culture volume important",
+      "answer": "Organisms may be sparse in blood; an inadequate inoculum reduces detection potential",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    },
+    {
+      "id": "import-qa-10",
+      "question": "Why record the last drug dose",
+      "answer": "Therapeutic drug interpretation depends on timing relative to dose and the requested sampling target",
+      "sourceIds": [
+        "import-provenance"
+      ]
+    }
+  ]
+}

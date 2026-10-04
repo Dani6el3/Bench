@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v9-overview",
+  "departmentId": "molecular-systems",
+  "benchId": "molecular",
+  "title": "Molecular Diagnostics and Laboratory Systems · introduction & local checklist",
+  "subtitle": "Volume 9 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Molecular Diagnostics and Laboratory Systems · introduction & local checklist",
+    "Molecular Diagnostics and Laboratory Systems"
+  ],
+  "sources": [
+    {
+      "id": "v9-q1",
+      "title": "[SOURCE TIER UNCONFIRMED] Bustin SA and colleagues. MIQE 2.0, Clinical Chemistry, 2025;71:634–651. https://doi.org/10.1093/clinchem/hvaf043 and https://pubmed.ncbi.nlm.nih.gov/40272429/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://doi.org/10.1093/clinchem/hvaf043"
+    },
+    {
+      "id": "v9-q2",
+      "title": "[STD] WHO. Laboratory quality management system handbook, 2011. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Volume introduction",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Bench Manual of Medical Laboratory Practice",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 9: Molecular Diagnostics and Laboratory Systems",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Educational edition 1.0 • 2 October 2026 • Specialist review required before clinical adoption",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "This volume joins nucleic-acid testing to the systems that make every bench dependable: controlled methods, equipment, competence, quality control, reporting and improvement. An assay must be validated or verified for its intended clinical use before implementation. A research protocol and a clinical diagnostic SOP have different approval requirements.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "UITH department configuration",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: bench available at uith]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: location or room]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: supervisor name and designation]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: staff authorised to release results]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: equipment inventory]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: waste handling and disposal]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: emergency contacts]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: controlled sop index reference]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: eqa or proficiency scheme]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: extraction method and kit]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: amplification platform]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: contamination control workflow]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: referral laboratory and pathway]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: lis or record system]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: downtime procedure]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

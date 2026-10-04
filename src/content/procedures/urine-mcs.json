@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.1-educational",
+  "updatedAt": "2026-09-29",
+  "status": "educational",
+  "id": "urine-mcs",
+  "departmentId": "microbiology",
+  "benchId": "bacteriology",
+  "title": "Urine MCS",
+  "subtitle": "Microscopy · Culture · Sensitivity",
+  "category": "Culture & susceptibility",
+  "summary": "Follow a urine specimen from reception through microscopy, culture, organism workup and a contextual report.",
+  "localReview": "Adapted educational manual. UITH SOP, reagent inserts and local parameters still require confirmation.",
+  "keywords": [
+    "urine",
+    "UTI",
+    "CLED",
+    "MacConkey",
+    "SBA",
+    "MHA",
+    "Mueller-Hinton",
+    "GNB",
+    "GPB",
+    "GNC",
+    "GPC",
+    "Escherichia coli",
+    "Klebsiella",
+    "Proteus",
+    "microscope",
+    "centrifuge",
+    "reference range",
+    "McFarland",
+    "boric acid"
+  ],
+  "sources": [
+    {
+      "id": "daniel",
+      "title": "Daniel James · Urine MCS reference",
+      "version": "User-supplied web manual, accessed 29 September 2026",
+      "url": "https://d4wyyzswsqreu.ok.kimi.link/",
+      "note": "Content/tone reference. Local practice and technical assertions are not independently approved."
+    },
+    {
+      "id": "smi",
+      "title": "UK SMI B 41 · Investigation of urine",
+      "version": "Issue 8.8 · 5 December 2025",
+      "url": "https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html",
+      "note": "External standard, not the UITH SOP."
+    },
+    {
+      "id": "eucast",
+      "title": "EUCAST · Disk diffusion and quality control",
+      "version": "Method v13.0 (2025); QC v16.0 (2026)",
+      "url": "https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/",
+      "note": "Use the method, current breakpoints and QC tables from one adopted system. UITH adoption unconfirmed."
+    },
+    {
+      "id": "idsa",
+      "title": "IDSA · Asymptomatic bacteriuria guideline",
+      "version": "2019 guideline",
+      "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+    },
+    {
+      "id": "cled",
+      "title": "Thermo Fisher Scientific · CLED PP2014 specification",
+      "version": "Revised September 2018",
+      "url": "https://assets.thermofisher.com/TFS-Assets/MBD/Specification-Sheets/CLED-PP2014.pdf",
+      "note": "Illustrates medium chemistry; not a claim that this brand is used at UITH."
+    }
+  ],
+  "localRequirements": [
+    "Specimen acceptance, preservation and transport limits",
+    "Wet preparation method, volume, centrifugal force and reporting units",
+    "Media brands, loop volume, incubation conditions and read schedule",
+    "AST system, adopted edition, disc contents and QC limits"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Aim",
+      "summary": "What the investigation is intended to answer.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Examine urine for cellular and microbial findings, recover and identify clinically relevant organisms, and perform susceptibility testing when indicated. Interpret all components with the specimen type and clinical context.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "title": "Principle",
+      "summary": "Microscopy, viable growth and susceptibility answer different questions.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Microscopy describes formed elements and microbial morphology. Culture detects viable organisms under the conditions used; a calibrated inoculum permits a colony-count estimate. Identification combines colony appearance with appropriate confirmatory testing. AST evaluates the isolate, not the original mixed specimen.",
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "text",
+          "text": "CLED contains lactose and a pH indicator; acid production changes the medium colour. Its electrolyte deficiency limits Proteus swarming. This helps separate colonies but does not identify a species by itself.",
+          "sourceIds": ["cled"]
+        },
+        {
+          "type": "text",
+          "text": "Disk diffusion is a standardised method. Organism identity, medium, inoculum, incubation and the adopted interpretive system must agree. Do not mix CLSI disc contents with EUCAST interpretation.",
+          "sourceIds": ["eucast"]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Materials & equipment",
+      "summary": "Confirm the actual kit on your bench.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Labelled urine container and matching request; appropriate PPE and approved waste route.",
+            "Microscope, slides, coverslips and Gram-stain reagents; centrifuge only if required by the local microscopy method.",
+            "Calibrated loop, approved urine culture plates, incubator and organism-identification reagents.",
+            "SBA (sheep blood agar), MacConkey or CLED as selected locally; Mueller-Hinton Agar for the relevant standardised AST method.",
+            "AST discs, turbidity standard or densitometer, measuring device and specified QC strains."
+          ],
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "CONFIRM AT BENCH",
+          "text": "Media brands, instrument models, reagent chemistry, lot checks and all operating settings must be recorded from the local SOP and inserts.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "Procedure",
+      "summary": "Eight stages from receipt to report.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The step sequence below is a learning workflow. It omits unconfirmed operating parameters deliberately. Use Bench Mode to rehearse the sequence; consult the authorised SOP for actual specimen testing.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Results / reference range",
+      "summary": "Report observations before drawing clinical conclusions.",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Reporting framework — local ranges are not supplied",
+          "columns": ["Component", "Record", "Interpret with"],
+          "rows": [
+            [
+              "Macroscopy",
+              "Colour and clarity",
+              "Appearance alone does not diagnose infection"
+            ],
+            [
+              "Microscopy",
+              "Cells, organisms and reporting units",
+              "Method and local reference criteria"
+            ],
+            [
+              "Culture",
+              "Organism, count and growth pattern",
+              "Collection method, symptoms and antibiotics"
+            ],
+            [
+              "AST",
+              "Adopted category and method",
+              "Organism-specific breakpoints and valid QC"
+            ]
+          ],
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "No universal UTI cutoff",
+          "text": "Low counts may be relevant; high counts alone do not mandate treatment. Specimen type, collection quality and clinical context change interpretation. Local reporting rules: [CONFIRM AT BENCH].",
+          "sourceIds": ["smi"]
+        },
+        {
+          "type": "visual",
+          "kind": "gram",
+          "caption": "Gram shorthand describes staining and shape, not species identification.",
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "text",
+          "text": "GNB = Gram-negative Bacilli; GPB = Gram-positive Bacilli; GNC = Gram-negative cocci; GPC = Gram-positive cocci. Record arrangement where relevant. A Gram appearance is a workup clue, not a final identification.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "significance",
+      "title": "Clinical significance",
+      "summary": "Separate infection, colonisation and contamination.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bacteriuria without attributable symptoms is not automatically symptomatic UTI. Asymptomatic bacteriuria can occur with or without pyuria. Guideline exceptions for screening/treatment include pregnancy and selected endoscopic urologic procedures with mucosal trauma; a laboratory result alone is not a prescription.",
+          "sourceIds": ["idsa"]
+        },
+        {
+          "type": "text",
+          "text": "Pyuria without routine culture growth has several possible explanations, including prior antimicrobial exposure and causes requiring other investigations. Correlate the history and seek appropriate further testing; do not report “no infection” solely from no growth.",
+          "sourceIds": ["smi"]
+        }
+      ]
+    },
+    {
+      "id": "qc",
+      "title": "Quality control",
+      "summary": "Check the process before accepting the report.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Check media identity, expiry, appearance and documented performance before use.",
+            "Use appropriate staining controls; assess microscopy preparation and instrument condition.",
+            "Verify calibrated inoculum delivery, traceable incubation and reporting units.",
+            "Record deviations and escalate failed controls before patient reporting."
+          ],
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "text",
+          "text": "AST controls must satisfy the ranges and frequency specified by the adopted method and current QC document. Investigate failure before releasing affected results.",
+          "sourceIds": ["eucast"]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "Troubleshooting",
+      "summary": "Recognise the error, its consequence and the next check.",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Common bench problems",
+          "columns": ["Finding", "Possible problem", "Next check"],
+          "rows": [
+            [
+              "Unexpected mixed growth",
+              "Collection contamination or complex specimen",
+              "Collection method, clinical context and repeat policy"
+            ],
+            [
+              "Gram reaction inconsistent",
+              "Preparation or decolourisation issue",
+              "Control slide and approved stain method"
+            ],
+            [
+              "AST lawn uneven",
+              "Inoculum or swabbing issue",
+              "Repeat under validated conditions"
+            ],
+            [
+              "Count inconsistent with loop",
+              "Wrong volume or calculation",
+              "Loop calibration and recorded units"
+            ]
+          ],
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Corrections to the supplied reference",
+          "text": "Do not label bag collection as clean catch; do not assume all cultures require the same final incubation time. Chromogenic colours are product-specific. A metallic sheen is not a routine MacConkey identification criterion.",
+          "sourceIds": ["smi"]
+        }
+      ]
+    },
+    {
+      "id": "cases",
+      "title": "Clinical cases",
+      "summary": "Illustrative learning cases, not treatment instructions.",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · symptoms with a predominant isolate",
+          "text": "A patient reports dysuria. Culture yields a predominant isolate with pyuria. Check collection quality, identify the isolate and perform indicated AST; interpret alongside the history instead of selecting an antibiotic from appearance alone.",
+          "sourceIds": ["daniel"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · bacteria without symptoms",
+          "text": "A high count is reported in a patient without urinary symptoms. Clarify clinical context and special indications; do not automatically label the result a symptomatic UTI.",
+          "sourceIds": ["idsa"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · mixed growth",
+          "text": "Several colony types appear after difficult collection. Review the specimen and local mixed-growth policy before deciding whether a repeat is appropriate.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "title": "Bench Q&A",
+      "summary": "Reveal one answer at a time.",
+      "blocks": []
+    },
+    {
+      "id": "photos",
+      "title": "Bench photos",
+      "summary": "No bench photographs have been supplied.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Add labelled, de-identified images from the actual bench. Each photo needs a caption, source, alt text and annotations. Schematics in this seed are teaching illustrations, not bench photographs.",
+          "sourceIds": ["daniel"]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local review",
+      "summary": "Source editions stay distinct from the 2026 app edition.",
+      "blocks": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "receive",
+      "title": "Receive and verify",
+      "action": "Match specimen identity to the request. Check collection method, container, collection time and relevant clinical information. Resolve discrepancies before processing.",
+      "why": "Interpretation starts with a valid, traceable specimen.",
+      "sourceIds": ["daniel"],
+      "caution": "Acceptance and stability limits: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "inspect",
+      "title": "Mix and inspect",
+      "action": "Mix as the local method requires. Record colour and clarity without treating appearance as a diagnosis.",
+      "why": "The written observation is distinct from its clinical interpretation.",
+      "sourceIds": ["daniel"]
+    },
+    {
+      "id": "microscopy",
+      "title": "Prepare and examine microscopy",
+      "action": "Use the approved wet-preparation and Gram-stain methods. Record cells and organisms with the laboratory’s reporting units.",
+      "why": "Preparation method affects the concentration and apparent number of formed elements.",
+      "sourceIds": ["daniel"],
+      "caution": "Volume, centrifugation and reference criteria: [CONFIRM AT BENCH].",
+      "timerLabel": "Microscopy preparation"
+    },
+    {
+      "id": "inoculate",
+      "title": "Inoculate the culture media",
+      "action": "Use the locally specified calibrated loop and culture plates. Record the inoculum volume before estimating colony concentration.",
+      "why": "A colony count has no interpretable concentration without a known inoculated volume.",
+      "sourceIds": ["daniel"],
+      "caution": "Loop volume and plate selection: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "incubate",
+      "title": "Incubate under the validated conditions",
+      "action": "Place the labelled culture under the approved atmosphere and temperature. Record the start time and planned reading time.",
+      "why": "Growth and the meaning of a negative culture depend on the method used.",
+      "sourceIds": ["daniel"],
+      "caution": "Time, atmosphere and temperature: [CONFIRM AT BENCH].",
+      "timerLabel": "Culture incubation"
+    },
+    {
+      "id": "identify",
+      "title": "Read growth and identify",
+      "action": "Describe each relevant colony type, quantify where appropriate, and select a pure colony for the indicated identification pathway.",
+      "why": "Colony appearance and Gram grouping guide testing; neither alone establishes a species.",
+      "sourceIds": ["daniel"]
+    },
+    {
+      "id": "ast",
+      "title": "Set up indicated susceptibility testing",
+      "action": "Use a pure isolate, the adopted method and its linked interpretive standard. Confirm QC before accepting the run.",
+      "why": "Standardised conditions make zone interpretation meaningful.",
+      "sourceIds": ["eucast"],
+      "caution": "Method edition, disc contents and conditions: [CONFIRM AT BENCH].",
+      "timerLabel": "AST incubation"
+    },
+    {
+      "id": "report",
+      "title": "Integrate and report",
+      "action": "Check identity, microscopy, culture and AST together. Use the authorised reporting terminology and refer discordant or uncertain findings for review.",
+      "why": "A coherent report preserves observations and communicates limitations.",
+      "sourceIds": ["daniel"]
+    }
+  ],
+  "qa": [
+    {
+      "id": "mcs",
+      "question": "What does each part of MCS contribute?",
+      "answer": "Microscopy describes cells and microbial forms; culture recovers viable organisms under the test conditions; sensitivity testing characterises the isolate’s response under a standardised method.",
+      "sourceIds": ["daniel"]
+    },
+    {
+      "id": "cled",
+      "question": "Why does CLED help with Proteus cultures?",
+      "answer": "Electrolyte deficiency limits swarming, making discrete colony observation easier.",
+      "sourceIds": ["cled"]
+    },
+    {
+      "id": "gnb",
+      "question": "What does GNB mean?",
+      "answer": "Gram-negative Bacilli. It describes a staining and shape category, not a species.",
+      "sourceIds": ["daniel"]
+    },
+    {
+      "id": "mha",
+      "question": "What is the role of Mueller-Hinton Agar here?",
+      "answer": "It is the standard base medium for many disk-diffusion tests. Organism-specific requirements and supplements depend on the adopted method.",
+      "sourceIds": ["eucast"]
+    },
+    {
+      "id": "count",
+      "question": "Does a high colony count automatically mean treatment is required?",
+      "answer": "No. Clinical symptoms, specimen context and recognised exceptions matter. Asymptomatic bacteriuria is not equivalent to symptomatic UTI.",
+      "sourceIds": ["idsa"]
+    },
+    {
+      "id": "mixed",
+      "question": "What should you do with mixed growth?",
+      "answer": "Review collection, organism pattern and the clinical context against the local reporting policy; do not automatically identify and test every colony.",
+      "sourceIds": ["daniel"]
+    }
+  ]
+}

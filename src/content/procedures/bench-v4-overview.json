@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v4-overview",
+  "departmentId": "microbiology",
+  "benchId": "bacteriology",
+  "title": "Medical Microbiology · introduction & local checklist",
+  "subtitle": "Volume 4 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Medical Microbiology · introduction & local checklist",
+    "Medical Microbiology"
+  ],
+  "sources": [
+    {
+      "id": "v4-m1",
+      "title": "[STD] WHO. Laboratory biosafety manual, fourth edition. https://www.who.int/publications/i/item/9789240011311",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240011311"
+    },
+    {
+      "id": "v4-m2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Clinical and laboratory diagnosis for tuberculosis. https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+    },
+    {
+      "id": "v4-m3",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal College of Pathologists. UK SMI B 41, Investigation of urine, December 2025. https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html"
+    },
+    {
+      "id": "v4-m4",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Disk diffusion and quality control, including method manual and current QC tables. https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/"
+    },
+    {
+      "id": "v4-m5",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Clinical breakpoint tables. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Volume introduction",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Bench Manual of Medical Laboratory Practice",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 4: Medical Microbiology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Educational edition 1.0 • 2 October 2026 • Specialist review required before clinical adoption",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Microbiology links a specimen and clinical question to microscopy, organism detection, identification and antimicrobial susceptibility. A cultured organism may represent infection, colonisation or contamination. This volume provides supervised routine workflows; culture of high-risk organisms and specialist methods require facilities, competence and an approved risk assessment.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "UITH department configuration",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: bench available at uith]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: location or room]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: supervisor name and designation]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: staff authorised to release results]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: equipment inventory]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: waste handling and disposal]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: emergency contacts]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: controlled sop index reference]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: eqa or proficiency scheme]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: antibiotic disc panel and potencies]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: qc strains and frequency]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: incubation conditions]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: media suppliers and media qc]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: susceptibility interpretive standard and edition]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: reporting format]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: resistance screens performed]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

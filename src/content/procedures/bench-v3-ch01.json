@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v3-ch01",
+  "departmentId": "haematology",
+  "benchId": "blood-bank",
+  "title": "Bench readiness and specimen acceptance",
+  "subtitle": "Volume 3 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Bench readiness and specimen acceptance",
+    "Blood Transfusion Science"
+  ],
+  "sources": [
+    {
+      "id": "v3-t1",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Pretransfusion sample collection and compatibility testing. https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing"
+    },
+    {
+      "id": "v3-t2",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Component compatibility. https://www.lifeblood.com.au/health-professionals/products/component-compatibility",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+    },
+    {
+      "id": "v3-t3",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Transport of blood components. https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components"
+    },
+    {
+      "id": "v3-t4",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Management of suspected reactions. https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "1.1 Learning outcomes and daily preparation",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "By the end of this posting, explain ABO and RhD inheritance and antigen expression; perform and reconcile forward and reverse grouping; distinguish an antibody screen from a crossmatch; recognise a clinically significant antibody history; document component traceability; and start the laboratory investigation of a suspected reaction. Beginners observe and demonstrate identification before testing; interns perform validated procedures under supervision; scientists assess discrepancies and authorise work within their competence.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Check analyser and centrifuge status, reagent temperatures and expiry, cell suspensions, incubators, quality controls and alarms. Inspect blood storage equipment and record temperatures independently of an analyser. Verify the emergency communication list, stock reconciliation, reserved units and expiring components. Resolve failed controls or temperature excursions before routine issue.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "1.2 Patient and sample identification",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use the institution's required identifiers, bedside labelling and collector declaration. Compare the request, tube and electronic record exactly. A discrepancy may represent wrong blood in tube even when the tube looks normal. Do not relabel a wrongly identified sample to make it fit the request; escalate and obtain an independently collected specimen under policy. A second independently collected group-confirmation sample may be required before group-specific issue.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "EDTA is commonly used for pretransfusion testing, but the method determines acceptable sample type. Examine volume, haemolysis and clotting. Record collection time, transfusion and pregnancy history, transplantation, previous antibodies and drugs that interfere with testing. Recent transfusion can produce mixed cell populations and unreliable phenotyping. Sample validity depends on clinical history and local rules; the commonly used 72-hour interval for patients recently transfused or pregnant is not a universal lifetime for every sample. [T1]",
+          "sourceIds": [
+            "v3-t1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

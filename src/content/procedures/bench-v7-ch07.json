@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v7-ch07",
+  "departmentId": "chemical-pathology",
+  "benchId": "chemistry",
+  "title": "Lipids minerals pancreatic and cardiac markers",
+  "subtitle": "Volume 7 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Lipids minerals pancreatic and cardiac markers",
+    "Chemical Pathology"
+  ],
+  "sources": [
+    {
+      "id": "v7-c1",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results and method-specific interference tables. https://ngsp.org/factors.asp and https://ngsp.org/interf.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v7-c2",
+      "title": "[SOURCE TIER UNCONFIRMED] NIDDK. eGFR equations for adults. https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "v7-c3",
+      "title": "[SOURCE TIER UNCONFIRMED] KDIGO. 2024 CKD evaluation and management guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "id": "v7-c4",
+      "title": "[SOURCE TIER UNCONFIRMED] Manchester University NHS Foundation Trust. Potential for biotin interference in immunoassays. https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "7.1 Lipids",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Measure cholesterol, triglycerides and HDL using verified enzymatic/differential methods and appropriate controls. Record fasting status when relevant to the selected pathway. Calculated LDL requires a named validated equation and applicability rules. The Friedewald equation in mg/dL is LDL = total cholesterol − HDL − triglycerides/5; in mmol/L use triglycerides/2.2. It is unsuitable with high triglycerides, classically at or above 400 mg/dL (about 4.5 mmol/L), and has limitations at low LDL and in other settings. Newer equations have different applicability limits. Direct LDL methods also require verification.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Example in mmol/L: total cholesterol 5.2, HDL 1.2 and triglycerides 1.1 gives calculated LDL 3.5. Non-HDL = total cholesterol − HDL = 4.0 mmol/L. Treatment targets depend on clinical risk and guideline; a laboratory reference interval is not a universal treatment goal.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "7.2 Calcium phosphate magnesium and urate",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use the method-approved specimen. Calcium colorimetry and ionised-calcium ISE answer different questions. Albumin and pH affect clinical interpretation; ionised calcium needs controlled collection and prompt handling. EDTA/citrate contamination can lower calcium. Do not substitute an unvalidated albumin-correction equation for measured ionised calcium in a critical patient. Phosphate and magnesium have age/matrix/haemolysis considerations. Uricase methods measure urate but require their specific interference review. Use assay-dependent units and clinical intervals.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "7.3 Pancreatic and cardiac assays",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Amylase and lipase assays use different substrates and method factors; results from different methods may not be interchangeable. They support a clinical diagnosis but do not establish it alone. High-sensitivity cardiac troponin methods have assay-specific detection limits and 99th-percentile decision limits, sometimes sex specific. Myocardial injury is not synonymous with myocardial infarction; clinical assessment and serial change matter. Use the institution's assay-specific sampling/interpretation pathway, not one universal delta or cutoff. Record sample timing and promptly communicate critical findings.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

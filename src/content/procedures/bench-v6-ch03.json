@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v6-ch03",
+  "departmentId": "histopathology",
+  "benchId": "tissue",
+  "title": "Processing and embedding",
+  "subtitle": "Volume 6 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Processing and embedding",
+    "Histopathology and Cytology"
+  ],
+  "sources": [
+    {
+      "id": "v6-a1",
+      "title": "[SOURCE TIER UNCONFIRMED] College of American Pathologists. Practical guide to specimen handling in surgical pathology. https://documents.cap.org/documents/practical-guide-specimen-handling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://documents.cap.org/documents/practical-guide-specimen-handling.pdf"
+    },
+    {
+      "id": "v6-a2",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Uniform labeling of blocks and slides in surgical pathology. https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/"
+    },
+    {
+      "id": "v6-a3",
+      "title": "[SOURCE TIER UNCONFIRMED] Leica Biosystems. 101 steps to better histology, technical educational guide. https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf"
+    },
+    {
+      "id": "v6-a4",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Principles of analytic validation of immunohistochemical assays. https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/"
+    },
+    {
+      "id": "v6-a5",
+      "title": "[SOURCE TIER UNCONFIRMED] IARC. Histopathology and cytopathology of the uterine cervix, digital atlas, 2004. https://screening.iarc.fr/atlascyto.php",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://screening.iarc.fr/atlascyto.php"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "3.1 Processing sequence",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The usual paraffin pathway moves fixed tissue through graded dehydration, a compatible clearing agent and molten paraffin infiltration. Water must be removed before a non-water-miscible clearing/paraffin stage. Each reagent's condition, tissue load, time, temperature and vacuum/pressure settings affect the result. Use a validated schedule for tissue type and size; small biopsies and fatty large samples do not necessarily share a schedule.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Check cassette security, instrument alarms and reagent rotation before starting. Reconcile the cassette count when unloading. An aborted cycle requires a documented recovery plan; do not simply repeat the entire programme without assessing the stage reached. Incomplete dehydration or clearing can produce soft, poorly infiltrated tissue. Excess heat and prolonged processing can make tissue brittle or impair ancillary tests.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "3.2 Embedding workflow",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1. Match cassette identity to the mould and block record.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Orient the diagnostic surface according to the block map. Place skin, mucosa, tubular structures and small biopsies with the required plane for sectioning.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Transfer every tissue fragment using clean tools; inspect cassette and mould for retained pieces.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Position tissue flat without overlapping and attach the labelled cassette base.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Cool the block appropriately and inspect for complete enclosure, cracks and correct identity.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Orientation determines what the pathologist sees. Incorrectly embedded mucosa can conceal the epithelial–stromal relationship. Re-embedding should be authorised and documented rather than silently producing a different plane. Clean tools and wax surfaces between cases to reduce foreign-tissue contamination. [A3]",
+          "sourceIds": [
+            "v6-a3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

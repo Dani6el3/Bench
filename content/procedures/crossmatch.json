@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 2,
+  "id": "crossmatch",
+  "bench": "blood-bank",
+  "department": "haematology",
+  "title": "Crossmatch — tube method",
+  "version": "2026.2-first-pass",
+  "updatedAt": "2026-10-01",
+  "status": "draft-local-confirmation",
+  "scope": "Educational first pass for UITH posting. No local SOP, original Crossmatch HTML, reagent insert or bench photographs verified. No LOCAL claims. Not an executable clinical SOP until local parameters are supplied.",
+  "blocks": [
+    {
+      "id": "aim",
+      "title": "1. Aim",
+      "claims": [
+        {
+          "text": "[STD] Assess recipient serum/plasma against donor red cells for serological incompatibility.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-serology"
+          ],
+          "confirmIds": []
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "title": "2. Principle",
+      "claims": [
+        {
+          "text": "[STD] IS chiefly checks ABO incompatibility. Incubation permits antibody binding; anti-IgG bridges IgG-coated cells after unbound globulin is washed away. Polyspecific AHG may additionally detect complement coating.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-serology"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Current UITH crossmatch SOP number, revision, approval date and permitted IS / incubation / AHG sequence; resolve differences with the actual insert.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "authority"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: AHG specificity (anti-IgG or polyspecific), brand, lot, expiry, storage and current insert; saline specification; enhancement reagent if required; IgG-sensitised check-cell product and control materials.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reagents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specimen",
+      "title": "3. Specimen",
+      "claims": [
+        {
+          "text": "[CONFIRM AT BENCH: Accepted serum or plasma, collection container/additive, minimum fill and usable volume (mL), collection-to-testing interval, storage temperature (°C), stability and repeat-sampling rules after transfusion or pregnancy.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "sample"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Action for identifier mismatch, missing collection time, incorrect container, clot in anticoagulated blood, insufficient volume, leakage and pre-existing haemolysis; emergency exceptions require named authorisation.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reject"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Donor segment-to-unit linkage, component type, ABO/RhD verification and historical antibody requirements for unit selection.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "donor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "4. Materials and Equipment",
+      "claims": [
+        {
+          "text": "[CONFIRM AT BENCH: Serological centrifuge make/model and validated setting (RCF or model-specific rpm and seconds); incubator/water bath make/model; calibrated thermometer, pipettes, timer and cell washer if used.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "equipment"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: AHG specificity (anti-IgG or polyspecific), brand, lot, expiry, storage and current insert; saline specification; enhancement reagent if required; IgG-sensitised check-cell product and control materials.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reagents"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Supply approved photographs of equipment labels, phase setup and graded reactions without patient or donor identifiers; record who verified each annotation.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "photos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "5. Safety and PPE",
+      "claims": [
+        {
+          "text": "[STD] Select protective measures through a task-specific risk assessment covering blood handling, splashes, centrifugation and waste.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-biosafety"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Bench PPE, splash protection, decontaminant and contact time, spill response, sharps disposal, exposure reporting and hand hygiene arrangements.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "safety"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "6. Procedure",
+      "claims": [
+        {
+          "text": "[STD] Teaching sequence only: pair identified recipient material with identified donor cells, perform the validated phases, read reactions and validate negative AHG tests.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-serology"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Current UITH crossmatch SOP number, revision, approval date and permitted IS / incubation / AHG sequence; resolve differences with the actual insert.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "authority"
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "Number / stage",
+          "Operating instruction and timing"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[STD] 1. Identity / acceptance",
+              "tier": "STD",
+              "sourceIds": [
+                "who-process"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Accepted serum or plasma, collection container/additive, minimum fill and usable volume (mL), collection-to-testing interval, storage temperature (°C), stability and repeat-sampling rules after transfusion or pregnancy.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "sample"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 2. Link donor and recipient",
+              "tier": "STD",
+              "sourceIds": [
+                "who-process"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Donor segment-to-unit linkage, component type, ABO/RhD verification and historical antibody requirements for unit selection.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "donor"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 3. Prepare test mixture",
+              "tier": "STD",
+              "sourceIds": [
+                "who-serology"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Donor-cell suspension concentration (%), recipient serum/plasma and cell volumes (µL or validated drops), order of addition, enhancement volume and compatibility with sample type.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "mix"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 4. IS",
+              "tier": "STD",
+              "sourceIds": [
+                "who-serology"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: IS centrifugation setting/duration, resuspension technique, reading interval, haemolysis assessment and grading chart.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "spin"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 5. Incubation",
+              "tier": "STD",
+              "sourceIds": [
+                "who-serology"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Whether a 37°C stage applies; target temperature/tolerance (°C), incubation duration (min), enhancement medium and whether a separate pre-AHG reading is required.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "incubate"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 6. Washing",
+              "tier": "STD",
+              "sourceIds": [
+                "who-serology"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Wash solution, volume (mL), cycle count, centrifugation, decanting and allowed delay before AHG addition.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "wash"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 7. AHG",
+              "tier": "STD",
+              "sourceIds": [
+                "who-serology"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: AHG volume, post-AHG spin setting/duration, resuspension and maximum reading delay; handling of haemolysis or weak/mixed-field findings.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "ahg"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 8. Validate negative AHG",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Check-cell volume, spin/read conditions, required reaction strength and restart point after failure; daily/batch positive and negative controls, lot acceptance, frequency and corrective action.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "controls"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 9. Review and authorise",
+              "tier": "STD",
+              "sourceIds": [
+                "who-process"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Approved compatibility wording, phase/grade fields, unit number, patient identifiers, component, dates/times, operator/verifier, sample expiry, issue authorisation and critical-result communication/read-back.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "report"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "qc",
+      "title": "7. Quality Control",
+      "claims": [
+        {
+          "text": "[STD] Treat reaction grades as qualitative/semiquantitative observations. Do not apply concentration-based Levey–Jennings limits or Westgard rules to 0–4+ grades. Use appropriate positive/negative control material and record acceptability before reporting.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-qms"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Negative tube AHG reactions need IgG-sensitised check-cell validation. An inadequate check-cell reaction invalidates the negative test.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-model"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] EQA assesses performance against an external comparison; document findings and corrective action.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-eqa"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Check-cell volume, spin/read conditions, required reaction strength and restart point after failure; daily/batch positive and negative controls, lot acceptance, frequency and corrective action.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "controls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "8. Results / Reference Range",
+      "claims": [
+        {
+          "text": "[STD] No concentration unit or numeric reference interval applies to this qualitative compatibility conclusion. Retain individual reaction observations.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-qms"
+          ],
+          "confirmIds": []
+        }
+      ],
+      "table": {
+        "columns": [
+          "Finding",
+          "Interpretation / action"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[STD] Agglutination or reaction-associated haemolysis",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Serological incompatibility: withhold routine compatible reporting; investigate.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[STD] Nonreactive phases; required controls acceptable",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Supports serological compatibility within the completed method.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[STD] Negative AHG; check cells inadequate",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Invalid: investigate and repeat; no compatible conclusion.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-model"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[CONFIRM AT BENCH: AHG volume, post-AHG spin setting/duration, resuspension and maximum reading delay; handling of haemolysis or weak/mixed-field findings.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "ahg"
+              ]
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Approved compatibility wording, phase/grade fields, unit number, patient identifiers, component, dates/times, operator/verifier, sample expiry, issue authorisation and critical-result communication/read-back.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "report"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reporting",
+      "title": "9. Reporting",
+      "claims": [
+        {
+          "text": "[STD] Traceability must connect the patient, sample, tested unit and issue record. Testing does not replace bedside identity checks.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-process"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Approved compatibility wording, phase/grade fields, unit number, patient identifiers, component, dates/times, operator/verifier, sample expiry, issue authorisation and critical-result communication/read-back.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "report"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Routine/urgent turnaround target (min), start/end definition, escalation contacts, result retention and emergency release documentation.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "tat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "significance",
+      "title": "10. Clinical Significance",
+      "claims": [
+        {
+          "text": "[STD] Incompatible red-cell transfusion can cause serious haemolytic reactions. Compatibility testing is one safety barrier; it does not replace infection screening, appropriate prescribing or safe storage.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-clinical"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] A compatible crossmatch does not guarantee normal donor-cell survival or prevent subsequent alloimmunisation.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-model"
+          ],
+          "confirmIds": []
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "11. Sources of Error and Troubleshooting",
+      "claims": [
+        {
+          "text": "[STD] Insufficient washing can leave globulin that neutralises AHG, producing false reassurance.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-serology"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Identity errors undermine an otherwise correct analytical result; resolve identification before routine issue.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-process"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Wash solution, volume (mL), cycle count, centrifugation, decanting and allowed delay before AHG addition.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "wash"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Check-cell volume, spin/read conditions, required reaction strength and restart point after failure; daily/batch positive and negative controls, lot acceptance, frequency and corrective action.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "controls"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Action for identifier mismatch, missing collection time, incorrect container, clot in anticoagulated blood, insufficient volume, leakage and pre-existing haemolysis; emergency exceptions require named authorisation.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases",
+      "title": "12. Clinical Case Scenarios",
+      "claims": []
+    },
+    {
+      "id": "qa",
+      "title": "13. Q&A Bank",
+      "claims": []
+    },
+    {
+      "id": "references",
+      "title": "14. References",
+      "claims": []
+    }
+  ],
+  "cases": [
+    {
+      "id": "failed-validation",
+      "title": "Negative is not yet valid",
+      "scenario": "Illustrative case: a crossmatch tube looks nonreactive; added check cells also look nonreactive.",
+      "questions": [
+        "Can compatibility be reported?",
+        "Which local instructions determine the repeat sequence?"
+      ],
+      "answer": {
+        "text": "[STD] The negative AHG result is invalid. Investigate and repeat under the approved method.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-model"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "identity-conflict",
+      "title": "A satisfactory tube, an uncertain identity",
+      "scenario": "Illustrative case: the request and specimen carry different hospital numbers.",
+      "questions": [
+        "Can a satisfactory reaction resolve the mismatch?",
+        "Which rejection or emergency pathway applies?"
+      ],
+      "answer": {
+        "text": "[STD] Resolve the patient–sample identity discrepancy; an analytical result cannot establish identity.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-process"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "unverified-recipe",
+      "title": "Two different incubation instructions",
+      "scenario": "Illustrative case: a teaching handout and the bottle insert give different incubation instructions.",
+      "questions": [
+        "Which method was locally validated?",
+        "Does the local SOP match the actual reagent and enhancement system?"
+      ],
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Current UITH crossmatch SOP number, revision, approval date and permitted IS / incubation / AHG sequence; resolve differences with the actual insert.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "authority"
+        ]
+      }
+    }
+  ],
+  "qa": [
+    {
+      "id": "pair",
+      "kind": "recall",
+      "question": "Which materials form the major serological crossmatch?",
+      "answer": {
+        "text": "[STD] Recipient serum/plasma and donor red cells.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-serology"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "mechanism",
+      "kind": "reasoning",
+      "question": "Why can anti-IgG reveal sensitisation?",
+      "answer": {
+        "text": "[STD] It links IgG-coated cells into visible agglutinates.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-serology"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "wash",
+      "kind": "reasoning",
+      "question": "Why is washing important?",
+      "answer": {
+        "text": "[STD] It removes globulin that could neutralise AHG.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-serology"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "invalid",
+      "kind": "viva",
+      "question": "AHG negative, check cells negative: report?",
+      "answer": {
+        "text": "[STD] Invalid; repeat after investigation.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-model"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "range",
+      "kind": "recall",
+      "question": "What is the normal numerical crossmatch range?",
+      "answer": {
+        "text": "[STD] None: report qualitative compatibility with valid controls.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-qms"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "westgard",
+      "kind": "reasoning",
+      "question": "Should 1+, 2+ and 3+ be treated as quantitative QC concentrations?",
+      "answer": {
+        "text": "[STD] No. Use the qualitative/semiquantitative control framework.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-qms"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "identity",
+      "kind": "viva",
+      "question": "Can a correct test compensate for a mismatched identifier?",
+      "answer": {
+        "text": "[STD] No; establish the correct patient–sample linkage.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-process"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "volume",
+      "kind": "viva",
+      "question": "What recipient and donor-cell volumes apply here?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Donor-cell suspension concentration (%), recipient serum/plasma and cell volumes (µL or validated drops), order of addition, enhancement volume and compatibility with sample type.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "mix"
+        ]
+      }
+    },
+    {
+      "id": "time",
+      "kind": "recall",
+      "question": "What is the incubation duration?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Whether a 37°C stage applies; target temperature/tolerance (°C), incubation duration (min), enhancement medium and whether a separate pre-AHG reading is required.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "incubate"
+        ]
+      }
+    },
+    {
+      "id": "sample-life",
+      "kind": "viva",
+      "question": "How long is this sample valid after a recent transfusion?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Accepted serum or plasma, collection container/additive, minimum fill and usable volume (mL), collection-to-testing interval, storage temperature (°C), stability and repeat-sampling rules after transfusion or pregnancy.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "sample"
+        ]
+      }
+    },
+    {
+      "id": "urgent",
+      "kind": "viva",
+      "question": "Who authorises emergency release and how is it documented?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Routine/urgent turnaround target (min), start/end definition, escalation contacts, result retention and emergency release documentation.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "tat"
+        ]
+      }
+    },
+    {
+      "id": "grade",
+      "kind": "reasoning",
+      "question": "What qualifies as an acceptable check-cell reaction?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Check-cell volume, spin/read conditions, required reaction strength and restart point after failure; daily/batch positive and negative controls, lot acceptance, frequency and corrective action.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "controls"
+        ]
+      }
+    }
+  ],
+  "confirmFlags": [
+    {
+      "id": "authority",
+      "priority": "high",
+      "check": "Current UITH crossmatch SOP number, revision, approval date and permitted IS / incubation / AHG sequence; resolve differences with the actual insert.",
+      "evidence": "Signed SOP and current manufacturer insert"
+    },
+    {
+      "id": "sample",
+      "priority": "high",
+      "check": "Accepted serum or plasma, collection container/additive, minimum fill and usable volume (mL), collection-to-testing interval, storage temperature (°C), stability and repeat-sampling rules after transfusion or pregnancy.",
+      "evidence": "Sample acceptance SOP"
+    },
+    {
+      "id": "reject",
+      "priority": "high",
+      "check": "Action for identifier mismatch, missing collection time, incorrect container, clot in anticoagulated blood, insufficient volume, leakage and pre-existing haemolysis; emergency exceptions require named authorisation.",
+      "evidence": "Rejection and emergency specimen policy"
+    },
+    {
+      "id": "donor",
+      "priority": "high",
+      "check": "Donor segment-to-unit linkage, component type, ABO/RhD verification and historical antibody requirements for unit selection.",
+      "evidence": "Unit selection and traceability SOP"
+    },
+    {
+      "id": "equipment",
+      "priority": "routine",
+      "check": "Serological centrifuge make/model and validated setting (RCF or model-specific rpm and seconds); incubator/water bath make/model; calibrated thermometer, pipettes, timer and cell washer if used.",
+      "evidence": "Equipment register and validation records"
+    },
+    {
+      "id": "reagents",
+      "priority": "high",
+      "check": "AHG specificity (anti-IgG or polyspecific), brand, lot, expiry, storage and current insert; saline specification; enhancement reagent if required; IgG-sensitised check-cell product and control materials.",
+      "evidence": "In-use bottles and lot-specific/current inserts"
+    },
+    {
+      "id": "mix",
+      "priority": "high",
+      "check": "Donor-cell suspension concentration (%), recipient serum/plasma and cell volumes (µL or validated drops), order of addition, enhancement volume and compatibility with sample type.",
+      "evidence": "Validated tube-method worksheet"
+    },
+    {
+      "id": "spin",
+      "priority": "high",
+      "check": "IS centrifugation setting/duration, resuspension technique, reading interval, haemolysis assessment and grading chart.",
+      "evidence": "Centrifuge programme and reading SOP"
+    },
+    {
+      "id": "incubate",
+      "priority": "high",
+      "check": "Whether a 37°C stage applies; target temperature/tolerance (°C), incubation duration (min), enhancement medium and whether a separate pre-AHG reading is required.",
+      "evidence": "Local SOP plus actual enhancement insert"
+    },
+    {
+      "id": "wash",
+      "priority": "high",
+      "check": "Wash solution, volume (mL), cycle count, centrifugation, decanting and allowed delay before AHG addition.",
+      "evidence": "AHG insert and washing validation"
+    },
+    {
+      "id": "ahg",
+      "priority": "high",
+      "check": "AHG volume, post-AHG spin setting/duration, resuspension and maximum reading delay; handling of haemolysis or weak/mixed-field findings.",
+      "evidence": "Current AHG insert and grading SOP"
+    },
+    {
+      "id": "controls",
+      "priority": "high",
+      "check": "Check-cell volume, spin/read conditions, required reaction strength and restart point after failure; daily/batch positive and negative controls, lot acceptance, frequency and corrective action.",
+      "evidence": "QC SOP and check-cell insert"
+    },
+    {
+      "id": "report",
+      "priority": "high",
+      "check": "Approved compatibility wording, phase/grade fields, unit number, patient identifiers, component, dates/times, operator/verifier, sample expiry, issue authorisation and critical-result communication/read-back.",
+      "evidence": "Report template and release policy"
+    },
+    {
+      "id": "tat",
+      "priority": "routine",
+      "check": "Routine/urgent turnaround target (min), start/end definition, escalation contacts, result retention and emergency release documentation.",
+      "evidence": "Service agreement and emergency issue SOP"
+    },
+    {
+      "id": "safety",
+      "priority": "routine",
+      "check": "Bench PPE, splash protection, decontaminant and contact time, spill response, sharps disposal, exposure reporting and hand hygiene arrangements.",
+      "evidence": "Local risk assessment and biosafety SOP"
+    },
+    {
+      "id": "photos",
+      "priority": "routine",
+      "check": "Supply approved photographs of equipment labels, phase setup and graded reactions without patient or donor identifiers; record who verified each annotation.",
+      "evidence": "De-identified bench photographs"
+    }
+  ],
+  "sources": [
+    {
+      "id": "who-serology",
+      "tier": "STD",
+      "title": "WHO — Safe Blood and Blood Products, Module 3: Blood Group Serology",
+      "version": "Reprinted 2009",
+      "url": "https://cdn.who.int/media/docs/default-source/blood-transfusion-safety/guidelines-and-principles-for-safe-blood-transfusion-practice-module-3-.pdf?sfvrsn=e942e4c9_1",
+      "locator": "Sections 3.4, 6.5, 7.16 and 7.21; Appendix 1",
+      "limitations": "Historical teaching reference, not a 2026 UITH SOP. Do not import its operating parameters or older alternative-method advice."
+    },
+    {
+      "id": "who-model",
+      "tier": "STD",
+      "title": "WHO — Model Standard Operating Procedures for Blood Transfusion Services",
+      "version": "2002",
+      "url": "https://iris.who.int/bitstream/handle/10665/205533/B0235.pdf?sequence=1",
+      "locator": "SP 002: Antiglobulin cross-match; interpretation, limitations and documentation",
+      "limitations": "Historical model. Indexed WHO-hosted extract verified; full PDF retrieval unavailable. Used only for explicit interpretation/control statements; no example volumes adopted."
+    },
+    {
+      "id": "who-qms",
+      "tier": "STD",
+      "title": "WHO — Laboratory Quality Management System handbook",
+      "version": "2011",
+      "url": "https://www.who.int/publications/i/item/9789241548274",
+      "locator": "Chapters 7–8; qualitative and semiquantitative QC",
+      "limitations": "General laboratory quality framework, not a reagent-specific QC prescription."
+    },
+    {
+      "id": "who-process",
+      "tier": "STD",
+      "title": "WHO — Clinical transfusion process and patient safety",
+      "version": "WHO/EHT/10.05, 2010",
+      "url": "https://www.who.int/publications/i/item/WHO-EHT-10.05",
+      "locator": "Clinical transfusion chain: identification, sampling, testing and issue",
+      "limitations": "General safety guidance; local workflow not verified."
+    },
+    {
+      "id": "who-biosafety",
+      "tier": "STD",
+      "title": "WHO — Laboratory Biosafety Manual",
+      "version": "4th edition, 2020",
+      "url": "https://www.who.int/publications/i/item/9789240011311",
+      "locator": "Risk-based biosafety framework",
+      "limitations": "PPE and disinfectant choices require local risk assessment."
+    },
+    {
+      "id": "who-clinical",
+      "tier": "STD",
+      "title": "WHO — The Clinical Use of Blood: Handbook",
+      "version": "2001",
+      "url": "https://iris.who.int/bitstream/handle/10665/42396/9241545399.pdf?sequence=1",
+      "locator": "Blood safety and risks of red-cell transfusion, printed p. 5",
+      "limitations": "Historical general safety principles; not a current product-selection policy."
+    },
+    {
+      "id": "who-eqa",
+      "tier": "STD",
+      "title": "WHO — External quality assessment of transfusion laboratory practice",
+      "version": "2004",
+      "url": "https://www.who.int/publications/i/item/9241591250",
+      "locator": "Overview: EQA in blood group serology",
+      "limitations": "No claim that UITH participates in any particular scheme."
+    }
+  ]
+}

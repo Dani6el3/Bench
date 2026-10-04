@@ -1,0 +1,379 @@
+{
+  "failures": [],
+  "minimum": 7.31,
+  "results": [
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Skip to content"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 3,
+      "text": "bench."
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Available offline"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Last synced Sep 30, 11:25 PM"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 3,
+      "text": "Home"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Search a test, reagent, organism, range…"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Recent"
+    },
+    {
+      "pass": true,
+      "ratio": 12,
+      "required": 4.5,
+      "text": "CLED"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Try"
+    },
+    {
+      "pass": true,
+      "ratio": 12,
+      "required": 4.5,
+      "text": "AHG"
+    },
+    {
+      "pass": true,
+      "ratio": 12,
+      "required": 4.5,
+      "text": "CLED"
+    },
+    {
+      "pass": true,
+      "ratio": 12,
+      "required": 4.5,
+      "text": "Ranges"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "PICK UP WHERE YOU LEFT OFF"
+    },
+    {
+      "pass": true,
+      "ratio": 7.31,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Blood Transfusion Science"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 3,
+      "text": "Crossmatch"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Continue reading"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Procedure"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Reading position"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Section 4 of 12"
+    },
+    {
+      "pass": true,
+      "ratio": 9.06,
+      "required": 4.5,
+      "text": "Start Bench Mode"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Make this your bench"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 4.5,
+      "text": "Pin a bench"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 4.5,
+      "text": "Find your department"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 4.5,
+      "text": "View all"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Phlebotomy"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "1 bench"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "2 benches"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Microbiology"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "2 benches"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Chemical Pathology"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "1 bench"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Histopathology"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "1 bench"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 4.5,
+      "text": "At your fingertips"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "REFERENCE TOOLS"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Dilution calculator"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "C₁V₁ = C₂V₂ · arithmetic only"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Gram-stain guide"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "GNB · GPB · GNC · GPC"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Compatibility checks"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Interpretation & control validity"
+    },
+    {
+      "pass": true,
+      "ratio": 16.02,
+      "required": 4.5,
+      "text": "Your manual library"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "2 educational manuals"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Haematology"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Crossmatch"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Tube method · IS / 37°C / AHG"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "7 steps"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Educational · local review needed"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Microbiology"
+    },
+    {
+      "pass": true,
+      "ratio": 14.45,
+      "required": 4.5,
+      "text": "Urine MCS"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Microscopy · Culture · Sensitivity"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "8 steps"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Educational · local review needed"
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "Made for learning at the bench."
+    },
+    {
+      "pass": true,
+      "ratio": 9.97,
+      "required": 4.5,
+      "text": "About Bench"
+    },
+    {
+      "pass": true,
+      "ratio": 12,
+      "required": 4.5,
+      "text": "Home"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Benches"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Search"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Study"
+    },
+    {
+      "pass": true,
+      "ratio": 8.99,
+      "required": 4.5,
+      "text": "Me"
+    }
+  ],
+  "tested": 62
+}

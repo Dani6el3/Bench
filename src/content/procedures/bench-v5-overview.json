@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v5-overview",
+  "departmentId": "microbiology",
+  "benchId": "parasitology",
+  "title": "Parasitology and Medical Mycology · introduction & local checklist",
+  "subtitle": "Volume 5 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Parasitology and Medical Mycology · introduction & local checklist",
+    "Parasitology and Medical Mycology"
+  ],
+  "sources": [
+    {
+      "id": "v5-p1",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen diagnostic procedures. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html"
+    },
+    {
+      "id": "v5-p2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen microscopic examination. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html"
+    },
+    {
+      "id": "v5-p3",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Malaria. https://www.cdc.gov/dpdx/malaria/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+    },
+    {
+      "id": "v5-p4",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen collection. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "v5-p5",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen processing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "v5-p6",
+      "title": "[STD] WHO Essential Diagnostics List. Fungal microscopy by KOH preparation. https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Volume introduction",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Bench Manual of Medical Laboratory Practice",
+          "text": "From the supplied manual.",
+          "tone": "info",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Volume 5: Parasitology and Medical Mycology",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Educational edition 1.0 • 2 October 2026 • Specialist review required before clinical adoption",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "This bench requires careful microscopy, suitable collection and a structured search. A negative examination means no organisms were detected within that method's sampling limits. Geography, exposure, immune status and treatment help select the investigation. This volume complements the organism identification and culture safeguards in Volume 4.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "UITH department configuration",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: bench available at uith]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: location or room]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: supervisor name and designation]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: staff authorised to release results]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: equipment inventory]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: waste handling and disposal]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: emergency contacts]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: controlled sop index reference]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: eqa or proficiency scheme]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: stain dilution and time]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: parasite density method]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: rdt brand and lot]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: concentration method]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[CONFIRM AT BENCH: fungal media and stains]",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

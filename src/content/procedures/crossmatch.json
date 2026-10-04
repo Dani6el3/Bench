@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.1-educational",
+  "updatedAt": "2026-09-29",
+  "status": "educational",
+  "id": "crossmatch",
+  "departmentId": "haematology",
+  "benchId": "blood-bank",
+  "title": "Crossmatch",
+  "subtitle": "Tube method · IS / 37°C / AHG",
+  "category": "Compatibility testing",
+  "summary": "Understand the compatibility workflow, phase interpretation and controls before reporting a tube crossmatch.",
+  "localReview": "Educational seed. Daniel’s original Crossmatch HTML has not been supplied. Reagent-specific and UITH approval details are missing.",
+  "keywords": [
+    "crossmatch",
+    "cross match",
+    "blood bank",
+    "compatibility",
+    "AHG",
+    "IAT",
+    "IS",
+    "anti-human globulin",
+    "Coombs",
+    "IgG",
+    "check cells",
+    "saline",
+    "37°C",
+    "centrifuge",
+    "agglutination"
+  ],
+  "sources": [
+    {
+      "id": "brief",
+      "title": "Daniel James · project brief",
+      "version": "2026 task instructions",
+      "note": "Confirms tube crossmatch phase names only. Original Crossmatch HTML, local SOP and bench photos not supplied."
+    },
+    {
+      "id": "cbs",
+      "title": "Canadian Blood Services · Pre-transfusion testing",
+      "version": "Clinical Guide, Chapter 8 · 2019",
+      "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing",
+      "note": "Educational principles; Canadian policies are not substituted for UITH policy."
+    },
+    {
+      "id": "ahg",
+      "title": "Anti-Human Globulin Anti-IgG (Rabbit) · package insert",
+      "version": "FDA-hosted insert · 2017 listing",
+      "url": "https://www.fda.gov/media/107535/download",
+      "note": "Reagent-specific example, not the confirmed UITH reagent. Do not transfer volumes or timings to another product."
+    },
+    {
+      "id": "jpac",
+      "title": "JPAC · Pre-transfusion testing",
+      "version": "Online Red Book §13.3 · accessed 29 September 2026",
+      "url": "https://www.transfusionguidelines.org/red-book/chapter-13-patient-testing-red-cell-immunohaematology/13-3-pre-transfusion-testing/.pdf"
+    }
+  ],
+  "localRequirements": [
+    "Original Crossmatch manual and authorised UITH SOP",
+    "Patient-sample validity and donor-segment checks",
+    "Cell suspension, serum/plasma ratio, enhancement reagent and reagent brand",
+    "Incubation duration, centrifugation, washing and AHG volumes",
+    "Reaction grading chart, controls and escalation rules"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Aim",
+      "summary": "Assess donor–recipient red-cell compatibility.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A serological crossmatch tests donor red cells against recipient plasma as part of pre-transfusion testing. It complements ABO/RhD typing and antibody investigation; it does not replace them.",
+          "sourceIds": ["cbs"]
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "title": "Principle",
+      "summary": "Different phases reveal different reaction mechanisms.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The supplied project brief specifies immediate-spin, 37°C and AHG phases. Their exact implementation depends on the validated tube method, enhancement medium and reagent insert.",
+          "sourceIds": ["brief"]
+        },
+        {
+          "type": "text",
+          "text": "In an indirect antiglobulin method, IgG may coat red cells during incubation. Washing removes unbound protein; anti-IgG reagent makes sensitisation detectable by agglutination.",
+          "sourceIds": ["ahg"]
+        },
+        {
+          "type": "text",
+          "text": "Prior antibodies and complex serology influence the investigation. Autoantibodies and therapeutic monoclonal antibodies can interfere; unresolved reactions require specialist review.",
+          "sourceIds": ["jpac"]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Materials & equipment",
+      "summary": "Reagent identity is part of the method.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Recipient specimen, request and transfusion history; uniquely linked donor segment.",
+            "Labelled tubes, transfer devices, validated centrifuge and temperature-controlled incubation equipment.",
+            "Approved saline, AHG reagent and IgG-sensitised check cells appropriate to the method.",
+            "Enhancement reagent if specified, controls and the authorised reaction-grading chart."
+          ],
+          "sourceIds": ["brief"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "CONFIRM AT BENCH",
+          "text": "These are a proposed equipment/reagent checklist, not a verified UITH inventory. Record brands, models and current inserts before clinical use.",
+          "sourceIds": ["brief"]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "Procedure",
+      "summary": "Seven teaching stages; exact local parameters are withheld.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Rehearse the workflow below. This is not a substitute for the missing local tube-method instruction. No operational volume or incubation duration is inferred.",
+          "sourceIds": ["brief"]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Results / interpretation",
+      "summary": "A negative appearance requires valid controls.",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Interpretation checkpoints",
+          "columns": ["Finding", "Meaning / next action"],
+          "rows": [
+            [
+              "Reactive donor–recipient test",
+              "Investigate before routine release; follow the authorised escalation pathway."
+            ],
+            [
+              "No visible AHG reaction",
+              "Validate the negative test with the required check-cell procedure."
+            ],
+            [
+              "Check cells fail to react",
+              "The negative AHG result is invalid; repeat as required by the reagent method."
+            ],
+            [
+              "Discordant or ambiguous finding",
+              "Document the phase and pattern; obtain senior review."
+            ]
+          ],
+          "sourceIds": ["ahg", "jpac"]
+        },
+        {
+          "type": "visual",
+          "kind": "agglutination",
+          "caption": "Conceptual cluster scale only. Local grading chart and weak/mixed-field definitions: [CONFIRM AT BENCH].",
+          "sourceIds": ["brief"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "No numeric reference interval",
+          "text": "Crossmatch is interpreted as a compatibility investigation, not a concentration with a normal range. A grade alone is not authority to issue a unit.",
+          "sourceIds": ["cbs"]
+        }
+      ]
+    },
+    {
+      "id": "significance",
+      "title": "Clinical significance",
+      "summary": "Interpret within the complete transfusion history.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Clinically significant antibodies may require selection of antigen-negative units followed by serological compatibility testing. Urgent release outside the routine pathway is an authorised clinical decision, not a student decision based on this app.",
+          "sourceIds": ["cbs"]
+        }
+      ]
+    },
+    {
+      "id": "qc",
+      "title": "Quality control",
+      "summary": "Validate negative reactions and the testing system.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use the reagent’s required controls. In a tube anti-IgG method, IgG-sensitised cells must react when added to a negative AHG test; failure means the negative result cannot be accepted.",
+          "sourceIds": ["ahg"]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Verify specimen and unit traceability.",
+            "Confirm equipment checks, reagent storage, expiry and lot acceptance.",
+            "Document phase results and control outcomes using the local SOP."
+          ],
+          "sourceIds": ["brief"]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "Troubleshooting",
+      "summary": "Do not hide unexpected reactions behind a final label.",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Checks before accepting a result",
+          "columns": ["Problem", "Check"],
+          "rows": [
+            [
+              "Negative control validation fails",
+              "Washing, AHG addition/activity and check-cell handling."
+            ],
+            [
+              "Unexpected broad reactivity",
+              "Clinical history, autoantibody or treatment-related interference."
+            ],
+            [
+              "Tube identity uncertain",
+              "Stop and restore traceability; do not infer identity from position."
+            ]
+          ],
+          "sourceIds": ["ahg", "jpac", "brief"]
+        }
+      ]
+    },
+    {
+      "id": "cases",
+      "title": "Clinical cases",
+      "summary": "Illustrative cases for supervision.",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · negative AHG, failed check cells",
+          "text": "A tube appears negative but the required check cells do not react. The negative test is not validated. Investigate and repeat under the approved method rather than reporting compatibility.",
+          "sourceIds": ["ahg"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · antibody history",
+          "text": "A patient has a history of a clinically significant antibody. A currently reassuring screen does not erase that history; follow the appropriate unit-selection and compatibility pathway.",
+          "sourceIds": ["cbs"]
+        },
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Case · interfering therapy",
+          "text": "Unexpected reactivity occurs in a patient receiving a therapeutic monoclonal antibody. Refer the history and pattern for the validated specialist investigation.",
+          "sourceIds": ["jpac"]
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "title": "Bench Q&A",
+      "summary": "Self-check the reasoning, not just the phase names.",
+      "blocks": []
+    },
+    {
+      "id": "photos",
+      "title": "Bench photos",
+      "summary": "Original manual and photographs still needed.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "No images have been supplied. Add actual tube-phase and grading photographs only with their verified captions and source. The cluster graphic is deliberately labelled schematic.",
+          "sourceIds": ["brief"]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local review",
+      "summary": "External principles; local operating method unconfirmed.",
+      "blocks": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "identity",
+      "title": "Verify identity and history",
+      "action": "Match recipient, request and donor identifiers. Review the available antibody and transfusion history against the local acceptance policy.",
+      "why": "An analytically correct test on the wrong material cannot establish compatibility.",
+      "sourceIds": ["brief"],
+      "caution": "Sample validity and history rules: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "prepare",
+      "title": "Prepare the labelled test",
+      "action": "Set up recipient material and donor cells using the validated suspension and ratio. Check the reagent instructions before adding any enhancement medium.",
+      "why": "The selected method determines the preparation.",
+      "sourceIds": ["brief"],
+      "caution": "Suspension, ratio and reagent brand: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "is",
+      "title": "Immediate-spin phase",
+      "action": "Follow the local immediate-spin procedure and record the observed reaction. Resolve unexpected reactivity before proceeding under the authorised pathway.",
+      "why": "Phase-level records preserve where a problem first appeared.",
+      "sourceIds": ["brief"],
+      "caution": "Centrifugation and reading method: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "warm",
+      "title": "37°C phase",
+      "action": "Use the prescribed incubation system and enhancement method. Record the incubation start and end and any required phase observation.",
+      "why": "Incubation conditions are part of the validated method.",
+      "sourceIds": ["brief"],
+      "caution": "37°C phase named in project brief; time and tolerance require local confirmation.",
+      "timerLabel": "37°C incubation"
+    },
+    {
+      "id": "ahg",
+      "title": "Wash and perform the AHG phase",
+      "action": "Complete the prescribed washing sequence, then add the correct AHG reagent and read using its instructions.",
+      "why": "Unbound protein can compromise the AHG stage.",
+      "sourceIds": ["ahg"],
+      "caution": "Wash count, volumes, timing and centrifugation: [CONFIRM AT BENCH]."
+    },
+    {
+      "id": "validate",
+      "title": "Validate a negative AHG result",
+      "action": "Use the required IgG-sensitised check-cell procedure. If the check cells do not react as required, reject the unvalidated negative result.",
+      "why": "A negative appearance alone is insufficient.",
+      "sourceIds": ["ahg"]
+    },
+    {
+      "id": "review",
+      "title": "Review and document",
+      "action": "Review all phase and control findings. Record the approved interpretation and escalate unresolved discrepancies before routine issue.",
+      "why": "Reporting and release belong to the authorised compatibility pathway.",
+      "sourceIds": ["brief"]
+    }
+  ],
+  "qa": [
+    {
+      "id": "pair",
+      "question": "Which materials are paired in a serological crossmatch?",
+      "answer": "Donor red cells and recipient plasma are tested for compatibility.",
+      "sourceIds": ["cbs"]
+    },
+    {
+      "id": "ahg",
+      "question": "What is AHG detecting in an anti-IgG tube method?",
+      "answer": "It helps reveal IgG sensitisation of red cells that may not otherwise produce visible agglutination.",
+      "sourceIds": ["ahg"]
+    },
+    {
+      "id": "check",
+      "question": "Why add check cells to a negative AHG test?",
+      "answer": "Their expected reaction validates the negative stage. Failure to react invalidates that negative result.",
+      "sourceIds": ["ahg"]
+    },
+    {
+      "id": "history",
+      "question": "Can you ignore a previously detected clinically significant antibody?",
+      "answer": "No. Historical antibodies remain relevant to unit selection and the compatibility pathway.",
+      "sourceIds": ["cbs"]
+    },
+    {
+      "id": "timing",
+      "question": "What incubation time should you use?",
+      "answer": "Use the current validated local SOP and the actual reagent/ enhancement instructions. This seed intentionally supplies no universal duration.",
+      "sourceIds": ["brief"]
+    }
+  ]
+}

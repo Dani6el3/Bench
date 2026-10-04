@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v2-ch01",
+  "departmentId": "haematology",
+  "benchId": "general",
+  "title": "Full blood count",
+  "subtitle": "Volume 2 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Full blood count",
+    "Haematology"
+  ],
+  "sources": [
+    {
+      "id": "v2-h1",
+      "title": "[STD] WHO. Guideline on haemoglobin cutoffs to define anaemia in individuals and populations. 2024. https://www.who.int/publications/i/item/9789240088542",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240088542"
+    },
+    {
+      "id": "v2-h2",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results. https://ngsp.org/factors.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v2-h3",
+      "title": "[STD] WHO. Manual of basic techniques for a health laboratory. Second edition. 2003. Historical foundation for manual methods; use current validated local methods. https://www.who.int/publications/i/item/9241545305",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9241545305"
+    },
+    {
+      "id": "v2-h4",
+      "title": "[STD] WHO. Laboratory quality management system handbook. 2011. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Principle and specimen",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An automated full blood count, also called CBC or FBC, measures cellular concentrations and related indices. Impedance distinguishes cells by changes in electrical resistance; optical systems use light scatter and sometimes fluorescence. Haemoglobin is usually measured photometrically after lysis. Many indices are calculated rather than independently measured. Read the exact analyser's measurement principles and flag meanings.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Use correctly filled and promptly mixed EDTA blood within the validated stability period. Verify patient identity, clot absence, fill adequacy and collection conditions. Cold agglutination, platelet clumping, fragments, very high white cell counts and nucleated red cells may distort measurements or trigger flags.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Working procedure",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1. Perform start up, maintenance and background checks specified for the analyser. Review at least the required control levels against the laboratory's acceptance rules before patient release.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Inspect and gently mix the specimen. Confirm accession and patient details. Select the correct mode for adult, paediatric, capillary or prediluted material when applicable.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Present the tube using the approved closed or open sampling procedure. Confirm adequate aspiration and review alarms rather than repeatedly rerunning unexplained failures.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Examine counts, indices, histograms, scatterplots, flags, prior results and the locally defined delta checks. Request a film or other confirmatory work where the review rules require it.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Investigate implausible combinations before release. For platelet clumps, inspect the film and discuss a validated alternative specimen and any dilution correction. Do not simply report a low numerical platelet count without the limitation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6. Release through the authorised validation pathway with units, appropriate reference intervals and morphology comments. Communicate critical findings promptly under policy.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Reporting and interpretation",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Common units are haemoglobin g/L or g/dL, red cells ×10¹²/L, white cells and platelets ×10⁹/L, MCV fL, MCH pg and MCHC g/L or g/dL. A concentration result depends on plasma volume as well as cell mass. Interpret trends with hydration, pregnancy, transfusion and age in mind. Population anaemia cutoffs are clinical decision limits rather than an analyser reference interval. WHO updated its haemoglobin cutoff guidance in 2024; use the applicable age, sex, pregnancy and elevation provisions rather than one threshold for everyone. [H1]",
+          "sourceIds": [
+            "v2-h1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

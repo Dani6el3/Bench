@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v3-ch08",
+  "departmentId": "haematology",
+  "benchId": "blood-bank",
+  "title": "Suspected transfusion reaction",
+  "subtitle": "Volume 3 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Suspected transfusion reaction",
+    "Blood Transfusion Science"
+  ],
+  "sources": [
+    {
+      "id": "v3-t1",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Pretransfusion sample collection and compatibility testing. https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing"
+    },
+    {
+      "id": "v3-t2",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Component compatibility. https://www.lifeblood.com.au/health-professionals/products/component-compatibility",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+    },
+    {
+      "id": "v3-t3",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Transport of blood components. https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components"
+    },
+    {
+      "id": "v3-t4",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Management of suspected reactions. https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "8.1 Immediate laboratory response",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The clinical team stops the transfusion and assesses the patient according to its emergency pathway. The laboratory urgently verifies the patient, request, compatibility label and component identity; asks for the reaction details and samples required by policy; preserves the implicated component and giving set for investigation; and alerts the transfusion lead. Do not instruct staff to restart a component independently. [T4]",
+          "sourceIds": [
+            "v3-t4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Compare pre- and post-transfusion specimens for haemolysis and repeat required ABO, RhD, DAT and compatibility tests. Investigate biochemical evidence of haemolysis with the clinical team. If sepsis is suspected, coordinate patient cultures and component culture using the laboratory's approved aseptic procedure; unvalidated sampling can contaminate the bag. Quarantine related components as directed by the supplier and document notification.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Differentiate immediate haemolysis, febrile reactions, allergy/anaphylaxis, bacterial contamination, circulatory overload and lung injury with the clinical team. A negative DAT does not rule out every reaction. Delayed reactions may appear days later with a new antibody, declining haemoglobin or jaundice. Preserve results and report through haemovigilance. Closing a case requires a documented review and corrective actions where applicable.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

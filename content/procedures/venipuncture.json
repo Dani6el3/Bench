@@ -1,0 +1,1276 @@
+{
+  "schemaVersion": 2,
+  "id": "venipuncture",
+  "bench": "collection",
+  "department": "phlebotomy",
+  "title": "Venipuncture — vacuum and syringe",
+  "version": "2026.1-first-pass",
+  "updatedAt": "2026-10-01",
+  "status": "draft-local-confirmation",
+  "scope": "Routine adult peripheral venipuncture teaching draft. Tube mapping is user-reported. This is not an approved UITH operating SOP. Capillary/heel sampling, blood cultures, OGTT and needlestick response require their own manuals; local timings and device settings are unresolved.",
+  "blocks": [
+    {
+      "id": "aim",
+      "title": "1. Aim",
+      "claims": [
+        {
+          "text": "[STD] Collect a correctly identified venous specimen suitable for the requested examination.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-draw"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: UITH adult venipuncture SOP, revision, authorised collectors, supervision and permitted vacuum/syringe devices; compare against PRE02-Ed8 and manufacturer instructions.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "sop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "title": "2. Principle",
+      "claims": [
+        {
+          "text": "[STD] Vacuum tubes draw blood by a pressure difference; syringes require controlled aspiration and subsequent transfer.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-draw"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Order of draw limits additive carryover. It applies to both evacuated collection and syringe transfer.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-order"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Current reference: PRE02-Ed8 (2025) replaces GP41-Ed7 (2017).",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-current"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Verify all five reported cap/additive pairs against stocked labels: EDTA salt; red bottle material and absence/presence of clot activator or gel; lithium-heparin specification; fluoride/oxalate formulation; citrate concentration.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "tube-labels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specimen",
+      "title": "3. Specimen",
+      "claims": [
+        {
+          "text": "[STD] Venous blood; specimen preparation depends on the requested test and collection container.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-draw"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "fill"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Test-specific collection-to-separation/testing limit (min/h), clotting interval for serum, transport temperature (°C), light protection and sample storage.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "stability"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Written rejection/conditional-acceptance rules for mismatched/unlabelled specimens, wrong additive, clotting, haemolysis, insufficient volume, leakage and delayed transport; exception authority and recollection communication.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reject"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Test-specific fasting, posture/rest and medication requirements, timed-test instructions, difficult-access/limb restrictions and escalation after unsuccessful attempts.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "preparation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "4. Materials and Equipment",
+      "claims": [
+        {
+          "text": "[LOCAL] Reported tube mapping only; colours are not manufacturer specifications.",
+          "tier": "LOCAL",
+          "sourceIds": [
+            "daniel-tubes"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Actual safety needle gauge/device, holder, syringe and needle-free/safety transfer-device compatibility; winged-set dead-space/discard requirements if citrate is first.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "devices"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Validated syringe-to-tube transfer equipment and method. Confirm how the used sharp is made safe without manual exposed-needle manipulation; stop if a safe transfer route is unavailable.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "transfer"
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "Reported cap",
+          "Reported additive / description"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[LOCAL] Lavender",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[LOCAL] EDTA",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Red",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[LOCAL] Plain bottle",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Green",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[LOCAL] Lithium heparin",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Gray",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[LOCAL] Fluoride–oxalate",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Blue",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[LOCAL] Sodium citrate",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "safety",
+      "title": "5. Safety and PPE",
+      "claims": [
+        {
+          "text": "[STD] Use hand hygiene, gloves and single-use sterile equipment; keep a sharps container within reach. Assess splash protection for the task.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-injection"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Do not recap, bend, break or manually remove exposed used needles. Dispose of sharps at the point of care.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-precautions"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Report occupational exposure promptly and obtain urgent assessment.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-injection"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Immediate occupational-exposure reporting contact, after-hours location, assessment access, HBV/HCV/HIV evaluation and PEP pathway. A separate needlestick-response manual is pending.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "pep"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "6. Procedure",
+      "claims": [
+        {
+          "text": "[STD] Routine venous order: cultures → citrate → serum → heparin → EDTA → fluoride–oxalate.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-order"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Exception: verified nonadditive glass or non-clot-activator plastic serum containers may precede citrate. Clot-activator serum tubes must not. “Red” alone cannot resolve this distinction.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-order"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Blood-culture bottle brand and adult/paediatric bottle types, target/minimum blood volume (mL), skin/bottle antisepsis, sets/sites and transport. Separate blood-culture manual pending.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "culture"
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "Step / branch",
+          "Action",
+          "Timing / local parameter"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[STD] 1. Identify",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-id"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Match patient and specimen identity with the request.",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-id"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Required patient identifiers and bedside check, verbal/nonverbal identification, consent, barcode/manual label fields and mismatch escalation.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "identity"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 2. Prepare",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Explain, obtain consent, check allergies/fainting history and support the patient.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Test-specific fasting, posture/rest and medication requirements, timed-test instructions, difficult-access/limb restrictions and escalation after unsuccessful attempts.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "preparation"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 3. Select site",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Assess the vein; apply tourniquet.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Tourniquet maximum duration and release rule (s/min), local needle/site technique and haemostasis assessment; document site restrictions and adverse-event response.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "timing"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 4. Clean",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Clean the site; allow complete drying without touching it again.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Routine venipuncture antiseptic, concentration, contact time (s), drying instructions and allergy alternatives; do not apply this routine method to blood cultures.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "antisepsis"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 5A. Vacuum",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Enter the vein; stabilise the holder and fill successive tubes.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Actual safety needle gauge/device, holder, syringe and needle-free/safety transfer-device compatibility; winged-set dead-space/discard requirements if citrate is first.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "devices"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 5B. Syringe",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Aspirate gently; avoid forceful withdrawal.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Validated syringe-to-tube transfer equipment and method. Confirm how the used sharp is made safe without manual exposed-needle manipulation; stop if a safe transfer route is unavailable.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "transfer"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 6. Finish puncture",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Release tourniquet before withdrawing the needle; apply pressure and assess haemostasis.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Tourniquet maximum duration and release rule (s/min), local needle/site technique and haemostasis assessment; document site restrictions and adverse-event response.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "timing"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 7. Transfer / mix",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-order"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] For syringe collection, preserve the venous order during tube filling.",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-order"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "fill"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] 8. Label / transport",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[STD] Label in the patient’s presence; verify details, package and dispatch.",
+              "tier": "STD",
+              "sourceIds": [
+                "who-draw"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Collection record, collection/receipt times, collector ID, deviations, incident fields, routine/urgent delivery targets (min) and escalation contacts.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "record"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "qc",
+      "title": "7. Quality Control",
+      "claims": [
+        {
+          "text": "[STD] This collection procedure has no analytical control concentration. Levey–Jennings plots and Westgard rules belong to applicable analytical methods, not a venipuncture pass/fail score.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-quality"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Use collection-process indicators and investigate nonconformities; include competency, supplies and specimen handling.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-quality"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] ISO 15189:2022 maps collection, transport, receipt and storage to 7.2.4–7.2.7; quality indicators are addressed in 8.8.2.",
+          "tier": "STD",
+          "sourceIds": [
+            "iso"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Stock/expiry and device checks, competency assessment frequency, observed collection audit and locally agreed indicators for mislabelling, haemolysis, clotting, underfill and recollection.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "qc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "8. Results / Reference Range",
+      "claims": [
+        {
+          "text": "[STD] The output is a specimen, not an analyte result. No clinical reference interval applies to venipuncture itself.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-quality"
+          ],
+          "confirmIds": []
+        }
+      ],
+      "table": {
+        "columns": [
+          "Checkpoint",
+          "Decision needed before acceptance"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[STD] Identity",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-id"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Required patient identifiers and bedside check, verbal/nonverbal identification, consent, barcode/manual label fields and mismatch escalation.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "identity"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Correct reported tube/additive",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Verify all five reported cap/additive pairs against stocked labels: EDTA salt; red bottle material and absence/presence of clot activator or gel; lithium-heparin specification; fluoride/oxalate formulation; citrate concentration.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "tube-labels"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] Collection and handling",
+              "tier": "STD",
+              "sourceIds": [
+                "iso"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "fill"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] Receipt / specimen condition",
+              "tier": "STD",
+              "sourceIds": [
+                "iso"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Written rejection/conditional-acceptance rules for mismatched/unlabelled specimens, wrong additive, clotting, haemolysis, insufficient volume, leakage and delayed transport; exception authority and recollection communication.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "reject"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] Transport and storage",
+              "tier": "STD",
+              "sourceIds": [
+                "iso"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Test-specific collection-to-separation/testing limit (min/h), clotting interval for serum, transport temperature (°C), light protection and sample storage.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "stability"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reporting",
+      "title": "9. Reporting",
+      "claims": [
+        {
+          "text": "[STD] Maintain traceable patient–specimen identification.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-id"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Collection record, collection/receipt times, collector ID, deviations, incident fields, routine/urgent delivery targets (min) and escalation contacts.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "record"
+          ]
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Written rejection/conditional-acceptance rules for mismatched/unlabelled specimens, wrong additive, clotting, haemolysis, insufficient volume, leakage and delayed transport; exception authority and recollection communication.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "reject"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "significance",
+      "title": "10. Clinical Significance",
+      "claims": [
+        {
+          "text": "[STD] Collection errors can compromise specimen quality and subsequent clinical decisions.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-draw"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[STD] Additive carryover can alter results in later tubes.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-order"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: OGTT indication/population, prescribed glucose load, fasting preparation, timed specimens and handling; separate OGTT manual pending.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "ogtt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "11. Sources of Error and Troubleshooting",
+      "claims": [
+        {
+          "text": "[STD] Prevent unsafe sharps manipulation and blood exposure during transfer.",
+          "tier": "STD",
+          "sourceIds": [
+            "who-injection"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: Validated syringe-to-tube transfer equipment and method. Confirm how the used sharp is made safe without manual exposed-needle manipulation; stop if a safe transfer route is unavailable.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "transfer"
+          ]
+        }
+      ],
+      "table": {
+        "columns": [
+          "Problem to investigate",
+          "Required local decision"
+        ],
+        "rows": [
+          [
+            {
+              "text": "[STD] Patient/specimen identity discrepancy",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-id"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Required patient identifiers and bedside check, verbal/nonverbal identification, consent, barcode/manual label fields and mismatch escalation.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "identity"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[LOCAL] Red bottle described as “plain”, label unclear",
+              "tier": "LOCAL",
+              "sourceIds": [
+                "daniel-tubes"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Verify all five reported cap/additive pairs against stocked labels: EDTA salt; red bottle material and absence/presence of clot activator or gel; lithium-heparin specification; fluoride/oxalate formulation; citrate concentration.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "tube-labels"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] Unexpected specimen-quality failure",
+              "tier": "STD",
+              "sourceIds": [
+                "who-quality"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Written rejection/conditional-acceptance rules for mismatched/unlabelled specimens, wrong additive, clotting, haemolysis, insufficient volume, leakage and delayed transport; exception authority and recollection communication.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "reject"
+              ]
+            }
+          ],
+          [
+            {
+              "text": "[STD] Collection-device problem",
+              "tier": "STD",
+              "sourceIds": [
+                "clsi-current"
+              ],
+              "confirmIds": []
+            },
+            {
+              "text": "[CONFIRM AT BENCH: Actual safety needle gauge/device, holder, syringe and needle-free/safety transfer-device compatibility; winged-set dead-space/discard requirements if citrate is first.]",
+              "sourceIds": [],
+              "confirmIds": [
+                "devices"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cases",
+      "title": "12. Clinical Case Scenarios",
+      "claims": []
+    },
+    {
+      "id": "qa",
+      "title": "13. Q&A Bank",
+      "claims": []
+    },
+    {
+      "id": "references",
+      "title": "14. References",
+      "claims": [
+        {
+          "text": "[STD] GP41 is the historical designation; use the current PRE02 edition for standard review.",
+          "tier": "STD",
+          "sourceIds": [
+            "clsi-current"
+          ],
+          "confirmIds": []
+        },
+        {
+          "text": "[CONFIRM AT BENCH: UITH adult venipuncture SOP, revision, authorised collectors, supervision and permitted vacuum/syringe devices; compare against PRE02-Ed8 and manufacturer instructions.]",
+          "sourceIds": [],
+          "confirmIds": [
+            "sop"
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "red-tube",
+      "title": "Red does not settle the order",
+      "scenario": "Illustrative case: the bench calls a red container plain, but the label has not been checked. Citrate is also requested.",
+      "questions": [
+        "What label details must be checked?",
+        "Why is a generic colour mnemonic insufficient?"
+      ],
+      "answer": {
+        "text": "[STD] Check for a clot activator. Only a verified nonadditive serum container qualifies for the pre-citrate exception.",
+        "tier": "STD",
+        "sourceIds": [
+          "clsi-order"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "underfill",
+      "title": "Blue tube below its intended fill",
+      "scenario": "Illustrative case: a difficult draw leaves the blue tube below the marked volume.",
+      "questions": [
+        "Which fill acceptance rule applies?",
+        "Who decides rejection or recollection?"
+      ],
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "fill"
+        ]
+      }
+    },
+    {
+      "id": "unsafe-transfer",
+      "title": "Syringe collected; transfer equipment missing",
+      "scenario": "Illustrative case: blood is in a syringe, but the approved transfer device cannot be found.",
+      "questions": [
+        "Which exposed-sharp actions must be avoided?",
+        "What local escalation path is available?"
+      ],
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Validated syringe-to-tube transfer equipment and method. Confirm how the used sharp is made safe without manual exposed-needle manipulation; stop if a safe transfer route is unavailable.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "transfer"
+        ]
+      }
+    }
+  ],
+  "qa": [
+    {
+      "id": "vacuum",
+      "kind": "recall",
+      "question": "How does vacuum collection differ from syringe collection?",
+      "answer": {
+        "text": "[STD] Vacuum drives tube filling; a syringe uses aspiration.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-draw"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "order",
+      "kind": "reasoning",
+      "question": "Why preserve the order when transferring from a syringe?",
+      "answer": {
+        "text": "[STD] Additive carryover remains a risk.",
+        "tier": "STD",
+        "sourceIds": [
+          "clsi-order"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "red",
+      "kind": "viva",
+      "question": "Does a red cap prove that a tube has no clot activator?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Verify all five reported cap/additive pairs against stocked labels: EDTA salt; red bottle material and absence/presence of clot activator or gel; lithium-heparin specification; fluoride/oxalate formulation; citrate concentration.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "tube-labels"
+        ]
+      }
+    },
+    {
+      "id": "lavender",
+      "kind": "recall",
+      "question": "Which additive did Daniel report for lavender?",
+      "answer": {
+        "text": "[LOCAL] EDTA.",
+        "tier": "LOCAL",
+        "sourceIds": [
+          "daniel-tubes"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "green",
+      "kind": "recall",
+      "question": "Which heparin did Daniel report for green?",
+      "answer": {
+        "text": "[LOCAL] Lithium heparin.",
+        "tier": "LOCAL",
+        "sourceIds": [
+          "daniel-tubes"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "gray",
+      "kind": "recall",
+      "question": "What is the corrected name for the reported gray-tube additive?",
+      "answer": {
+        "text": "[LOCAL] Fluoride–oxalate; spelling normalised from the supplied note.",
+        "tier": "LOCAL",
+        "sourceIds": [
+          "daniel-tubes"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "blue",
+      "kind": "viva",
+      "question": "What was reported for blue, and what remains unknown?",
+      "answer": {
+        "text": "[LOCAL] Sodium citrate was reported; concentration and fill specification were not supplied.",
+        "tier": "LOCAL",
+        "sourceIds": [
+          "daniel-tubes"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "expiry",
+      "kind": "viva",
+      "question": "What is the universal stability time for these specimens?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Test-specific collection-to-separation/testing limit (min/h), clotting interval for serum, transport temperature (°C), light protection and sample storage.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "stability"
+        ]
+      }
+    },
+    {
+      "id": "mixing",
+      "kind": "viva",
+      "question": "How many inversions should be used for each tube?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "fill"
+        ]
+      }
+    },
+    {
+      "id": "qc",
+      "kind": "reasoning",
+      "question": "Should Westgard rules be applied to a collection checklist?",
+      "answer": {
+        "text": "[STD] No. Assess collection-process performance and nonconformities.",
+        "tier": "STD",
+        "sourceIds": [
+          "who-quality"
+        ],
+        "confirmIds": []
+      }
+    },
+    {
+      "id": "id",
+      "kind": "viva",
+      "question": "What happens when the patient details and request disagree?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Required patient identifiers and bedside check, verbal/nonverbal identification, consent, barcode/manual label fields and mismatch escalation.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "id": "pep",
+      "kind": "viva",
+      "question": "Where is urgent assessment available after an occupational exposure?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Immediate occupational-exposure reporting contact, after-hours location, assessment access, HBV/HCV/HIV evaluation and PEP pathway. A separate needlestick-response manual is pending.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "pep"
+        ]
+      }
+    },
+    {
+      "id": "culture",
+      "kind": "viva",
+      "question": "Which blood-culture brand and volume are used here?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: Blood-culture bottle brand and adult/paediatric bottle types, target/minimum blood volume (mL), skin/bottle antisepsis, sets/sites and transport. Separate blood-culture manual pending.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "culture"
+        ]
+      }
+    },
+    {
+      "id": "time",
+      "kind": "viva",
+      "question": "Which clock defines an OGTT collection time?",
+      "answer": {
+        "text": "[CONFIRM AT BENCH: OGTT indication/population, prescribed glucose load, fasting preparation, timed specimens and handling; separate OGTT manual pending.]",
+        "sourceIds": [],
+        "confirmIds": [
+          "ogtt"
+        ]
+      }
+    }
+  ],
+  "confirmFlags": [
+    {
+      "id": "sop",
+      "priority": "high",
+      "check": "UITH adult venipuncture SOP, revision, authorised collectors, supervision and permitted vacuum/syringe devices; compare against PRE02-Ed8 and manufacturer instructions.",
+      "evidence": "Approved collection SOP"
+    },
+    {
+      "id": "tube-labels",
+      "priority": "high",
+      "check": "Verify all five reported cap/additive pairs against stocked labels: EDTA salt; red bottle material and absence/presence of clot activator or gel; lithium-heparin specification; fluoride/oxalate formulation; citrate concentration.",
+      "evidence": "Tube photographs, labels and inserts"
+    },
+    {
+      "id": "fill",
+      "priority": "high",
+      "check": "Each tube nominal draw volume (mL), minimum accepted fill, additive-to-blood requirements, mixing/inversion count and expiry; citrate underfill and high-haematocrit adjustment policy.",
+      "evidence": "Manufacturer inserts and coagulation SOP"
+    },
+    {
+      "id": "identity",
+      "priority": "high",
+      "check": "Required patient identifiers and bedside check, verbal/nonverbal identification, consent, barcode/manual label fields and mismatch escalation.",
+      "evidence": "Identification and labelling SOP"
+    },
+    {
+      "id": "preparation",
+      "priority": "high",
+      "check": "Test-specific fasting, posture/rest and medication requirements, timed-test instructions, difficult-access/limb restrictions and escalation after unsuccessful attempts.",
+      "evidence": "Test directory and collection SOP"
+    },
+    {
+      "id": "antisepsis",
+      "priority": "high",
+      "check": "Routine venipuncture antiseptic, concentration, contact time (s), drying instructions and allergy alternatives; do not apply this routine method to blood cultures.",
+      "evidence": "Approved antiseptic insert and SOP"
+    },
+    {
+      "id": "timing",
+      "priority": "high",
+      "check": "Tourniquet maximum duration and release rule (s/min), local needle/site technique and haemostasis assessment; document site restrictions and adverse-event response.",
+      "evidence": "Collection competency checklist"
+    },
+    {
+      "id": "devices",
+      "priority": "high",
+      "check": "Actual safety needle gauge/device, holder, syringe and needle-free/safety transfer-device compatibility; winged-set dead-space/discard requirements if citrate is first.",
+      "evidence": "Device inserts and inventory"
+    },
+    {
+      "id": "transfer",
+      "priority": "high",
+      "check": "Validated syringe-to-tube transfer equipment and method. Confirm how the used sharp is made safe without manual exposed-needle manipulation; stop if a safe transfer route is unavailable.",
+      "evidence": "Safety-device IFU and local training"
+    },
+    {
+      "id": "stability",
+      "priority": "high",
+      "check": "Test-specific collection-to-separation/testing limit (min/h), clotting interval for serum, transport temperature (°C), light protection and sample storage.",
+      "evidence": "Receiving-bench test directory"
+    },
+    {
+      "id": "reject",
+      "priority": "high",
+      "check": "Written rejection/conditional-acceptance rules for mismatched/unlabelled specimens, wrong additive, clotting, haemolysis, insufficient volume, leakage and delayed transport; exception authority and recollection communication.",
+      "evidence": "UITH rejection policy"
+    },
+    {
+      "id": "record",
+      "priority": "routine",
+      "check": "Collection record, collection/receipt times, collector ID, deviations, incident fields, routine/urgent delivery targets (min) and escalation contacts.",
+      "evidence": "Request form, LIS workflow and service agreement"
+    },
+    {
+      "id": "qc",
+      "priority": "routine",
+      "check": "Stock/expiry and device checks, competency assessment frequency, observed collection audit and locally agreed indicators for mislabelling, haemolysis, clotting, underfill and recollection.",
+      "evidence": "Phlebotomy quality plan"
+    },
+    {
+      "id": "pep",
+      "priority": "high",
+      "check": "Immediate occupational-exposure reporting contact, after-hours location, assessment access, HBV/HCV/HIV evaluation and PEP pathway. A separate needlestick-response manual is pending.",
+      "evidence": "Current occupational health/PEP SOP"
+    },
+    {
+      "id": "culture",
+      "priority": "high",
+      "check": "Blood-culture bottle brand and adult/paediatric bottle types, target/minimum blood volume (mL), skin/bottle antisepsis, sets/sites and transport. Separate blood-culture manual pending.",
+      "evidence": "Actual bottles, IFUs and microbiology SOP"
+    },
+    {
+      "id": "ogtt",
+      "priority": "high",
+      "check": "OGTT indication/population, prescribed glucose load, fasting preparation, timed specimens and handling; separate OGTT manual pending.",
+      "evidence": "Endorsed OGTT protocol"
+    }
+  ],
+  "sources": [
+    {
+      "id": "daniel-tubes",
+      "tier": "LOCAL",
+      "title": "Daniel James — supplied Phlebotomy tube notes",
+      "version": "User message, 1 October 2026",
+      "locator": "Lavender EDTA; red plain bottle; green lithium heparin; gray fluoride–oxalate; blue sodium citrate.",
+      "limitations": "User-reported colour/additive mapping only. No manufacturer, fill volumes, stock audit, rejection policy or SOP approval supplied. Spelling of fluoride normalised; actual label verification pending."
+    },
+    {
+      "id": "who-draw",
+      "tier": "STD",
+      "title": "WHO — Guidelines on drawing blood: best practices in phlebotomy",
+      "version": "2010",
+      "url": "https://www.who.int/publications/i/9789241599221",
+      "locator": "Chapter 2, routine adult venipuncture; Chapter 3, collection systems",
+      "limitations": "General guidance, not UITH SOP. Current device-specific instructions and local authorisation remain necessary."
+    },
+    {
+      "id": "clsi-order",
+      "tier": "STD",
+      "title": "CLSI — Order of Blood Draw Tubes and Additives",
+      "version": "19 March 2019",
+      "url": "https://clsi.org/resources/insights-blog/order-of-blood-draw-tubes-and-additives/",
+      "locator": "Published venous order and nonadditive-serum exception",
+      "limitations": "Public explanatory guidance anchored to GP41; not a capillary order, bottle inoculation order or current local tube specification."
+    },
+    {
+      "id": "clsi-current",
+      "tier": "STD",
+      "title": "CLSI — Collection of Diagnostic Venous Blood Specimens",
+      "version": "PRE02, 8th edition, 13 February 2025",
+      "url": "https://clsi.org/shop/standards/pre02/",
+      "locator": "Publication details and Overview of Changes",
+      "limitations": "Replaces GP41-Ed7 (2017). Public scope/version verified; licensed full procedural text not inspected. No unverified clause-level claims attributed."
+    },
+    {
+      "id": "clsi-id",
+      "tier": "STD",
+      "title": "CLSI — Patient and Laboratory Specimen Identification Processes",
+      "version": "PRE01, online product scope accessed 1 October 2026",
+      "url": "https://clsi.org/shop/standards/pre01/",
+      "locator": "Patient and specimen identification scope",
+      "limitations": "Used for identification framework; exact local fields and exceptions need confirmation."
+    },
+    {
+      "id": "iso",
+      "tier": "STD",
+      "title": "ISO — Medical laboratories: requirements for quality and competence",
+      "version": "ISO 15189:2022, 4th edition",
+      "url": "https://preview.sist.si/sist-preview/76677/af66ec13e5f14f5db9af4ce5db97f767/ISO-15189-2022.pdf",
+      "locator": "7.2; 7.2.4 collection/handling; 7.2.5 transport; 7.2.6 receipt; 7.2.7 preparation/storage; 8.8.2 indicators",
+      "limitations": "Clause headings verified in official national-standards-body preview. Full normative text not available here; use the laboratory licensed copy for a compliance assessment."
+    },
+    {
+      "id": "who-injection",
+      "tier": "STD",
+      "title": "WHO — Best practices for injections and related procedures toolkit",
+      "version": "2010",
+      "url": "https://www.who.int/publications/i/item/9789241599252",
+      "locator": "Prevention strategies and occupational exposure response",
+      "limitations": "General infection-control principles; does not establish the UITH PEP service or current regimen."
+    },
+    {
+      "id": "who-precautions",
+      "tier": "STD",
+      "title": "WHO — Standard precautions for prevention and control of infections",
+      "version": "2022 aide-mémoire",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/nbh/enc-course/revised-resources/supplemental-materials/infection-prevention/who-ipc-aide-memoire-standard-precautions.pdf?sfvrsn=c4156367_1",
+      "locator": "Safe injections, sharps and environmental cleaning",
+      "limitations": "General safety guidance, not a substitute for the device IFU."
+    },
+    {
+      "id": "who-quality",
+      "tier": "STD",
+      "title": "WHO — Laboratory quality management system handbook",
+      "version": "2011",
+      "url": "https://www.who.int/publications/i/item/9789241548274",
+      "locator": "Process control, sample management and quality improvement",
+      "limitations": "Quality framework; no local performance targets inferred."
+    }
+  ]
+}

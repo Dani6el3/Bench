@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v2-ch06",
+  "departmentId": "haematology",
+  "benchId": "general",
+  "title": "Reticulocyte count",
+  "subtitle": "Volume 2 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Reticulocyte count",
+    "Haematology"
+  ],
+  "sources": [
+    {
+      "id": "v2-h1",
+      "title": "[STD] WHO. Guideline on haemoglobin cutoffs to define anaemia in individuals and populations. 2024. https://www.who.int/publications/i/item/9789240088542",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240088542"
+    },
+    {
+      "id": "v2-h2",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results. https://ngsp.org/factors.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v2-h3",
+      "title": "[STD] WHO. Manual of basic techniques for a health laboratory. Second edition. 2003. Historical foundation for manual methods; use current validated local methods. https://www.who.int/publications/i/item/9241545305",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9241545305"
+    },
+    {
+      "id": "v2-h4",
+      "title": "[STD] WHO. Laboratory quality management system handbook. 2011. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Reticulocyte count",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Reticulocytes retain ribosomal RNA. Supravital stains such as new methylene blue or brilliant cresyl blue demonstrate a reticular network; automated methods use fluorescence or related detection. Confirm the reagent, incubation conditions and validated EDTA stability.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "For a manual count, mix blood and the specified supravital reagent in the validated proportions, incubate, prepare thin films, and count reticulocytes among the specified number of red cells, often 1000 or more for precision. Distinguish true reticular material from stain precipitate and inclusions. Use duplicate or second observer checks where required.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reticulocyte percent = reticulocytes ÷ red cells counted ×100. Absolute reticulocytes = RBC concentration × reticulocyte fraction, expressed consistently. RBC 3.0 ×10¹²/L with 4 percent reticulocytes gives 120 ×10⁹/L. A raised percentage can be misleading in anaemia. Corrected reticulocyte percent = observed percent × patient Hct ÷ the selected comparison Hct. A reticulocyte production index further adjusts for maturation, but the assumed reference Hct and maturation factor must be stated; they are not universal constants.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Reticulocytes help assess marrow response after haemorrhage, haemolysis or treatment. Low response can support impaired production but requires clinical and iron, vitamin or marrow assessment.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

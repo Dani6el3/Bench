@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v5-ch02",
+  "departmentId": "microbiology",
+  "benchId": "parasitology",
+  "title": "Malaria microscopy",
+  "subtitle": "Volume 5 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Malaria microscopy",
+    "Parasitology and Medical Mycology"
+  ],
+  "sources": [
+    {
+      "id": "v5-p1",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen diagnostic procedures. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/index.html"
+    },
+    {
+      "id": "v5-p2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Blood specimen microscopic examination. https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/blood/microexam.html"
+    },
+    {
+      "id": "v5-p3",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Malaria. https://www.cdc.gov/dpdx/malaria/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/malaria/index.html"
+    },
+    {
+      "id": "v5-p4",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen collection. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "v5-p5",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC DPDx. Stool specimen processing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "v5-p6",
+      "title": "[STD] WHO Essential Diagnostics List. Fungal microscopy by KOH preparation. https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://edl.who-healthtechnologies.org/recommendations/47?tieredTestingService%5B0%5D=4"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "2.1 Thick and thin blood films",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thick films concentrate blood for detection; thin films preserve red cell morphology for species assessment and percentage parasitaemia. Prepare from fresh blood promptly because EDTA storage can change morphology.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Label clean slides with verified identifiers. Prepare a thin wedge film with a readable monolayer and a separate thick film with an even, sufficiently thin deposit to allow examination.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Air-dry fully. Fix the thin film with the validated methanol method. Do not methanol-fix the thick film; its red cells must lyse during aqueous staining.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Stain using validated Giemsa concentration, buffer pH and time. These parameters form one method and should not be mixed between rapid and slow protocols.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Verify stain quality using an appropriate control. Examine the thick film systematically at oil immersion; assess the thin film for species, stages and percentage infected cells when indicated.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Record the number of fields/cells examined, species certainty, density method and reviewer. Communicate positive or clinically urgent results through the local pathway. [P1]",
+          "sourceIds": [
+            "v5-p1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "An adequate negative examination requires the specified field count and readable material. CDC describes examination of at least 100 fields before reporting no parasites on a thick film; local validated procedures may require a greater search or further samples according to clinical suspicion. Do not claim an adequate negative result from an unreadable thick film. [P2]",
+          "sourceIds": [
+            "v5-p2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "2.2 Density calculations",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Parasites/µL = parasites counted × WBC/µL ÷ WBC counted. Example: 80 asexual parasites counted alongside 200 WBC and an actual WBC count of 6,000/µL gives 2,400 parasites/µL. If 8,000 WBC/µL is substituted because a count is unavailable, label the result as an estimate based on an assumed WBC count. Record asexual parasites and gametocytes separately under the SOP.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Percentage parasitaemia = infected red cells ÷ red cells examined × 100. Example: 36 infected cells among 2,000 red cells gives 1.8%. Count an infected red cell once for this percentage even if it contains several parasites. Counting parasites rather than infected cells would answer a different question. Use the prescribed counting extent for the burden encountered. A density expressed per µL and a percentage are not interchangeable without additional information.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "2.3 Recognition and reporting",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Assess ring forms, trophozoites, schizonts and gametocytes, affected red cell size, stippling and mixed infection. Platelets overlying red cells, stain precipitate and Howell–Jolly bodies can mimic parasites. Report “Plasmodium species” when species is unresolved, with timely referral; do not delay a clinically important positive finding while attempting certainty. Parasitaemia, possible falciparum/knowlesi infection, severe illness and uncertain mixed infections require the service's urgent review. Morphology alone can misclassify some species.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "2.4 Malaria rapid diagnostic tests",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Check the actual antigen targets, expiry, storage and permitted specimen. Apply the IFU volume, buffer and reading window. A required control line must appear; its absence makes the test invalid even if a test line is visible. Do not read a dried device after the permitted window. A positive antigen result does not measure density. Some antigens persist after treatment, and target deletions or low parasite burden can cause false-negative results. Microscopy or the approved diagnostic algorithm addresses discordant or clinically suspicious results. [P3]",
+          "sourceIds": [
+            "v5-p3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

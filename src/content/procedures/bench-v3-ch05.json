@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v3-ch05",
+  "departmentId": "haematology",
+  "benchId": "blood-bank",
+  "title": "Compatibility testing and component selection",
+  "subtitle": "Volume 3 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Compatibility testing and component selection",
+    "Blood Transfusion Science"
+  ],
+  "sources": [
+    {
+      "id": "v3-t1",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Pretransfusion sample collection and compatibility testing. https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/pretransfusion-sample-collection-compatibility-testing"
+    },
+    {
+      "id": "v3-t2",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Component compatibility. https://www.lifeblood.com.au/health-professionals/products/component-compatibility",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/component-compatibility"
+    },
+    {
+      "id": "v3-t3",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Transport of blood components. https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/products/storage-and-handling/transport-of-blood-components"
+    },
+    {
+      "id": "v3-t4",
+      "title": "[SOURCE TIER UNCONFIRMED] Australian Red Cross Lifeblood. Management of suspected reactions. https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "5.1 Workflow",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "1. Verify the indication/request, required component modifications, sample validity and consent documentation required locally.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Confirm ABO/RhD and screen, historical antibodies and group confirmation requirements.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Select units with appropriate ABO/RhD and special requirements. Compare donation numbers, labels, expiry, appearance and storage history.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Use electronic crossmatch only in a validated system and only for eligible patients. Immediate-spin and antiglobulin crossmatches have different eligibility rules; use the approved decision tree.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. For a serological major crossmatch, test recipient plasma against donor red cells using the indicated method. Record the unit segment identity and reactions.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "6. Resolve incompatibility before routine issue. A compatible crossmatch does not guarantee freedom from every adverse reaction.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "7. Label and issue with patient identifiers, component identifiers, compatibility outcome, expiry and special instructions; obtain traceable receipt.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "5.2 ABO compatibility teaching table",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Recipient ABO",
+            "ABO compatible red cells",
+            "ABO compatible plasma"
+          ],
+          "rows": [
+            [
+              "O",
+              "O",
+              "O, A, B, AB"
+            ],
+            [
+              "A",
+              "A, O",
+              "A, AB"
+            ],
+            [
+              "B",
+              "B, O",
+              "B, AB"
+            ],
+            [
+              "AB",
+              "AB, A, B, O",
+              "AB"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Use group-identical components when appropriate and available. Red cells carry antigens; plasma carries antibodies, which explains the reversed compatibility pattern. This table does not define emergency inventory policy, RhD selection, neonatal components, low-titre group O whole blood or platelet selection. Platelets involve ABO antigens and donor plasma; apply the service's ABO, antibody-titre and RhD prophylaxis policies. [T2]",
+          "sourceIds": [
+            "v3-t2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "5.3 Special circumstances",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Irradiation prevents proliferation of transfused lymphocytes in specified at-risk patients; leucocyte reduction does not replace irradiation. CMV-risk mitigation, antigen matching, neonatal aliquots, washed components and HbS-negative requirements depend on the patient and service. Check the request and durable patient alerts. Emergency uncrossmatched issue requires recorded clinician authorisation, documentation of testing still outstanding and continued testing after issue. Do not delay the established emergency response by improvising an unapproved compatibility shortcut.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

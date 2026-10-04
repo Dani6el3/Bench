@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v7-ch05",
+  "departmentId": "chemical-pathology",
+  "benchId": "chemistry",
+  "title": "Electrolytes blood gases and acid base work",
+  "subtitle": "Volume 7 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Electrolytes blood gases and acid base work",
+    "Chemical Pathology"
+  ],
+  "sources": [
+    {
+      "id": "v7-c1",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results and method-specific interference tables. https://ngsp.org/factors.asp and https://ngsp.org/interf.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v7-c2",
+      "title": "[SOURCE TIER UNCONFIRMED] NIDDK. eGFR equations for adults. https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "v7-c3",
+      "title": "[SOURCE TIER UNCONFIRMED] KDIGO. 2024 CKD evaluation and management guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "id": "v7-c4",
+      "title": "[SOURCE TIER UNCONFIRMED] Manchester University NHS Foundation Trust. Potential for biotin interference in immunoassays. https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "5.1 Electrolytes",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Direct ISE measures undiluted specimens; indirect ISE uses dilution and may be affected by markedly abnormal lipid/protein fractions. Pseudohyponatraemia is method dependent. Verify sodium, potassium, chloride and total CO2 with the appropriate calibrators and controls. Serum total CO2 is not identical to blood-gas calculated bicarbonate. Uncapped or delayed specimens can lose CO2. Haemolysis, delayed separation and contamination can distort potassium.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Anion gap = Na − (Cl + HCO3), commonly excluding potassium. Example: Na 140, chloride 104 and bicarbonate 22 mmol/L gives 14 mmol/L. If the institution includes potassium, label that convention and use its own reference/decision interval. Low albumin changes interpretation; correction formulas need an approved clinical method rather than a hidden automatic adjustment.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "5.2 Blood gases and lactate",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Collect into the approved balanced-heparin device, exclude air, mix promptly and analyse within the method's transport interval. Record arterial, venous or capillary source, temperature and oxygen support information required by the service. Air bubbles, clotting, delayed analysis and excess liquid heparin can produce misleading results. Run gas/electrolyte controls and inspect analyser flags. Report measured pH, pCO2 and pO2 separately from calculated values; venous pO2 does not substitute for arterial oxygen assessment.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lactate is sensitive to collection and delay. Use the prescribed tube and prompt processing; prolonged exercise/tourniquet and ongoing cell metabolism may affect the result. A high lactate is a clinical finding with several possible causes, not a stand-alone diagnosis of sepsis. Notify urgent values under local policy.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

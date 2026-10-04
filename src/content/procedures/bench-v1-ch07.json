@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v1-ch07",
+  "departmentId": "phlebotomy",
+  "benchId": "collection",
+  "title": "Difficult collections and special populations",
+  "subtitle": "Volume 1 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Difficult collections and special populations",
+    "Phlebotomy and Specimen Management"
+  ],
+  "sources": [
+    {
+      "id": "source-01",
+      "title": "[STD] World Health Organization. WHO guidelines on drawing blood best practices in phlebotomy. Geneva: WHO; 2010. Foundational collection and safety guidance. https://www.who.int/publications/i/item/9789241599221",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241599221"
+    },
+    {
+      "id": "source-02",
+      "title": "[STD] World Health Organization. Laboratory quality management system handbook. Geneva: WHO; 2011. Quality systems, specimen management and document control. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "source-03",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Clinical safety hand hygiene for healthcare workers. Hand hygiene and glove use. https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html"
+    },
+    {
+      "id": "source-04",
+      "title": "[STD] World Health Organization. Guidelines for HIV post exposure prophylaxis. Geneva: WHO; 2024. ISBN 9789240095137. Timely clinical assessment and PEP initiation. https://www.who.int/publications/i/item/9789240095137",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240095137"
+    },
+    {
+      "id": "source-05",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Responding to HBV exposures in health care settings. Vaccination, immunity and exposure management. https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/infection-control/index.html"
+    },
+    {
+      "id": "source-06",
+      "title": "[SOURCE TIER UNCONFIRMED] Moorman AC, de Perio MA, Goldschmidt R, et al. Testing and clinical management of health care personnel potentially exposed to hepatitis C virus CDC guidance United States 2020. MMWR Recomm Rep. 2020;69(6):1–8. doi:10.15585/mmwr.rr6906a1. https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/mmwr/volumes/69/rr/rr6906a1.htm"
+    },
+    {
+      "id": "source-07",
+      "title": "[SOURCE TIER UNCONFIRMED] Oxford University Hospitals. Tips for blood collection. Identification, collection technique, citrate dead space and bedside labelling. https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ouh.nhs.uk/biochemistry/tests/blood-collection/"
+    },
+    {
+      "id": "source-08",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal United Hospitals Bath. Adult phlebotomy quick reference. Examples of locally specified additives and test allocation. https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.ruh.nhs.uk/pathology/phlebotomy/tube_reference_adult.asp"
+    },
+    {
+      "id": "source-09",
+      "title": "[SOURCE TIER UNCONFIRMED] Mayo Clinic Laboratories. Glucose Random Serum GLURA. Specimen handling and continued glycolysis after collection. This catalogue applies to its own method and must not be used as a universal stability table. https://www.mayocliniclabs.com/test-catalog/Overview/89115",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.mayocliniclabs.com/test-catalog/Overview/89115"
+    },
+    {
+      "id": "source-10",
+      "title": "[SOURCE TIER UNCONFIRMED] Simundic AM, Bölenius K, Cadamuro J, et al. Joint EFLM COLABIOCLI recommendation for venous blood sampling. Clin Chem Lab Med. 2018;56(12):2015–2038. doi:10.1515/cclm-2018-0602. https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://cms.ifcc.org/media/477460/cclm_-joint_eflm-colabiocli_rec-for-venous-blood-sampling.pdf"
+    },
+    {
+      "id": "source-11",
+      "title": "[SOURCE TIER UNCONFIRMED] University of Florida Health Pathology Laboratories. Blood collection procedure capillary. Site selection, suitability and capillary collection. https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathlabs.ufl.edu/client-services/specimen-shipping/blood-collection-procedure-capillary/"
+    },
+    {
+      "id": "source-12",
+      "title": "[SOURCE TIER UNCONFIRMED] Krleza JL, Dorotic A, Grzunov A, Maradin M. Capillary blood sampling national recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine. Biochem Med. 2015;25(3):335–358. doi:10.11613/BM.2015.034. https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4622200/"
+    },
+    {
+      "id": "source-13",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. Prevent adult blood culture contamination and Collect adult blood culture sets. Updated 31 March 2026. Volume, contamination and collection quality monitoring. https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html and https://www.cdc.gov/lab-quality/php/preventing-adult-blood-culture-contamination/collect.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/lab-quality/php/prevent-adult-blood-culture-contamination/index.html"
+    },
+    {
+      "id": "source-14",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen collection. Container and contamination prevention. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimencoll.html"
+    },
+    {
+      "id": "source-15",
+      "title": "[SOURCE TIER UNCONFIRMED] Centers for Disease Control and Prevention. DPDx diagnostic procedures stool specimen processing. Fresh parasitology examination timing. https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/dpdx/diagnosticprocedures/stool/specimenproc.html"
+    },
+    {
+      "id": "source-16",
+      "title": "[SOURCE TIER UNCONFIRMED] Ercan S, Ramadan B, Gerenli O. Order of draw of blood samples affect potassium results without K EDTA contamination during routine workflow. Biochem Med. 2021;31(2):020704. doi:10.11613/BM.2021.020704. https://pubmed.ncbi.nlm.nih.gov/33927554/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33927554/"
+    },
+    {
+      "id": "source-17",
+      "title": "[SOURCE TIER UNCONFIRMED] University Hospitals Sussex. Specimens requests reports. Local identification and acceptance policy examples. https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://pathology.uhsussex.nhs.uk/pug/general-information/specimens-requests-reports"
+    },
+    {
+      "id": "source-18",
+      "title": "[SOURCE TIER UNCONFIRMED] Gloucestershire Hospitals. Clotting screen. High haematocrit and modified citrate collection advice. https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.gloshospitals.nhs.uk/our-services/services-we-offer/pathology/tests-and-investigations/clotting-screen/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Small fragile or poorly accessible veins",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Assess the site, position, hydration context, and previous collection history. Use an appropriate device rather than automatically choosing the smallest needle. Excessive suction can collapse a vein; a device with a more suitable draw volume may help when locally available. Do not repeatedly redirect a needle deeply under the skin. If the vein cannot be accessed safely, stop and seek assistance.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hand veins may be an alternative within training and policy. Foot or lower limb collection requires the institution's authorisation because associated risks differ. Ultrasound guided access is a specialised skill. Difficulty should be documented so subsequent collectors can plan rather than repeat the same failed approach.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Intravenous infusions and vascular devices",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Prefer a suitable site in the opposite arm to an active infusion. Infusate contamination can markedly distort glucose, electrolytes, blood counts, and drug concentrations. Collection through a cannula or vascular catheter follows a separate approved procedure specifying access authority, infusion interruption, discard or return arrangements, and documentation. Do not apply a generic discard volume or stopping time to all devices and infusions.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "If an alternative site is not available, involve the clinical team and laboratory before collection. For suspected catheter infection, paired peripheral and line blood cultures may be requested with comparable timing and clear site identification. Routine cultures from a line are not interchangeable with peripheral specimens.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "Pregnancy older adults and bleeding risk",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Support comfort and privacy in antenatal settings. A clinic label such as ANC or GOPD changes the patient context, not the fundamentals of identification and collection. Posture may need clinical adjustment in late pregnancy. Older adults may have fragile skin and veins; use careful anchoring, gentle dressing removal, and sufficient haemostasis.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "For anticoagulated patients or a known bleeding disorder, identify the risk beforehand, apply adequate pressure, and check the site before discharge. Persistent bleeding requires escalation. Do not withhold a clinically required test solely because the patient takes an anticoagulant without discussing the situation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "title": "Children and neonates",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Use age appropriate explanation, consent or assent processes, comfort measures, and trained assistance. Choose a validated paediatric collection system and plan the minimum volume needed for all requested tests. The clinical team must approve safe volume limits based on weight, condition, and cumulative recent collections. Adult culture volumes and adult device choices must not be copied into neonatal practice.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The decision between venous and capillary sampling depends on the test, patient, and available skill. Capillary blood is unsuitable for some tests and cannot solve an adult tube's additive ratio problem. Children should not be restrained by an untrained helper in a way that creates injury risk. Seek the paediatric collection service when routine collection is unsuccessful or unsafe.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

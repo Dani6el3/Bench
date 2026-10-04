@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v7-ch08",
+  "departmentId": "chemical-pathology",
+  "benchId": "chemistry",
+  "title": "Endocrine immunoassays toxicology and special chemistry",
+  "subtitle": "Volume 7 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Endocrine immunoassays toxicology and special chemistry",
+    "Chemical Pathology"
+  ],
+  "sources": [
+    {
+      "id": "v7-c1",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results and method-specific interference tables. https://ngsp.org/factors.asp and https://ngsp.org/interf.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v7-c2",
+      "title": "[SOURCE TIER UNCONFIRMED] NIDDK. eGFR equations for adults. https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults"
+    },
+    {
+      "id": "v7-c3",
+      "title": "[SOURCE TIER UNCONFIRMED] KDIGO. 2024 CKD evaluation and management guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    },
+    {
+      "id": "v7-c4",
+      "title": "[SOURCE TIER UNCONFIRMED] Manchester University NHS Foundation Trust. Potential for biotin interference in immunoassays. https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://mft.nhs.uk/app/uploads/2018/09/potential-for-biotin-interference-in-immunoassays.pdf"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Endocrine immunoassays toxicology and special chemistry",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "TSH, free thyroid hormones, hCG, cortisol, reproductive hormones and tumour markers often use immunoassays. Competitive and sandwich designs can respond differently to biotin interference. Heterophile antibodies, macro-analytes and high-dose hook effects can cause discordance. Ask about relevant supplements/treatments and consult the specific IFU; do not prescribe a universal supplement washout interval. The clinical team decides any interruption. [C4]",
+          "sourceIds": [
+            "v7-c4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Assess a result that conflicts with physiology through identity review, dilution/linearity where valid, an alternate method, blocking studies or reference consultation. A single tumour-marker elevation is not a cancer diagnosis. Quantitative hCG requires serial interpretation and specimen/method consistency; qualitative urine tests may be negative early or unsuitable in a clinically suspicious situation.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Therapeutic drug monitoring requires the exact drug, dose, last dose time, collection time and clinical question. A trough and post-dose peak are different specimens. Toxicology screening is method/target dependent: a positive class screen may require confirmation, and a negative screen does not exclude untested substances. Chain of custody applies to designated forensic testing. Osmolality by freezing-point depression is a measured value; calculated osmolarity uses a specified equation and units. The gap must use the lab's validated equation and cannot identify a poison alone.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v4-ch02",
+  "departmentId": "microbiology",
+  "benchId": "bacteriology",
+  "title": "Direct microscopy and staining",
+  "subtitle": "Volume 4 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Direct microscopy and staining",
+    "Medical Microbiology"
+  ],
+  "sources": [
+    {
+      "id": "v4-m1",
+      "title": "[STD] WHO. Laboratory biosafety manual, fourth edition. https://www.who.int/publications/i/item/9789240011311",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240011311"
+    },
+    {
+      "id": "v4-m2",
+      "title": "[SOURCE TIER UNCONFIRMED] CDC. Clinical and laboratory diagnosis for tuberculosis. https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+    },
+    {
+      "id": "v4-m3",
+      "title": "[SOURCE TIER UNCONFIRMED] Royal College of Pathologists. UK SMI B 41, Investigation of urine, December 2025. https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.rcpath.org/resourceLibrary/uk-smi-b-41i88-investigation-of-urine-december-2025pdf.html"
+    },
+    {
+      "id": "v4-m4",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Disk diffusion and quality control, including method manual and current QC tables. https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/methodology-and-instructions/disk-diffusion-and-quality-control/"
+    },
+    {
+      "id": "v4-m5",
+      "title": "[SOURCE TIER UNCONFIRMED] EUCAST. Clinical breakpoint tables. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "2.1 Gram stain workflow",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Principle: the differential stain separates organisms by retention of the crystal violet–iodine complex after decolourisation, followed by a counterstain. Appearance also depends on culture age, thickness and staining technique.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "1. Prepare a thin, labelled smear from the appropriate specimen or colony. Use the fixation method appropriate to the specimen and risk assessment; heat fixation does not reliably sterilise all material.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "2. Apply crystal violet, rinse gently; apply iodine, rinse; decolourise using the validated endpoint; rinse immediately; apply counterstain and rinse. Use the reagent system's specified times, rather than a memorised universal sequence of seconds.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "3. Air-dry, focus at low power and examine representative areas with an oil-immersion objective.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "4. Describe morphology, arrangement, Gram reaction, inflammatory cells and relevant epithelial cells. Report direct specimen findings separately from culture findings.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "5. Examine a known Gram-positive and Gram-negative control according to the QC schedule. Document stain failure before reporting patient slides.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Underdecolourisation can make Gram-negative organisms appear positive; overdecolourisation can make Gram-positive organisms appear negative. Thick smears, old cultures, precipitate and water contamination impair interpretation. Repeat a questionable preparation with controls. “Gram-positive cocci in clusters” is a morphology result, not a final species identification.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "2.2 Wet preparations and acid-fast microscopy",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wet microscopy can show cells, yeast and motile organisms; examine promptly with appropriate illumination. Brownian movement is random vibration rather than directed motility. Phase contrast may aid detection when available. A negative wet preparation is not proof that a low-burden organism is absent.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ziehl–Neelsen or auramine methods detect acid-fast bacilli under their dedicated SOPs. For each slide, record specimen quality, staining method, fields examined and grading system. Include positive and negative controls, avoid carryover and use approved slide handling. Auramine screening requires the appropriate fluorescence optics and confirmation policy. A smear negative for AFB does not exclude tuberculosis; AFB seen on a smear do not establish the species as Mycobacterium tuberculosis. Molecular testing, culture and susceptibility work follow the TB programme and referral pathway. Do not perform mycobacterial culture as an ordinary open-bench exercise. [M2]",
+          "sourceIds": [
+            "v4-m2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

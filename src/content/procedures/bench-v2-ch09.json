@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v2-ch09",
+  "departmentId": "haematology",
+  "benchId": "general",
+  "title": "Interpretation cases and competency",
+  "subtitle": "Volume 2 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Interpretation cases and competency",
+    "Haematology"
+  ],
+  "sources": [
+    {
+      "id": "v2-h1",
+      "title": "[STD] WHO. Guideline on haemoglobin cutoffs to define anaemia in individuals and populations. 2024. https://www.who.int/publications/i/item/9789240088542",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789240088542"
+    },
+    {
+      "id": "v2-h2",
+      "title": "[SOURCE TIER UNCONFIRMED] NGSP. Factors that interfere with HbA1c test results. https://ngsp.org/factors.asp",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://ngsp.org/factors.asp"
+    },
+    {
+      "id": "v2-h3",
+      "title": "[STD] WHO. Manual of basic techniques for a health laboratory. Second edition. 2003. Historical foundation for manual methods; use current validated local methods. https://www.who.int/publications/i/item/9241545305",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9241545305"
+    },
+    {
+      "id": "v2-h4",
+      "title": "[STD] WHO. Laboratory quality management system handbook. 2011. https://www.who.int/publications/i/item/9789241548274",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.who.int/publications/i/item/9789241548274"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "Interpretation cases and competency",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Case A: low Hb with microcytosis and hypochromia. Check specimen validity and indices, describe morphology, and recommend the appropriate iron and haemoglobin investigation pathway. Do not assume every microcytic film is iron deficiency.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case B: a very low platelet count with clumps on film. Hold the unqualified count, investigate EDTA related clumping, and use an authorised alternative specimen or method with documented correction and limitations.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case C: high MCHC with low RBC and visible agglutination. Investigate cold agglutination and the platform's validated warming protocol, preserving an original film where necessary. Warming must not become a universal treatment for every abnormal index.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Case D: a prolonged aPTT in a patient receiving heparin. Assess collection from a line, drug effect, method and controls before interpreting a mixing study as a factor inhibitor.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Observed competence should include specimen rejection, analyser and film correlation, film quality, differential classification, index calculations, urgent escalation and accurate reporting. The learner must explain how each result could be wrong and what evidence would resolve the problem.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Local settings and sources",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Record analyser model, reagent and control lots, review rules, manual diluents and counted areas, stain system, coagulation preparation, ISI, reference intervals, critical limits and reporting authority. Advanced marrow sampling, flow cytometry, factor assays and molecular haemoglobin diagnosis require separately validated specialist procedures and referral pathways.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[H1] WHO. Guideline on haemoglobin cutoffs to define anaemia in individuals and populations. 2024. https://www.who.int/publications/i/item/9789240088542",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[H2] NGSP. Factors that interfere with HbA1c test results. https://ngsp.org/factors.asp",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[H3] WHO. Manual of basic techniques for a health laboratory. Second edition. 2003. Historical foundation for manual methods; use current validated local methods. https://www.who.int/publications/i/item/9241545305",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "[H4] WHO. Laboratory quality management system handbook. 2011. https://www.who.int/publications/i/item/9789241548274",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Core procedures in this volume are educational syntheses. Sources support defined principles; no manufacturer specific operating settings or specialist approval are claimed.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

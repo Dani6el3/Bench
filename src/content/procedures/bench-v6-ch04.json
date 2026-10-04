@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 2,
+  "kind": "reference",
+  "id": "bench-v6-ch04",
+  "departmentId": "histopathology",
+  "benchId": "tissue",
+  "title": "Microtomy and slide preparation",
+  "subtitle": "Volume 6 · Educational reference · imported 2026",
+  "category": "Imported reference",
+  "version": "1.0-import-2026-10-04",
+  "updatedAt": "2026-10-04",
+  "status": "educational",
+  "localReview": "Educational draft, not a UITH-approved SOP. Confirm clinical values, equipment, timings, volumes and release criteria against the current local SOP and reagent insert. Source tiers describe cited documents, not verification of each claim.",
+  "summary": "Read the supplied chapter, its tables and cases alongside your approved bench method. Local configuration and sources are below.",
+  "keywords": [
+    "Microtomy and slide preparation",
+    "Histopathology and Cytology"
+  ],
+  "sources": [
+    {
+      "id": "v6-a1",
+      "title": "[SOURCE TIER UNCONFIRMED] College of American Pathologists. Practical guide to specimen handling in surgical pathology. https://documents.cap.org/documents/practical-guide-specimen-handling.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://documents.cap.org/documents/practical-guide-specimen-handling.pdf"
+    },
+    {
+      "id": "v6-a2",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Uniform labeling of blocks and slides in surgical pathology. https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/uniform-labeling-of-blocks-and-slides-in-surgical-pathology/"
+    },
+    {
+      "id": "v6-a3",
+      "title": "[SOURCE TIER UNCONFIRMED] Leica Biosystems. 101 steps to better histology, technical educational guide. https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.leicabiosystems.com/sites/default/files/media_document-file/2024-03/101_Steps_to_Better_Histology_Guid.pdf"
+    },
+    {
+      "id": "v6-a4",
+      "title": "[SOURCE TIER UNCONFIRMED] CAP. Principles of analytic validation of immunohistochemical assays. https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://www.cap.org/cap-guidelines/principles-of-analytic-validation-of-immunohistochemical-assays/"
+    },
+    {
+      "id": "v6-a5",
+      "title": "[SOURCE TIER UNCONFIRMED] IARC. Histopathology and cytopathology of the uterine cervix, digital atlas, 2004. https://screening.iarc.fr/atlascyto.php",
+      "version": "As cited in supplied educational edition 1.0",
+      "note": "Citation retained from the supplied document; claim-level support and current applicability require verification. Confirm clinical values against your laboratory SOP and reagent insert.",
+      "url": "https://screening.iarc.fr/atlascyto.php"
+    },
+    {
+      "id": "import-provenance",
+      "title": "[CONFIRM AT BENCH] Claim-level source verification pending",
+      "version": "Supplied educational edition 1.0 · 2 October 2026",
+      "note": "Imported from the supplied JSON/Word manual. This passage has no linked claim-level citation. This provenance is not LOCAL, STD or TEXT evidence. Verify the underlying reference before clinical use."
+    }
+  ],
+  "localRequirements": [
+    "[CONFIRM AT BENCH: method name]",
+    "[CONFIRM AT BENCH: method version]",
+    "[CONFIRM AT BENCH: sop reference]",
+    "[CONFIRM AT BENCH: instrument or kit]",
+    "[CONFIRM AT BENCH: ifu revision]",
+    "[CONFIRM AT BENCH: specimen type]",
+    "[CONFIRM AT BENCH: minimum volume]",
+    "[CONFIRM AT BENCH: collection requirements]",
+    "[CONFIRM AT BENCH: transport and stability]",
+    "[CONFIRM AT BENCH: reagent preparation]",
+    "[CONFIRM AT BENCH: sample and reagent volumes]",
+    "[CONFIRM AT BENCH: wavelength or detection channels]",
+    "[CONFIRM AT BENCH: temperature]",
+    "[CONFIRM AT BENCH: incubation and read times]",
+    "[CONFIRM AT BENCH: centrifugation rcf time]",
+    "[CONFIRM AT BENCH: calibration model]",
+    "[CONFIRM AT BENCH: control materials and frequency]",
+    "[CONFIRM AT BENCH: control acceptance]",
+    "[CONFIRM AT BENCH: counting or reading endpoint]",
+    "[CONFIRM AT BENCH: calculation and units]",
+    "[CONFIRM AT BENCH: measuring and reporting limits]",
+    "[CONFIRM AT BENCH: dilution method]",
+    "[CONFIRM AT BENCH: interference limits]",
+    "[CONFIRM AT BENCH: reference intervals]",
+    "[CONFIRM AT BENCH: clinical decision limits]",
+    "[CONFIRM AT BENCH: critical limits and contacts]",
+    "[CONFIRM AT BENCH: result comments]",
+    "[CONFIRM AT BENCH: referral pathway]",
+    "[CONFIRM AT BENCH: approved by]",
+    "[CONFIRM AT BENCH: effective date]",
+    "[CONFIRM AT BENCH: review date]"
+  ],
+  "sections": [
+    {
+      "id": "aim",
+      "title": "Read first",
+      "summary": "Scope and clinical-use limits",
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Educational reference · source review pending",
+          "text": "This chapter retains the source document’s structure. It is not a complete, locally configured procedure. No operational Bench Mode is enabled for imported reference chapters. Confirm all clinical values against the laboratory SOP and reagent insert.",
+          "tone": "warning",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "title": "4.1 Routine paraffin sections",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Set the validated thickness, commonly around 3–5 µm for routine H&E but specimen and application dependent. Secure the block and blade; use the blade guard whenever hands approach the cutting area. Trim only enough to reach the intended tissue face. Cut a ribbon with consistent clearance angle and suitable block temperature. Float sections on a clean bath at the validated temperature, avoiding excessive expansion or overheating. Pick up onto correctly labelled slides, using coated slides when indicated. Record levels and section numbers.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dry using the method appropriate to tissue and stain. Scan sections for folds, chatter, tears, compression, knife marks and loss of tissue before staining. Clean the bath between cases and remove floating debris; a “floater” can introduce another patient's tissue into a slide. Match block and slide identity before and after cutting. Preserve sufficient tissue for ancillary work; excessive facing can exhaust a small biopsy.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "4.2 Troubleshooting table",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Source table · educational reference",
+          "columns": [
+            "Finding",
+            "Likely checks",
+            "Practical response"
+          ],
+          "rows": [
+            [
+              "Chatter or thick–thin pattern",
+              "Hard tissue, loose clamp, blade/angle",
+              "Secure equipment and optimise validated cutting conditions"
+            ],
+            [
+              "Compression",
+              "Warm block, dull blade, cutting speed",
+              "Cool appropriately, inspect blade and technique"
+            ],
+            [
+              "Tears/holes",
+              "Poor processing, hard inclusions, blade damage",
+              "Review block and processing; recut or authorised reprocess"
+            ],
+            [
+              "Folds",
+              "Flotation technique and bath condition",
+              "Prepare a fresh section without overheating"
+            ],
+            [
+              "Detached tissue",
+              "Slide coating, drying, fixation",
+              "Use validated adhesion and drying; review pretreatment"
+            ],
+            [
+              "Foreign tissue",
+              "Bath, tools, stainer carryover",
+              "Quarantine/review the slide, trace source and correct workflow"
+            ]
+          ],
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "title": "4.3 Frozen sections",
+      "summary": "Supplied manual content",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Frozen section is an urgent diagnostic service requiring an authorised cryostat workflow and pathologist availability. Confirm the question and orientation, prepare a frozen block, cut and stain by the validated rapid method, and retain material for permanent sections. Freezing can introduce artefact and some tissues do not cut well. Cryostat contamination and infectious hazards require specific cleaning and risk controls. A trainee must not independently issue a diagnosis from a frozen section.",
+          "sourceIds": [
+            "import-provenance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources & local confirmation",
+      "summary": "References and pending UITH settings",
+      "blocks": []
+    }
+  ],
+  "steps": [],
+  "qa": []
+}

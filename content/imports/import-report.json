@@ -1,0 +1,669 @@
+{
+  "files": [
+    {
+      "name": "Bench_Complete_App_Content.json",
+      "sha256": "9c114c616db442448f36bd3196ad737e6258ec557a9114387e84b71ce9d74208",
+      "bytes": 812485
+    },
+    {
+      "name": "Bench_Complete_Manual_Volumes_1_to_9 (2).docx",
+      "sha256": "01e1f3b80bee730b9f236905bcd539be9b9cf114ab2c05901094b29b62c96c9f",
+      "bytes": 137590
+    },
+    {
+      "name": "uith-ilorin.json",
+      "sha256": "415b25b068c4627c17899efbc3266f7724105c3fc0e765846e3873c8cabb6a1f",
+      "bytes": 117222
+    }
+  ],
+  "chapters": [
+    {
+      "id": "bench-v1-ch01",
+      "title": "Manual architecture and department roadmap",
+      "bench": "collection",
+      "sections": 2
+    },
+    {
+      "id": "bench-v1-ch02",
+      "title": "Laboratory foundations and professional responsibility",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch03",
+      "title": "Safety and occupational exposure",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-ch04",
+      "title": "Patient identification and preparation",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-ch05",
+      "title": "Specimen types and collection containers",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch06",
+      "title": "Routine adult venepuncture",
+      "bench": "collection",
+      "sections": 5
+    },
+    {
+      "id": "bench-v1-ch07",
+      "title": "Difficult collections and special populations",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch08",
+      "title": "Capillary blood sampling",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-ch09",
+      "title": "Blood culture collection",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch10",
+      "title": "Timed and special blood specimens",
+      "bench": "collection",
+      "sections": 1
+    },
+    {
+      "id": "bench-v1-ch11",
+      "title": "Collection of other common specimens",
+      "bench": "collection",
+      "sections": 5
+    },
+    {
+      "id": "bench-v1-ch12",
+      "title": "Reception and specimen acceptance",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-ch13",
+      "title": "Processing storage and transport",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch14",
+      "title": "Preanalytical errors and troubleshooting",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch15",
+      "title": "Quality management and bench calculations",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch16",
+      "title": "Examination practice and clinical cases",
+      "bench": "collection",
+      "sections": 10
+    },
+    {
+      "id": "bench-v1-ch17",
+      "title": "Competency assessment and posting progression",
+      "bench": "collection",
+      "sections": 4
+    },
+    {
+      "id": "bench-v1-ch18",
+      "title": "Reusable documentation and local configuration",
+      "bench": "collection",
+      "sections": 5
+    },
+    {
+      "id": "bench-v1-ch19",
+      "title": "Bench app content model and publication workflow",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-ch20",
+      "title": "Glossary sources and editorial corrections",
+      "bench": "collection",
+      "sections": 3
+    },
+    {
+      "id": "bench-v1-overview",
+      "title": "Phlebotomy and Specimen Management · introduction & local checklist",
+      "bench": "collection",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch01",
+      "title": "Full blood count",
+      "bench": "general",
+      "sections": 3
+    },
+    {
+      "id": "bench-v2-ch02",
+      "title": "Peripheral blood film preparation and staining",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch03",
+      "title": "Differential count and morphology",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch04",
+      "title": "Packed cell volume and red cell indices",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch05",
+      "title": "Manual cell counting",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch06",
+      "title": "Reticulocyte count",
+      "bench": "general",
+      "sections": 1
+    },
+    {
+      "id": "bench-v2-ch07",
+      "title": "ESR and haemoglobin investigations",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch08",
+      "title": "Screening coagulation",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-ch09",
+      "title": "Interpretation cases and competency",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v2-overview",
+      "title": "Haematology · introduction & local checklist",
+      "bench": "general",
+      "sections": 2
+    },
+    {
+      "id": "bench-v3-ch01",
+      "title": "Bench readiness and specimen acceptance",
+      "bench": "blood-bank",
+      "sections": 2
+    },
+    {
+      "id": "bench-v3-ch02",
+      "title": "ABO and RhD grouping",
+      "bench": "blood-bank",
+      "sections": 3
+    },
+    {
+      "id": "bench-v3-ch03",
+      "title": "Antibody screen and identification",
+      "bench": "blood-bank",
+      "sections": 2
+    },
+    {
+      "id": "bench-v3-ch04",
+      "title": "Direct and indirect antiglobulin testing",
+      "bench": "blood-bank",
+      "sections": 2
+    },
+    {
+      "id": "bench-v3-ch05",
+      "title": "Compatibility testing and component selection",
+      "bench": "blood-bank",
+      "sections": 3
+    },
+    {
+      "id": "bench-v3-ch06",
+      "title": "Storage inventory and transport",
+      "bench": "blood-bank",
+      "sections": 1
+    },
+    {
+      "id": "bench-v3-ch07",
+      "title": "Donor testing and component processing",
+      "bench": "blood-bank",
+      "sections": 1
+    },
+    {
+      "id": "bench-v3-ch08",
+      "title": "Suspected transfusion reaction",
+      "bench": "blood-bank",
+      "sections": 1
+    },
+    {
+      "id": "bench-v3-ch09",
+      "title": "Practice cases competency and local settings",
+      "bench": "blood-bank",
+      "sections": 4
+    },
+    {
+      "id": "bench-v3-overview",
+      "title": "Blood Transfusion Science · introduction & local checklist",
+      "bench": "blood-bank",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch01",
+      "title": "Organising a microbiology bench",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch02",
+      "title": "Direct microscopy and staining",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch03",
+      "title": "Media inoculation incubation and quality",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch04",
+      "title": "Urine culture bench",
+      "bench": "bacteriology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v4-ch05",
+      "title": "Blood culture and sterile body fluids",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch06",
+      "title": "Respiratory stool genital and wound specimens",
+      "bench": "bacteriology",
+      "sections": 3
+    },
+    {
+      "id": "bench-v4-ch07",
+      "title": "Organism identification",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch08",
+      "title": "Antimicrobial susceptibility testing",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch09",
+      "title": "Reporting cases and competency",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-ch10",
+      "title": "Local configuration and advanced work",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v4-overview",
+      "title": "Medical Microbiology · introduction & local checklist",
+      "bench": "bacteriology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v5-ch01",
+      "title": "Bench preparation and specimen selection",
+      "bench": "parasitology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v5-ch02",
+      "title": "Malaria microscopy",
+      "bench": "parasitology",
+      "sections": 4
+    },
+    {
+      "id": "bench-v5-ch03",
+      "title": "Stool microscopy",
+      "bench": "parasitology",
+      "sections": 3
+    },
+    {
+      "id": "bench-v5-ch04",
+      "title": "Other parasite benches",
+      "bench": "parasitology",
+      "sections": 3
+    },
+    {
+      "id": "bench-v5-ch05",
+      "title": "Direct fungal examination",
+      "bench": "mycology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v5-ch06",
+      "title": "Fungal culture identification and susceptibility",
+      "bench": "mycology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v5-ch07",
+      "title": "Cases reporting and competency",
+      "bench": "parasitology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v5-ch08",
+      "title": "Local configuration",
+      "bench": "parasitology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v5-overview",
+      "title": "Parasitology and Medical Mycology · introduction & local checklist",
+      "bench": "parasitology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v6-ch01",
+      "title": "Reception identity and specimen allocation",
+      "bench": "tissue",
+      "sections": 2
+    },
+    {
+      "id": "bench-v6-ch02",
+      "title": "Fixation grossing and decalcification",
+      "bench": "tissue",
+      "sections": 3
+    },
+    {
+      "id": "bench-v6-ch03",
+      "title": "Processing and embedding",
+      "bench": "tissue",
+      "sections": 2
+    },
+    {
+      "id": "bench-v6-ch04",
+      "title": "Microtomy and slide preparation",
+      "bench": "tissue",
+      "sections": 3
+    },
+    {
+      "id": "bench-v6-ch05",
+      "title": "H and E and special stains",
+      "bench": "tissue",
+      "sections": 2
+    },
+    {
+      "id": "bench-v6-ch06",
+      "title": "Immunohistochemistry and ancillary studies",
+      "bench": "tissue",
+      "sections": 1
+    },
+    {
+      "id": "bench-v6-ch07",
+      "title": "Cytology bench",
+      "bench": "cytology",
+      "sections": 3
+    },
+    {
+      "id": "bench-v6-ch08",
+      "title": "Quality cases and competency",
+      "bench": "tissue",
+      "sections": 1
+    },
+    {
+      "id": "bench-v6-ch09",
+      "title": "Local configuration",
+      "bench": "tissue",
+      "sections": 2
+    },
+    {
+      "id": "bench-v6-overview",
+      "title": "Histopathology and Cytology · introduction & local checklist",
+      "bench": "tissue",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-ch01",
+      "title": "Starting the chemistry bench",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-ch02",
+      "title": "Manual assay workflow and quality control",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-ch03",
+      "title": "Glucose and glycated haemoglobin",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-ch04",
+      "title": "Renal profile and urine chemistry",
+      "bench": "chemistry",
+      "sections": 3
+    },
+    {
+      "id": "bench-v7-ch05",
+      "title": "Electrolytes blood gases and acid base work",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-ch06",
+      "title": "Liver proteins and enzymes",
+      "bench": "chemistry",
+      "sections": 1
+    },
+    {
+      "id": "bench-v7-ch07",
+      "title": "Lipids minerals pancreatic and cardiac markers",
+      "bench": "chemistry",
+      "sections": 3
+    },
+    {
+      "id": "bench-v7-ch08",
+      "title": "Endocrine immunoassays toxicology and special chemistry",
+      "bench": "chemistry",
+      "sections": 1
+    },
+    {
+      "id": "bench-v7-ch09",
+      "title": "Urinalysis and other body fluids",
+      "bench": "chemistry",
+      "sections": 1
+    },
+    {
+      "id": "bench-v7-ch10",
+      "title": "Troubleshooting cases and competency",
+      "bench": "chemistry",
+      "sections": 1
+    },
+    {
+      "id": "bench-v7-ch11",
+      "title": "Local configuration",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v7-overview",
+      "title": "Chemical Pathology · introduction & local checklist",
+      "bench": "chemistry",
+      "sections": 2
+    },
+    {
+      "id": "bench-v8-ch01",
+      "title": "Bench readiness and assay principles",
+      "bench": "serology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v8-ch02",
+      "title": "ELISA chemiluminescence and rapid tests",
+      "bench": "serology",
+      "sections": 3
+    },
+    {
+      "id": "bench-v8-ch03",
+      "title": "HIV testing",
+      "bench": "serology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v8-ch04",
+      "title": "Hepatitis B and C",
+      "bench": "serology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v8-ch05",
+      "title": "Syphilis serology",
+      "bench": "serology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v8-ch06",
+      "title": "Inflammation streptococcal antibodies and agglutination",
+      "bench": "serology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v8-ch07",
+      "title": "Autoimmunity complement and protein studies",
+      "bench": "serology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v8-ch08",
+      "title": "Accuracy predictive value and result communication",
+      "bench": "serology",
+      "sections": 1
+    },
+    {
+      "id": "bench-v8-ch09",
+      "title": "Cases competency and local settings",
+      "bench": "serology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v8-overview",
+      "title": "Immunology and Serology · introduction & local checklist",
+      "bench": "serology",
+      "sections": 2
+    },
+    {
+      "id": "bench-v9-ch01",
+      "title": "Molecular bench design and specimen pathway",
+      "bench": "molecular",
+      "sections": 2
+    },
+    {
+      "id": "bench-v9-ch02",
+      "title": "Nucleic acid extraction",
+      "bench": "molecular",
+      "sections": 1
+    },
+    {
+      "id": "bench-v9-ch03",
+      "title": "Conventional PCR reverse transcription and real time PCR",
+      "bench": "molecular",
+      "sections": 3
+    },
+    {
+      "id": "bench-v9-ch04",
+      "title": "Other molecular methods and referral",
+      "bench": "molecular",
+      "sections": 1
+    },
+    {
+      "id": "bench-v9-ch05",
+      "title": "Method verification and controlled SOPs",
+      "bench": "lab-systems",
+      "sections": 1
+    },
+    {
+      "id": "bench-v9-ch06",
+      "title": "Equipment pipetting and centrifugation",
+      "bench": "lab-systems",
+      "sections": 2
+    },
+    {
+      "id": "bench-v9-ch07",
+      "title": "IQC EQA nonconformities and improvement",
+      "bench": "lab-systems",
+      "sections": 1
+    },
+    {
+      "id": "bench-v9-ch08",
+      "title": "Reporting information systems and downtime",
+      "bench": "lab-systems",
+      "sections": 1
+    },
+    {
+      "id": "bench-v9-ch09",
+      "title": "Posting structure cases and final assessment",
+      "bench": "lab-systems",
+      "sections": 3
+    },
+    {
+      "id": "bench-v9-ch10",
+      "title": "Local configuration and adoption checklist",
+      "bench": "lab-systems",
+      "sections": 2
+    },
+    {
+      "id": "bench-v9-overview",
+      "title": "Molecular Diagnostics and Laboratory Systems · introduction & local checklist",
+      "bench": "molecular",
+      "sections": 2
+    },
+    {
+      "id": "bench-docx-supplement",
+      "title": "Word manual · additional notes & assessment forms",
+      "bench": "lab-systems",
+      "sections": 14
+    },
+    {
+      "id": "bench-uith-configuration",
+      "title": "UITH · laboratory configuration checklist",
+      "bench": "lab-systems",
+      "sections": 1
+    }
+  ],
+  "uncitedBlocks": 942,
+  "unresolvedCitations": [],
+  "localProcedureTemplates": 67,
+  "notes": [
+    "Imported chapters preserve the educational source structure; they are not completed 14-block clinical SOPs.",
+    "No local parameters or clinical approvals inferred. Earlier user-confirmed tube notes remain in the existing venipuncture manual.",
+    "Ten-week schedules in supplied teaching material are examples, not Daniel’s 24-week posting record.",
+    "DOCX-only passages retained as a separate supplement; differences do not overwrite existing manuals.",
+    "WHO PEP timing checked against https://www.who.int/publications/i/item/9789240095137; CLSI M100 Ed36 (2026) existence checked against https://clsi.org/shop/packages/ast-m100-pkg/. Other cited sources have not been individually verified."
+  ],
+  "docxMatchedParagraphsOrCells": 1309,
+  "docxAdditionalBlocks": 168
+}
