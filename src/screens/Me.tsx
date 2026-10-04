@@ -157,7 +157,8 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
         <p className="small muted">
           For installation on your phone, serve the production build over HTTPS
           and use your browser’s Install / Add to Home Screen option. Browser
-          storage can be cleared or evicted; keep a copy of your notes.
+          storage can be cleared or evicted; keep a copy of your notes and
+          progress by exporting them.
         </p>
         {storageProblem() && (
           <Notice title="Storage problem">{storageProblem()}</Notice>
