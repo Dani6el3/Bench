@@ -192,7 +192,9 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
       </section>
       <section className="settings-section">
         <h2>Content integrity</h2>
-        <p className="small muted">UITH Ilorin · educational library · 2026</p>
+        <p className="small muted">
+          UITH Ilorin · educational library · Daniel James . 2026
+        </p>
         <a className="text-link" href="#/privacy">
           Privacy & data location
         </a>
