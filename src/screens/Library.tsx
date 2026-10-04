@@ -71,6 +71,7 @@ export function Library({
           <p className="eyebrow">YOUR BENCH / {department.short}</p>
           <div className="row between align-start">
             <h1>{bench.name}</h1>
+            <a className="button secondary" href={`#/bench/${bench.id}/setup`}>Local setup</a>
             <button
               className={`icon-button ${state.pinned === bench.id ? "selected" : ""}`}
               aria-label={

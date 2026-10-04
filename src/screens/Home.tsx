@@ -4,6 +4,7 @@ import { useStore } from "../lib/store";
 import { Icon } from "../components/UI";
 import type { IconName } from "../components/UI";
 import { ManualCard } from "./Library";
+import { Greeting } from "../components/Account";
 
 export function Home({ openTools }: { openTools: () => void }) {
   const state = useStore();
@@ -38,7 +39,7 @@ export function Home({ openTools }: { openTools: () => void }) {
   );
   return (
     <div className="home-page">
-      <h1 className="sr-only">Home</h1>
+      <Greeting />
       {pinnedRow}
       <section className="home-search" aria-label="Search the library">
         <a

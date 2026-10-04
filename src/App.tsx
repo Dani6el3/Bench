@@ -15,6 +15,14 @@ import { Icon, Empty, Notice } from "./components/UI";
 import type { IconName } from "./components/UI";
 import { ActiveTimer } from "./components/Timer";
 import { Tools } from "./components/Tools";
+import { Auth } from "./screens/Auth";
+import { Profile } from "./screens/Profile";
+import { AccountNudge } from "./components/Account";
+import { startAuth, useAccount } from "./lib/auth";
+import { startSync, syncNow } from "./lib/sync";
+import { Privacy } from "./screens/Privacy";
+import { DeleteAccount } from "./screens/DeleteAccount";
+import { LocalSetup } from "./screens/LocalSetup";
 const tabs = [
   ["/", "Home", "home"],
   ["/benches", "Benches", "grid"],
@@ -25,6 +33,35 @@ const tabs = [
 export default function App() {
   const route = useRoute();
   const state = useStore();
+  const account = useAccount();
+  useEffect(() => {
+    startAuth();
+    startSync();
+  }, []);
+  useEffect(() => {
+    void syncNow();
+  }, [account.identity?.id]);
+  useEffect(() => {
+    const scroll = () =>
+      document.documentElement.classList.toggle(
+        "nav-condensed",
+        window.scrollY > 32,
+      );
+    window.addEventListener("scroll", scroll, { passive: true });
+    scroll();
+    const keyboard = () => {
+      const v = window.visualViewport;
+      document.documentElement.classList.toggle(
+        "keyboard-open",
+        Boolean(v && innerHeight - v.height > 140),
+      );
+    };
+    window.visualViewport?.addEventListener("resize", keyboard);
+    return () => {
+      window.removeEventListener("scroll", scroll);
+      window.visualViewport?.removeEventListener("resize", keyboard);
+    };
+  }, []);
   const offline = useOffline();
   const [tools, setTools] = useState(false);
   const previous = useRef("/");
@@ -38,7 +75,7 @@ export default function App() {
       ? "/search"
       : parts[0] === "study"
         ? "/study"
-        : parts[0] === "me"
+        : ["me", "auth", "profile", "account", "privacy"].includes(parts[0])
           ? "/me"
           : parts.length
             ? "/benches"
@@ -86,6 +123,8 @@ export default function App() {
   else if (parts[0] === "benches") screen = <Library />;
   else if (parts[0] === "department")
     screen = <Library key={route} departmentId={parts[1]} />;
+  else if (parts[0] === "bench" && parts[2] === "setup")
+    screen = <LocalSetup benchId={parts[1]} query={queryString} />;
   else if (parts[0] === "bench")
     screen = <Library key={route} benchId={parts[1]} />;
   else if ((parts[0] === "p" || (mode && p?.kind === "reference")) && p)
@@ -99,6 +138,11 @@ export default function App() {
     );
   else if (parts[0] === "study") screen = <Study />;
   else if (parts[0] === "me") screen = <Me offline={offline} />;
+  else if (parts[0] === "auth") screen = <Auth reset={parts[1] === "reset"} />;
+  else if (parts[0] === "profile") screen = <Profile />;
+  else if (parts[0] === "privacy") screen = <Privacy />;
+  else if (parts[0] === "account" && parts[1] === "delete")
+    screen = <DeleteAccount />;
   else
     screen = (
       <Empty title="That page isn’t in the library">
@@ -158,19 +202,28 @@ export default function App() {
           ))}
         </nav>
         <div className="sidebar-profile">
-          <div className="avatar">DJ</div>
+          <div className="avatar">{state.profile.firstName?.[0] || "B"}</div>
           <div>
-            <strong>Daniel James</strong>
-            <small>MLS student · University of Ilorin</small>
+            <strong>
+              {account.identity
+                ? state.profile.firstName ||
+                  account.identity.givenName ||
+                  "Your account"
+                : "Guest mode"}
+            </strong>
+            <small>
+              {account.identity
+                ? "Your learning, saved locally"
+                : "Every manual. No account needed."}
+            </small>
           </div>
         </div>
       </aside>
       <div className="workspace">
         <header className="topbar">
-          <a className="mobile-brand" href="#/">
+          <a className="mobile-brand fixed-wordmark" href="#/">
             bench.
           </a>
-          <span className="desktop-only crumb">Your laboratory, at hand.</span>
           <div className="row">
             <span
               className="offline-status"
@@ -189,7 +242,9 @@ export default function App() {
               <span>
                 <strong>
                   {offline.ready
-                    ? "Available offline"
+                    ? offline.online
+                      ? "Online · saved offline"
+                      : "Offline · manuals saved"
                     : offline.online
                       ? "Preparing offline"
                       : "Not cached"}
@@ -204,7 +259,7 @@ export default function App() {
               </span>
             </span>
             <button
-              className="icon-button desktop-only"
+              className="icon-button"
               aria-label="Search all manuals"
               onClick={search}
             >
@@ -255,6 +310,9 @@ export default function App() {
             </a>
           )}
           {screen}
+          {!["auth", "profile", "account"].includes(parts[0]) && (
+            <AccountNudge />
+          )}
         </main>
         <footer className="app-footer">
           <span>Made for learning at the bench.</span>

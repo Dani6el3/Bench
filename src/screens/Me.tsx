@@ -3,12 +3,17 @@ import { updateState } from "../lib/store";
 import { useOffline } from "../lib/offline";
 import { Icon, Notice } from "../components/UI";
 import { procedures } from "../content";
+import { useAccount } from "../lib/auth";
+import { Avatar } from "../components/Account";
 export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
   const state = useStore();
+  const account = useAccount();
   function exportLearning() {
     const output = {
       exportedAt: new Date().toISOString(),
-      author: "Daniel James",
+      author: account.identity
+        ? state.profile.firstName || "Bench learner"
+        : "Guest",
       note: "Personal learning record; not supervisor sign-off or clinical testing record. Photos remain in local browser storage.",
       ...state,
     };
@@ -33,15 +38,47 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
         </h1>
       </div>
       <div className="profile-card">
-        <div className="avatar big">DJ</div>
+        <Avatar
+          name={state.profile.firstName || "Guest"}
+          src={state.profile.avatar}
+        />
         <div>
-          <h2>Daniel James</h2>
-          <p>Medical Laboratory Science student</p>
+          <h2>
+            {account.identity
+              ? [
+                  state.profile.firstName || account.identity.givenName,
+                  state.profile.lastName,
+                ]
+                  .filter(Boolean)
+                  .join(" ") || "Your account"
+              : "You’re using guest mode"}
+          </h2>
+          <p>
+            {account.identity
+              ? state.profile.role
+              : "All manuals, search and Bench Mode are yours offline."}
+          </p>
           <p className="small muted">
-            University of Ilorin · SIWES at UITH Ilorin · 2026
+            {account.identity
+              ? account.sync
+              : "Sign in only if you want to sync across devices."}
           </p>
         </div>
       </div>
+      <a
+        className="button primary"
+        href={account.identity ? "#/profile" : "#/auth"}
+      >
+        {account.identity
+          ? "Edit profile & account"
+          : "Sign in / Create account"}
+      </a>
+      {account.needsSignIn && (
+        <Notice title="Sync paused">
+          <a href="#/auth">Sign in again</a>. Your manuals and local work remain
+          available.
+        </Notice>
+      )}
       <section className="settings-section">
         <h2>Reading preferences</h2>
         <fieldset>
@@ -154,13 +191,13 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
       </section>
       <section className="settings-section">
         <h2>Content integrity</h2>
+        <p className="small muted">UITH Ilorin · educational library · 2026</p>
+        <a className="text-link" href="#/privacy">
+          Privacy & data location
+        </a>
         <p className="muted">
-          The nine-volume JSON and Word manual are now in the department
-          library, alongside your existing manuals. Imported chapters retain
-          their source structure and are educational references, not approved
-          UITH SOPs. Unlinked claims are labelled for verification. The UITH
-          overlay supplies pending local checklists; no clinical settings have
-          been approved.
+          This library is provided for educational use. It is not a substitute
+          for professional medical advice, diagnosis, or treatment.
         </p>
         <a className="text-link" href="#/benches">
           Review the library

@@ -76,6 +76,8 @@ export function Study() {
                     onClick={() => {
                       setUndo({ cards: getState().cards, index });
                       updateState({
+                        quizCompleted:
+                          state.quizCompleted || index + 1 === queue.length,
                         cards: {
                           ...getState().cards,
                           [card.key]: nextReview(

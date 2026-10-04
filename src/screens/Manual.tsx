@@ -5,6 +5,8 @@ import { go } from "../lib/router";
 import { Icon, Notice } from "../components/UI";
 import { ContentBlock, SourceLine } from "../components/ManualContent";
 import { Personal } from "../components/Personal";
+import { LocalProgress, LocalValues, LocalText } from '../components/LocalConfirmation';
+import { sourceDisplay } from '../lib/local-fields';
 export function Manual({ p, sectionId }: { p: Procedure; sectionId?: string }) {
   const state = useStore();
   const [opened, setOpened] = useState<string[]>(["aim"]);
@@ -175,8 +177,8 @@ export function Manual({ p, sectionId }: { p: Procedure; sectionId?: string }) {
               <Icon name="down" />
             </summary>
             <div className="section-body">
-              {s.blocks.map((b, j) => (
-                <ContentBlock key={j} block={b} p={p} />
+              {s.id !== "sources" && s.blocks.map((b, j) => (
+                b.type === "callout" && b.title.includes("Educational reference") ? null : <div key={j}><ContentBlock block={b} p={p} /><LocalValues p={p} anchor={`${s.id}:${j}`} /></div>
               ))}
               {s.id === "procedure" && (
                 <ol className="step-list">
@@ -185,14 +187,14 @@ export function Manual({ p, sectionId }: { p: Procedure; sectionId?: string }) {
                       <span className="step-number">{j + 1}</span>
                       <div>
                         <h3>{step.title}</h3>
-                        <p>{step.action}</p>
-                        {step.caution && <Notice>{step.caution}</Notice>}
+                        <p><LocalText p={p} text={step.action}/></p>
+                        {step.caution && <Notice><LocalText p={p} text={step.caution}/></Notice>}
                         <details className="why">
                           <summary>
                             Why this step matters
                             <Icon name="down" size={16} />
                           </summary>
-                          <p>{step.why}</p>
+                          <p><LocalText p={p} text={step.why}/></p>
                         </details>
                         <SourceLine p={p} ids={step.sourceIds} />
                       </div>
@@ -207,29 +209,19 @@ export function Manual({ p, sectionId }: { p: Procedure; sectionId?: string }) {
                       {q.question}
                       <Icon name="plus" size={18} />
                     </summary>
-                    <p>{q.answer}</p>
+                    <p><LocalText p={p} text={q.answer}/></p>
                     <SourceLine p={p} ids={q.sourceIds} />
                   </details>
                 ))}
               {s.id === "sources" && (
                 <>
-                  <Notice title="Local review status">{p.localReview}</Notice>
-                  {p.localRequirements.length > 0 && (
-                    <>
-                      <h3>Still to confirm at bench</h3>
-                      <ul>
-                        {p.localRequirements.map((x) => (
-                          <li key={x}>{x}</li>
-                        ))}
-                      </ul>
-                    </>
-                  )}
+                  <LocalProgress p={p} />
                   <div className="sources">
-                    {p.sources.map((source) => (
+                    {p.sources.map(source => ({id:source.id, ...sourceDisplay(source)})).filter(source => source.title).map((source) => (
                       <div key={source.id}>
-                        <strong>{source.title}</strong>
-                        <p className="mono small">{source.version}</p>
-                        {source.note && <p>{source.note}</p>}
+                        {source.tier && <span className="source-tier">[{source.tier}]</span>}
+                        {source.author && <p>{source.author}</p>}<strong>{source.title}</strong>
+                        {source.year && <p>{source.year}</p>}
                         {source.url && (
                           <a
                             className="text-link"

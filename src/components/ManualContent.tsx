@@ -1,43 +1,10 @@
+import { LocalText } from "./LocalConfirmation";
 import type { Block, Procedure } from "../content/schema";
 import { AgglutinationVisual, GramVisual, Notice, RangeBar, Icon } from "./UI";
 export function SourceLine({ p, ids }: { p: Procedure; ids: string[] }) {
-  if (p.kind === "reference")
-    return (
-      <div className="source-line">
-        <Icon name="file" size={14} />
-        <span>
-          <a href={`#/p/${p.id}/sources`}>
-            {ids
-              .map((id) => {
-                const source = p.sources.find((s) => s.id === id);
-                return id === "import-provenance"
-                  ? "[CONFIRM AT BENCH] Claim-level source pending"
-                  : `${source?.title.match(/^\[[^\]]+\]/)?.[0] || "[SOURCE UNCONFIRMED]"} ${id}`;
-              })
-              .join(" · ")}
-            {" · Edition 1.0 / 2026 · view references"}
-          </a>
-          <br />
-          Confirm clinical values against your lab’s SOP and reagent insert.
-        </span>
-      </div>
-    );
-  return (
-    <div className="source-line">
-      <Icon name="file" size={14} />
-      <span>
-        {ids
-          .map((id) => {
-            const s = p.sources.find((s) => s.id === id);
-            return s ? `${s.title} · ${s.version}` : id;
-          })
-          .join(" / ")}
-        <br />
-        Confirm against your lab’s SOP and reagent insert.
-      </span>
-    </div>
-  );
+  return <a className="source-line" href={`#/p/${p.id}/sources`}>Sources · confirm clinical values against your lab’s SOP and reagent insert</a>;
 }
+
 export function ContentBlock({ block: b, p }: { block: Block; p: Procedure }) {
   return (
     <div className="content-block">
@@ -72,15 +39,15 @@ export function ContentBlock({ block: b, p }: { block: Block; p: Procedure }) {
           </div>
         </figure>
       ) : b.type === "text" ? (
-        <p>{b.text}</p>
+        <p><LocalText p={p} text={b.text}/></p>
       ) : b.type === "list" ? (
         <ul>
           {b.items.map((x, i) => (
-            <li key={i}>{x}</li>
+            <li key={i}><LocalText p={p} text={x}/></li>
           ))}
         </ul>
       ) : b.type === "callout" ? (
-        <Notice title={b.title}>{b.text}</Notice>
+        <Notice title={b.title}><LocalText p={p} text={b.text}/></Notice>
       ) : b.type === "table" ? (
         <div
           className="table-scroll"
@@ -103,7 +70,7 @@ export function ContentBlock({ block: b, p }: { block: Block; p: Procedure }) {
               {b.rows.map((row, i) => (
                 <tr key={i}>
                   {row.map((x, j) => (
-                    <td key={j}>{x}</td>
+                    <td key={j}><LocalText p={p} text={x}/></td>
                   ))}
                 </tr>
               ))}

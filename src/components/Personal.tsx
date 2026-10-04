@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
-import { useStore, updateState, getState, storageProblem } from "../lib/store";
+import {
+  useStore,
+  updateState,
+  getState,
+  storageProblem,
+  getOwner,
+} from "../lib/store";
 import { photoAction } from "../lib/photos";
 import type { PersonalPhoto } from "../lib/photos";
 import { Icon, Notice } from "./UI";
@@ -26,8 +32,9 @@ function Photo({
     </figure>
   );
 }
-export function Personal({ procedureId }: { procedureId: string }) {
+export function Personal({ procedureId, evidenceOnly = false }: { procedureId: string; evidenceOnly?: boolean }) {
   const state = useStore();
+  const owner = getOwner();
   const [photos, setPhotos] = useState<PersonalPhoto[]>([]);
   const [error, setError] = useState("");
   const [caption, setCaption] = useState("");
@@ -40,10 +47,14 @@ export function Personal({ procedureId }: { procedureId: string }) {
       .catch(() => setError("Photo storage is unavailable in this browser."));
   useEffect(() => {
     void refresh();
-  }, [procedureId]);
+  }, [procedureId, owner]);
   return (
     <section className="personal">
-      <p className="eyebrow">MY OBSERVATIONS · LOCAL ONLY</p>
+      {!evidenceOnly && <>
+      <p className="eyebrow">
+        MY OBSERVATIONS ·{" "}
+        {owner === "guest" ? "LOCAL ONLY" : "SAVED LOCALLY · SYNC WHEN ONLINE"}
+      </p>
       <h3>Your notes, separate from the manual.</h3>
       <p className="small muted">
         For learning observations only. Do not include patient names,
@@ -62,13 +73,30 @@ export function Personal({ procedureId }: { procedureId: string }) {
           }
         />
       </label>
+      <label className="field">
+        Personal local-setup entry
+        <textarea
+          rows={3}
+          value={state.localSetup[procedureId] || ""}
+          placeholder="SOP reference or equipment setting to confirm. Personal notes do not approve a method."
+          onChange={(e) =>
+            updateState({
+              localSetup: {
+                ...getState().localSetup,
+                [procedureId]: e.target.value,
+              },
+            })
+          }
+        />
+      </label>
       <p className="small muted">
         {storageProblem()
           ? "Saving unavailable — see storage notice."
           : "Notes save on this device as you type."}
       </p>
+      </>}
       <label className="field">
-        Photo caption / description
+        {evidenceOnly ? "Evidence caption / SOP revision" : "Photo caption / description"}
         <input
           value={caption}
           onChange={(e) => setCaption(e.target.value)}
