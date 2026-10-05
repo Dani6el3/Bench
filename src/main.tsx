@@ -3,6 +3,11 @@ import { createRoot } from "react-dom/client";
 import App from "./App";
 import { getAccount } from "./lib/auth";
 import "./styles.css";
+// A cached account can open the library immediately, including offline. A
+// provider callback must still be handled by Supabase before changing routes.
+if (location.hash === '#/auth' && getAccount().identity && !location.search) {
+  history.replaceState(null, '', `${location.pathname}#/`);
+}
 // Show optional sign-in on a fresh guest launch, without intercepting deep links
 // or provider callbacks. Navigation to Home within the app remains unrestricted.
 if (

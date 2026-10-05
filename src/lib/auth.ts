@@ -11,6 +11,7 @@ import {
 } from "./store";
 import { authMessage } from "./account-model";
 import { go } from "./router";
+import { restoredSessionRoute } from './auth-route';
 type Identity = { id: string; givenName: string; avatar: string };
 type Account = {
   identity: Identity | null;
@@ -85,14 +86,11 @@ export function startAuth() {
     try {
       if (session?.user) {
         await accept(session.user);
-        if (event === "PASSWORD_RECOVERY" || intent === "recovery") {
+        const destination = restoredSessionRoute(location.hash, event, intent, account.recovery, getState().profile.completed);
+        if (destination === '/auth/reset') {
           setAccount({ recovery: true });
-          go("/auth/reset");
-        } else if (
-          intent ||
-          (event === "SIGNED_IN" && location.hash.startsWith("#/auth"))
-        )
-          go(getState().profile.completed ? "/" : "/profile");
+        }
+        if (destination) go(destination);
       } else if (account.identity)
         setAccount({
           needsSignIn: true,

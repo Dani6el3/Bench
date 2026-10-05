@@ -249,3 +249,14 @@ test("signout revokes local provider session; deletion verifies identity and exp
   await assert.rejects(deleteRemoteAccount(wrong.client, "user-a"));
   assert.equal(wrong.calls.length, 1);
 });
+import { restoredSessionRoute } from './auth-route';
+test('restored sessions leave auth without interrupting recovery or manuals', () => {
+  assert.equal(restoredSessionRoute('#/auth', 'INITIAL_SESSION', null, false, true), '/');
+  assert.equal(restoredSessionRoute('#/auth', 'INITIAL_SESSION', null, false, false), '/profile');
+  assert.equal(restoredSessionRoute('#/auth', 'SIGNED_IN', null, false, true), '/');
+  assert.equal(restoredSessionRoute('#/p/crossmatch', 'INITIAL_SESSION', null, false, true), null);
+  assert.equal(restoredSessionRoute('#/auth', 'PASSWORD_RECOVERY', null, false, true), '/auth/reset');
+  assert.equal(restoredSessionRoute('#/auth/reset', 'INITIAL_SESSION', null, true, true), null);
+  assert.equal(restoredSessionRoute('#/auth', 'INITIAL_SESSION', 'recovery', false, true), '/auth/reset');
+  assert.equal(restoredSessionRoute('#/auth', 'TOKEN_REFRESHED', null, false, true), null);
+});
