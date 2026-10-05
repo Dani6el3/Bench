@@ -36,7 +36,7 @@ export function Profile() {
         </a>
       </div>
     );
-  const student = p.role === "MLS student" || p.role === "SIWES intern";
+    const student = p.role === "MLS student" || p.role === "Intern";
   return (
     <div className="account-page">
       <a className="back-link" href="#/me">

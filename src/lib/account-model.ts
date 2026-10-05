@@ -1,7 +1,7 @@
 import { z } from "zod";
 export const roles = [
   "MLS student",
-  "SIWES intern",
+  "Intern",
   "Medical laboratory scientist",
   "Lecturer",
   "Other",
