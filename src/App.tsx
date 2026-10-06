@@ -1,3 +1,4 @@
+import { useDailyVisit } from "./components/Streak";
 import { useEffect, useRef, useState } from "react";
 import { procedures } from "./content";
 import { departments } from "./content/catalogue";
@@ -31,6 +32,7 @@ const tabs = [
   ["/me", "Me", "user"],
 ] as const;
 export default function App() {
+  useDailyVisit();
   const route = useRoute();
   const state = useStore();
   const account = useAccount();

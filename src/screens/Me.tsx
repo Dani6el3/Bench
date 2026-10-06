@@ -1,3 +1,4 @@
+import { Streak } from "../components/Streak";
 import { useStore, storageProblem } from "../lib/store";
 import { updateState } from "../lib/store";
 import { useOffline } from "../lib/offline";
@@ -79,6 +80,7 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
           available.
         </Notice>
       )}
+      <Streak detail />
       <section className="settings-section">
         <h2>Reading preferences</h2>
         <fieldset>

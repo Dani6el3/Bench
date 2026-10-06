@@ -7,9 +7,11 @@ import {
   recordKey,
 } from "./account-model";
 import type { Records, SyncRecord } from "./account-model";
+import { localDay, dayNumber } from './streak';
 const stateSchema = z.object({
   profile: profileSchema.default(emptyProfile),
   localSetup: z.record(z.string(), z.string()).default({}),
+  streakDays: z.record(z.string().refine(d => Number.isFinite(dayNumber(d))), z.literal(true)).default({}),
   nudgeDismissed: z.boolean().default(false),
   quizCompleted: z.boolean().default(false),
   theme: z.enum(["system", "light", "dark"]),
@@ -48,6 +50,7 @@ export type AppState = z.infer<typeof stateSchema>;
 export const defaults: AppState = {
   profile: emptyProfile(),
   localSetup: {},
+  streakDays: {},
   nudgeDismissed: false,
   quizCompleted: false,
   theme: "system",
@@ -117,6 +120,7 @@ function flatten(
     Object.entries(s[field]).forEach(([key, value]) => put(kind, key, value));
   put("setting", "pinned", s.pinned);
   put("setting", "last", s.last);
+  Object.entries(s.streakDays).forEach(([day,value]) => put('setting', `streak-day:${day}`, value));
   put("profile", "profile", s.profile);
   return output;
 }
@@ -240,6 +244,7 @@ export function applyRemote(incoming: SyncRecord[], accountId: string) {
     sessions: {},
     notes: {},
     localSetup: {},
+    streakDays: {},
     viewed: {},
     reviewed: {},
   } as AppState;
@@ -249,6 +254,10 @@ export function applyRemote(incoming: SyncRecord[], accountId: string) {
       const p = profileSchema.safeParse(r.value);
       if (p.success) next.profile = p.data;
     } else if (r.kind === "bookmark") next.bookmarks.push(r.key);
+    else if (r.kind === 'setting' && r.key.startsWith('streak-day:')) {
+      const day=r.key.slice('streak-day:'.length);
+      if(r.value === true && Number.isFinite(dayNumber(day))) next.streakDays[day]=true;
+    }
     else if (r.kind === "setting" && (r.key === "pinned" || r.key === "last"))
       Object.assign(next, { [r.key]: r.value });
     else {
@@ -281,6 +290,11 @@ if (!Object.keys(records).length) {
     records[key] = { ...item, deleted: false, updated_ms: 1, device };
 }
 export const getState = () => state;
+export function recordDailyVisit(accountId: string, date = new Date()) {
+  if(owner === 'guest' || owner !== accountId) return;
+  const day=localDay(date);
+  if(!state.streakDays[day]) updateState({streakDays:{...state.streakDays,[day]:true}});
+}
 if (typeof window !== "undefined")
   window.addEventListener("storage", (e) => {
     if (e.key === storageKey()) {

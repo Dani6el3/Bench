@@ -2888,3 +2888,13 @@ button:disabled,
     padding-top: 0;
   }
 }
+.streak-card {
+  display: flex; align-items: center; gap: 12px; padding: 16px;
+  margin: 0 0 20px; border: 1px solid var(--line); border-radius: 16px;
+  color: var(--ink); background: var(--surface);
+}
+.streak-card > svg { flex-shrink: 0; }
+.streak-card strong { font-size: 18px; }
+.streak-card p { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+.streak-today { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; white-space: nowrap; }
+@media(max-width: 420px) { .streak-card { flex-wrap: wrap; } .streak-card .grow { flex-basis: 220px; } }

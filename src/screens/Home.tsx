@@ -1,3 +1,4 @@
+import { Streak } from "../components/Streak";
 import { procedures } from "../content";
 import { benches, departments } from "../content/catalogue";
 import { useStore } from "../lib/store";
@@ -40,6 +41,7 @@ export function Home({ openTools }: { openTools: () => void }) {
   return (
     <div className="home-page">
       <Greeting />
+      <Streak />
       {pinnedRow}
       <section className="home-search" aria-label="Search the library">
         <a

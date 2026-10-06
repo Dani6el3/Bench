@@ -91,6 +91,13 @@ test("guest merge, offline cold start, account switching and shared sign-out pre
   s.updateState({
     profile: { ...s.getState().profile, firstName: "Ada", completed: true },
   });
+  s.recordDailyVisit(id, new Date(2026,9,6));
+  s.recordDailyVisit(id, new Date(2026,9,6));
+  assert.deepEqual(s.getState().streakDays, {'2026-10-06':true});
+  s.applyRemote([{kind:'setting',key:'streak-day:2026-10-05',value:true,deleted:false,updated_ms:5,device:'other'}],id);
+  assert.deepEqual(s.getState().streakDays, {'2026-10-06':true,'2026-10-05':true});
+  s.recordDailyVisit('another-account', new Date(2026,9,7));
+  assert.equal(s.getState().streakDays['2026-10-07'],undefined);
   const cached = JSON.parse(memory.get(`bench-data:${id}`)!);
   assert.equal(cached.state.profile.firstName, "Ada");
   assert.equal(memory.get("bench-owner"), id);
@@ -99,10 +106,13 @@ test("guest merge, offline cold start, account switching and shared sign-out pre
   assert.equal(cold.getOwner(), id);
   assert.equal(cold.getState().profile.firstName, "Ada");
   assert.equal(cold.getState().notes.crossmatch, "Guest note");
+  assert.equal(cold.getState().streakDays["2026-10-06"],true);
   s.applyRemote([record({ updated_ms: 1, value: "Older remote note" })], id);
   assert.equal(s.getState().notes.crossmatch, "Guest note");
   s.leaveAccount();
   assert.deepEqual(s.getState().notes, {});
+  s.recordDailyVisit(id, new Date(2026,9,7));
+  assert.deepEqual(s.getState().streakDays, {});
   assert.equal(s.getState().profile.firstName, "");
   s.enterAccount(id);
   assert.equal(s.getState().profile.firstName, "Ada");
@@ -250,6 +260,19 @@ test("signout revokes local provider session; deletion verifies identity and exp
   assert.equal(wrong.calls.length, 1);
 });
 import { restoredSessionRoute } from './auth-route';
+import { localDay, streakStats } from './streak';
+test('daily streaks count calendar days, gaps and leap years without future credit', () => {
+  assert.equal(localDay(new Date(2026,9,6,23,59)), '2026-10-06');
+  assert.deepEqual(streakStats({}, '2026-10-06'), {current:0,longest:0,today:false,total:0});
+  const days={'2026-10-03':true,'2026-10-04':true,'2026-10-05':true};
+  assert.equal(streakStats(days,'2026-10-06').current,3);
+  assert.equal(streakStats(days,'2026-10-07').current,0);
+  assert.equal(streakStats({...days,'2026-10-07':true},'2026-10-07').current,1);
+  assert.equal(streakStats({...days,'2026-10-07':true},'2026-10-07').longest,3);
+  assert.equal(streakStats({'2024-02-28':true,'2024-02-29':true,'2024-03-01':true},'2024-03-01').current,3);
+  assert.equal(streakStats({'2026-12-31':true,'2027-01-01':true},'2027-01-01').current,2);
+  assert.equal(streakStats({'2026-02-30':true,'2027-01-01':true},'2026-10-06').total,0);
+});
 test('restored sessions leave auth without interrupting recovery or manuals', () => {
   assert.equal(restoredSessionRoute('#/auth', 'INITIAL_SESSION', null, false, true), '/');
   assert.equal(restoredSessionRoute('#/auth', 'INITIAL_SESSION', null, false, false), '/profile');
