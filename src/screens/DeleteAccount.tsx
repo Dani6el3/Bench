@@ -1,4 +1,6 @@
+import { clearAssessmentCache } from '../lib/competency-sync';
 import { deleteRemoteAccount } from "../lib/auth-actions";
+import { removeCloudPhotos, resumePhotoSync } from '../lib/photo-sync';
 import { useState } from "react";
 import { getAccount, setAccount, useAccount } from "../lib/auth";
 import { supabase } from "../lib/supabase";
@@ -38,15 +40,18 @@ export function DeleteAccount() {
     try {
       const id = getOwner();
       if (!deleted) {
+        await removeCloudPhotos(id);
         await deleteRemoteAccount(supabase, id);
         cloudDeleted = true;
         localStorage.setItem("bench-deletion-receipt", id);
         setDeleted(true);
       }
       await clearAccountPhotos(id);
+      clearAssessmentCache(id);
       leaveAccount(true);
       localStorage.removeItem("bench-identity");
       await supabase.auth.signOut({ scope: "local" });
+      resumePhotoSync();
       localStorage.removeItem("bench-deletion-receipt");
       setAccount({
         identity: null,
@@ -57,6 +62,7 @@ export function DeleteAccount() {
       });
       go("/");
     } catch {
+      resumePhotoSync();
       setError(
         cloudDeleted
           ? "Cloud account deleted. Close other Bench tabs, then retry to clear the device copy."

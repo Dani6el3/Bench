@@ -8,10 +8,12 @@ import {
 } from "./account-model";
 import type { Records, SyncRecord } from "./account-model";
 import { localDay, dayNumber } from './streak';
+import { engagementRecord } from './engagement';
 const stateSchema = z.object({
   profile: profileSchema.default(emptyProfile),
   localSetup: z.record(z.string(), z.string()).default({}),
   streakDays: z.record(z.string().refine(d => Number.isFinite(dayNumber(d))), z.literal(true)).default({}),
+  engagement: z.record(z.string(), engagementRecord).default({}),
   nudgeDismissed: z.boolean().default(false),
   quizCompleted: z.boolean().default(false),
   theme: z.enum(["system", "light", "dark"]),
@@ -51,6 +53,7 @@ export const defaults: AppState = {
   profile: emptyProfile(),
   localSetup: {},
   streakDays: {},
+  engagement: {},
   nudgeDismissed: false,
   quizCompleted: false,
   theme: "system",
@@ -120,6 +123,7 @@ function flatten(
     Object.entries(s[field]).forEach(([key, value]) => put(kind, key, value));
   put("setting", "pinned", s.pinned);
   put("setting", "last", s.last);
+  Object.entries(s.engagement).forEach(([key,value])=>put('setting',`engagement:${key}`,value));
   Object.entries(s.streakDays).forEach(([day,value]) => put('setting', `streak-day:${day}`, value));
   put("profile", "profile", s.profile);
   return output;
@@ -183,6 +187,7 @@ export function enterAccount(id: string) {
       cards: { ...guest.cards, ...state.cards },
       sessions: { ...guest.sessions, ...state.sessions },
       localSetup: { ...guest.localSetup, ...state.localSetup },
+      engagement: { ...guest.engagement, ...state.engagement },
       viewed: { ...guest.viewed, ...state.viewed },
       reviewed: { ...guest.reviewed, ...state.reviewed },
       pinned: state.pinned || guest.pinned,
@@ -245,6 +250,7 @@ export function applyRemote(incoming: SyncRecord[], accountId: string) {
     notes: {},
     localSetup: {},
     streakDays: {},
+    engagement: {},
     viewed: {},
     reviewed: {},
   } as AppState;
@@ -254,6 +260,10 @@ export function applyRemote(incoming: SyncRecord[], accountId: string) {
       const p = profileSchema.safeParse(r.value);
       if (p.success) next.profile = p.data;
     } else if (r.kind === "bookmark") next.bookmarks.push(r.key);
+    else if(r.kind==='setting'&&r.key.startsWith('engagement:')) {
+      const parsed=engagementRecord.safeParse(r.value);
+      if(parsed.success)next.engagement[r.key.slice(11)]=parsed.data;
+    }
     else if (r.kind === 'setting' && r.key.startsWith('streak-day:')) {
       const day=r.key.slice('streak-day:'.length);
       if(r.value === true && Number.isFinite(dayNumber(day))) next.streakDays[day]=true;

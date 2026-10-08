@@ -47,6 +47,8 @@ export function Personal({ procedureId, evidenceOnly = false }: { procedureId: s
       .catch(() => setError("Photo storage is unavailable in this browser."));
   useEffect(() => {
     void refresh();
+    window.addEventListener('bench-photos-changed',refresh);
+    return ()=>window.removeEventListener('bench-photos-changed',refresh);
   }, [procedureId, owner]);
   return (
     <section className="personal">
@@ -147,8 +149,7 @@ export function Personal({ procedureId, evidenceOnly = false }: { procedureId: s
         />
       </label>
       <p className="small muted">
-        Stored in this browser only; no upload. Maximum 5 MB per photo. Clearing
-        browser data removes notes and photos.
+        {owner==='guest'?'Photos stay on this device until you sign in.':'Photos save locally and sync privately when online.'} Maximum 5 MB per photo. No patient names, identifiers or identifiable specimen labels.
       </p>
       {error && <Notice title="Storage problem">{error}</Notice>}
       <div className="photo-grid">

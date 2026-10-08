@@ -27,7 +27,7 @@ export function LocalSetup({benchId,query}:{benchId:string;query:string}) {
  const list=procedures.filter(p=>p.benchId===benchId);
  return <div className="local-setup"><a className="back-link" href={`#/bench/${benchId}`}>← Back to bench</a>
  <h1>Local setup</h1><p>{bench?.name || benchId} · UITH Ilorin</p>
- <p>Personal lab overlay. Confirmations record your evidence; they do not approve or replace the laboratory SOP. Evidence photos stay on this device.</p>
+ <p>Personal lab overlay. Confirmations record your evidence; they do not approve or replace the laboratory SOP. Evidence photos save on this device and sync privately when signed in.</p>
  {storageProblem()&&<p role="alert">Saving unavailable. Check device storage.</p>}
  <label className="field">Procedure<select value={selected} onChange={e=>setSelected(e.target.value)}><option value="">All procedures</option>{list.map(p=><option key={p.id} value={p.id}>{p.title}</option>)}</select></label>
  {list.filter(p=>!selected||p.id===selected).map(p=><section key={p.id}><h2>{p.title}</h2><LocalProgress p={p}/>{fieldsFor(p).length===0&&<p>No applicable local fields listed for this chapter.</p>}{fieldsFor(p).map(f=><Entry key={f.id} p={p} f={f} open={params.get('field')===f.id&&selected===p.id}/>)}</section>)}

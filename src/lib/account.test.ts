@@ -80,6 +80,7 @@ test("guest merge, offline cold start, account switching and shared sign-out pre
   const s = await import("./store");
   s.updateState({
     notes: { crossmatch: "Guest note" },
+    engagement: {"learning:2026-10-06:review":{type:"learning",day:"2026-10-06",activity:"review"}},
     bookmarks: ["crossmatch"],
     localSetup: { centrifuge: "Confirm RCF" },
   });
@@ -87,6 +88,7 @@ test("guest merge, offline cold start, account switching and shared sign-out pre
   s.enterAccount(id);
   assert.equal(s.getState().notes.crossmatch, "Guest note");
   assert.equal(s.getOwner(), id);
+  assert.equal(s.getState().engagement["learning:2026-10-06:review"]?.type,"learning");
   assert.ok(Object.values(s.getRecords()).some((r) => r.kind === "archive"));
   s.updateState({
     profile: { ...s.getState().profile, firstName: "Ada", completed: true },
@@ -106,11 +108,13 @@ test("guest merge, offline cold start, account switching and shared sign-out pre
   assert.equal(cold.getOwner(), id);
   assert.equal(cold.getState().profile.firstName, "Ada");
   assert.equal(cold.getState().notes.crossmatch, "Guest note");
+  assert.equal(cold.getState().engagement["learning:2026-10-06:review"]?.type,"learning");
   assert.equal(cold.getState().streakDays["2026-10-06"],true);
   s.applyRemote([record({ updated_ms: 1, value: "Older remote note" })], id);
   assert.equal(s.getState().notes.crossmatch, "Guest note");
   s.leaveAccount();
   assert.deepEqual(s.getState().notes, {});
+  assert.deepEqual(s.getState().engagement, {});
   s.recordDailyVisit(id, new Date(2026,9,7));
   assert.deepEqual(s.getState().streakDays, {});
   assert.equal(s.getState().profile.firstName, "");

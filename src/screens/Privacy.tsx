@@ -22,9 +22,8 @@ export function Privacy() {
           Supabase handles your email, password authentication and session.
           Google sign-in provides your identity and, if available, name and
           photo. Bench never stores your password. Your profile, bookmarks,
-          study progress, daily visit dates for your streak, posting, reading position, text notes and personal
-          local-setup entries sync to the configured Supabase project. Photos
-          remain on this device. A Google avatar may request an image from
+          study progress, completed learning dates for your streak, posting, reading position, text notes and personal
+          local-setup entries and personal photos sync to the configured Supabase project. Competency observations are shared only with the assessor account you designate; names and qualifications on reviews are self-declared. Photos use private storage. A Google avatar may request an image from
           Google; initials are the offline fallback.
         </p>
         <p>

@@ -1,3 +1,4 @@
+import { completeLearning } from "../lib/learning";
 import { useEffect } from "react";
 import type { Procedure } from "../content/schema";
 import { useStore, updateState, getState } from "../lib/store";
@@ -21,13 +22,15 @@ export function BenchMode({
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [index]);
-  const save = (i: number, complete = false) =>
+  const save = (i: number, complete = false) => {
+    if(complete) completeLearning(`rehearsal:${p.id}`);
     updateState({
       sessions: {
         ...getState().sessions,
         [p.id]: { version: p.version, step: i, complete },
       },
     });
+  };
   return (
     <div className="bench-mode">
       <header className="mode-header">

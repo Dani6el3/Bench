@@ -1,3 +1,6 @@
+import { StudyExtras } from '../components/StudyExtras';
+import { DailyDrill } from "../components/DailyDrill";
+import { completeLearning } from "../lib/learning";
 import { useState } from "react";
 import { procedures } from "../content";
 import { useStore, getState, updateState } from "../lib/store";
@@ -86,6 +89,7 @@ export function Study() {
                           ),
                         },
                       });
+                      if(index + 1 === queue.length) { completeLearning("review"); setUndo(null); }
                       setIndex((i) => i + 1);
                       setReveal(false);
                     }}
@@ -148,6 +152,8 @@ export function Study() {
           Questions from your manuals. Answers with their sources.
         </p>
       </div>
+      <DailyDrill />
+      <a className="button secondary" href="#/competency">Competency log &amp; supervisor inbox</a>
       <div className="study-banner">
         <div>
           <p className="eyebrow">READY TO REVIEW</p>
@@ -203,13 +209,13 @@ export function Study() {
               className="button primary"
               onClick={() => start(weak.map((c) => c.key))}
             >
-              Practise weak spots
+              Revise weak spots
               <Icon name="next" />
             </button>
             <div className="question-list">
               {weak.map((c) => (
                 <div className="panel" key={c.key}>
-                  <p className="eyebrow">{c.p.title}</p>
+                  <p className="eyebrow">{c.p.benchId} · {c.p.title}</p>
                   <h3>{c.q.question}</h3>
                 </div>
               ))}
@@ -222,7 +228,7 @@ export function Study() {
         )
       ) : (
         <div className="manual-list">
-          {procedures.map((p) => (
+          {procedures.filter(p=>p.qa.length>0).map((p) => (
             <div className="study-bank" key={p.id}>
               <div>
                 <p className="eyebrow">{p.subtitle}</p>
@@ -244,6 +250,7 @@ export function Study() {
           ))}
         </div>
       )}
+      <StudyExtras />
       <p className="small muted space-top">
         Scheduling: Again in 10 minutes, Hard in 1 day, Good doubles the
         previous interval (1–90 days). This is a simple local recall scheduler,

@@ -1,3 +1,4 @@
+import { BenchProgress } from "../components/BenchProgress";
 import { useState } from "react";
 import { procedures } from "../content";
 import { departments, benches } from "../content/catalogue";
@@ -194,6 +195,7 @@ export function Library({
                     )}
                   </div>
                   <h2>{b.name}</h2>
+                  <BenchProgress benchId={b.id}/>
                   <p className="muted">
                     {manuals.length
                       ? `${manuals.length} ${manuals.length === 1 ? "manual" : "manuals"} loaded`

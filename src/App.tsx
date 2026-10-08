@@ -1,4 +1,5 @@
-import { useDailyVisit } from "./components/Streak";
+import { useDailyVisit } from './components/Streak';
+import { CompetencyScreen } from './screens/Competency';
 import { useEffect, useRef, useState } from "react";
 import { procedures } from "./content";
 import { departments } from "./content/catalogue";
@@ -75,7 +76,7 @@ export default function App() {
   const active =
     parts[0] === "search"
       ? "/search"
-      : parts[0] === "study"
+      : ["study","competency"].includes(parts[0])
         ? "/study"
         : ["me", "auth", "profile", "account", "privacy"].includes(parts[0])
           ? "/me"
@@ -138,6 +139,7 @@ export default function App() {
         initialQuery={new URLSearchParams(queryString).get("q") || ""}
       />
     );
+  else if (parts[0] === "competency") screen = <CompetencyScreen />;
   else if (parts[0] === "study") screen = <Study />;
   else if (parts[0] === "me") screen = <Me offline={offline} />;
   else if (parts[0] === "auth") screen = <Auth reset={parts[1] === "reset"} />;
@@ -229,7 +231,7 @@ export default function App() {
           <div className="row">
             <span
               className="offline-status"
-              title="Last synced is when this offline content version was saved on this device. Personal notes remain local."
+              title="Last synced is when this offline content version was saved on this device. Account sync status is shown under Me."
             >
               <Icon
                 name={

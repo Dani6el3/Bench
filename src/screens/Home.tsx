@@ -1,3 +1,4 @@
+import { BenchProgressList } from "../components/BenchProgress";
 import { Streak } from "../components/Streak";
 import { procedures } from "../content";
 import { benches, departments } from "../content/catalogue";
@@ -42,6 +43,7 @@ export function Home({ openTools }: { openTools: () => void }) {
     <div className="home-page">
       <Greeting />
       <Streak />
+      <a className="button secondary" href="#/study">Daily drill & weak spots</a>
       {pinnedRow}
       <section className="home-search" aria-label="Search the library">
         <a
@@ -240,6 +242,7 @@ export function Home({ openTools }: { openTools: () => void }) {
           <Icon name="chevron" />
         </a>
       </div>
+      <BenchProgressList />
       <div className="section-heading">
         <h2>Your manual library</h2>
         <span className="small muted">

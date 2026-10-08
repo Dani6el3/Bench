@@ -1,0 +1,14 @@
+{
+  "source": "bench-v1-ch17 / Supervisor sign off fields",
+  "levels": ["observed", "assisted", "supervised", "independent"],
+  "levelBasis": "App progression labels requested by the project owner; local authorisation remains separate.",
+  "fields": [
+    {"id":"device","label":"Task / device","required":true},
+    {"id":"setting","label":"Setting (simulation or supervised bench work)","required":true},
+    {"id":"observations","label":"Checklist observations","required":true},
+    {"id":"failures","label":"Critical failures / safety concerns (or None)","required":true},
+    {"id":"feedback","label":"Feedback discussed","required":true},
+    {"id":"nextAction","label":"Agreed next action","required":true},
+    {"id":"authorisation","label":"Local authorisation status","required":true}
+  ]
+}

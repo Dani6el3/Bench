@@ -1,4 +1,6 @@
+import { syncAssessments } from './competency-sync';
 import { supabase } from "./supabase";
+import { syncPhotos } from './photo-sync';
 import { getAccount, setAccount } from "./auth";
 import {
   getOwner,
@@ -88,9 +90,12 @@ export async function syncNow() {
       });
       if (error) throw error;
     }
+    let photosPending=false, reviewsPending=false;
+    try { await syncAssessments(id); } catch { reviewsPending=true; }
+    try { await syncPhotos(id); } catch { photosPending=true; }
     if (getOwner() === id)
       setAccount({
-        sync: `Synced ${new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} · saved offline`,
+        sync: reviewsPending ? 'Learning synced � supervisor reviews pending; check database setup or reconnect' : photosPending ? 'Learning synced · photos pending; check storage setup or reconnect' : `Synced ${new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })} · saved offline`,
       });
   } catch (error) {
     if (getOwner() === id) {

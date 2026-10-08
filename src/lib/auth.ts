@@ -132,6 +132,8 @@ export async function signOut(shared = false) {
   if (shared) {
     const { clearAccountPhotos } = await import("./photos");
     await clearAccountPhotos(id);
+    const { clearAssessmentCache } = await import('./competency-sync');
+    clearAssessmentCache(id);
   }
   leaveAccount(shared);
   localStorage.removeItem("bench-identity");

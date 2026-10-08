@@ -193,6 +193,7 @@ export function Me({ offline }: { offline: ReturnType<typeof useOffline> }) {
         </p>
       </section>
       <section className="settings-section">
+        <a className="button secondary" href="#/competency">Competency log &amp; supervisor inbox</a>
         <h2>Content integrity</h2>
         <p className="small muted">
           UITH Ilorin · educational library · Daniel James . 2026

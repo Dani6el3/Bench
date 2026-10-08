@@ -1,4 +1,4 @@
-import { getOwner } from "./store";
+import { getOwner, getState, updateState } from "./store";
 export type PersonalPhoto = {
   id: string;
   procedureId: string;
@@ -6,10 +6,10 @@ export type PersonalPhoto = {
   blob: Blob;
   at: number;
 };
-function db() {
+function db(owner = getOwner()) {
   return new Promise<IDBDatabase>((resolve, reject) => {
     const request = indexedDB.open(
-      getOwner() === "guest" ? "bench-photos" : `bench-photos-${getOwner()}`,
+      owner === "guest" ? "bench-photos" : `bench-photos-${owner}`,
       1,
     );
     request.onupgradeneeded = () =>
@@ -28,7 +28,7 @@ export function clearAccountPhotos(id: string): Promise<void> {
   });
 }
 export async function copyGuestPhotos(id: string) {
-  // Photos remain device-only; copy into the account namespace without uploading.
+  // Copy blobs into the account namespace first; background sync uploads after the merge.
   const open = (name: string) =>
     new Promise<IDBDatabase>((resolve, reject) => {
       const r = indexedDB.open(name, 1);
@@ -63,8 +63,10 @@ export async function copyGuestPhotos(id: string) {
 export async function photoAction(
   action: "list" | "put" | "delete",
   value?: PersonalPhoto | string,
+  remote = false,
+  owner = getOwner(),
 ): Promise<PersonalPhoto[]> {
-  const database = await db();
+  const database = await db(owner);
   return new Promise((resolve, reject) => {
     const tx = database.transaction(
       "photos",
@@ -83,6 +85,13 @@ export async function photoAction(
     };
     tx.oncomplete = () => {
       database.close();
+      if(!remote && owner===getOwner() && action!=='list') {
+        const old=typeof value==='string'?getState().engagement[`photo:${value}`]:null;
+        const photo=typeof value==='object'?value:null;
+        const record=photo?{type:'photo' as const,id:photo.id,procedureId:photo.procedureId,caption:photo.caption,at:photo.at,mime:photo.blob.type as 'image/jpeg'|'image/png'|'image/webp',deleted:false}:old?.type==='photo'?{...old,deleted:true}:null;
+        if(record)updateState({engagement:{...getState().engagement,[`photo:${record.id}`]:record}});
+      }
+      if(action!=='list'&&typeof window!=='undefined')window.dispatchEvent(new Event('bench-photos-changed'));
       resolve(result);
     };
     tx.onerror = () => {
