@@ -1,4 +1,5 @@
 import { completeLearning } from "../lib/learning";
+import { LocalText } from '../components/LocalConfirmation';
 import { useEffect } from "react";
 import type { Procedure } from "../content/schema";
 import { useStore, updateState, getState } from "../lib/store";
@@ -107,20 +108,20 @@ export function BenchMode({
               {String(p.steps.length).padStart(2, "0")}
             </p>
             <h1>{step.title}</h1>
-            <p className="step-action">{step.action}</p>
+            <p className="step-action"><LocalText p={p} text={step.action}/></p>
             {p.status !== "local-approved" && (
               <p className="rehearsal-label">
                 <Icon name="warning" size={17} />
                 Learning workflow · not a locally approved operating instruction
               </p>
             )}
-            {step.caution && <Notice>{step.caution}</Notice>}
+            {step.caution && <Notice><LocalText p={p} text={step.caution}/></Notice>}
             <details className="why large" key={step.id}>
               <summary>
                 Why this step matters
                 <Icon name="down" />
               </summary>
-              <p>{step.why}</p>
+              <p><LocalText p={p} text={step.why}/></p>
             </details>
             {step.timerLabel && (
               <TimerSetup

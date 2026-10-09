@@ -1,3 +1,4 @@
+import { LocalText } from './LocalConfirmation';
 import { useState } from 'react';
 import { procedures } from '../content';
 import { useAccount } from '../lib/auth';
@@ -45,7 +46,7 @@ export function DailyDrill(){
  {error&&<p role="alert">{error}</p>}
  {!active?<><p>{signed?(todayDone?'Today’s drill is complete. Come back tomorrow or revise a weak spot.':'Build your next streak with five questions from your manuals.'):'Try one sample drill. Sign in to save answers, weak spots and your streak.'}</p><button className="button primary" disabled={!signed&&sampleUsed} onClick={start}>{todayDone?'View today’s summary':signed?'Start / resume daily drill':sampleUsed?'Sample completed':'Try sample drill'}</button>{!signed&&<a className="button secondary" href="#/auth">Sign in to save learning</a>}</>:
  completed?<><h3>Drill complete</h3><p>{answers.filter(a=>a.grade==='good').length} recalled confidently · {answers.filter(a=>a.grade!=='good').length} to revisit.</p><p>{signed?'Your answers and next review dates are saved locally.':'This was a sample; answers are not added to saved progress.'}</p><button className="button secondary" onClick={()=>setActive(false)}>Done</button></>:
- current?<><p>{answers.length+1} of {keys.length} · {current.p.title}</p><h3>{current.q.question}</h3>{!reveal?<button className="button primary" onClick={()=>setReveal(true)}>Reveal answer</button>:<><p>{current.q.answer}</p><SourceLine p={current.p} ids={current.q.sourceIds}/><div className="grade-actions">{(['again','hard','good'] as const).map(g=><button className="button secondary" key={g} onClick={()=>grade(g)}>{g==='again'?'Missed · 10 min':g==='hard'?'Unsure · 1 day':'Recalled'}</button>)}</div></>}<button className="text-link" onClick={()=>setActive(false)}>Pause drill</button></>:
+ current?<><p>{answers.length+1} of {keys.length} · {current.p.title}</p><h3>{current.q.question}</h3>{!reveal?<button className="button primary" onClick={()=>setReveal(true)}>Reveal answer</button>:<><p><LocalText p={current.p} text={current.q.answer}/></p><SourceLine p={current.p} ids={current.q.sourceIds}/><div className="grade-actions">{(['again','hard','good'] as const).map(g=><button className="button secondary" key={g} onClick={()=>grade(g)}>{g==='again'?'Missed · 10 min':g==='hard'?'Unsure · 1 day':'Recalled'}</button>)}</div></>}<button className="text-link" onClick={()=>setActive(false)}>Pause drill</button></>:
  <p>No questions are available for this deck. Open a manual’s Q&A to keep revising.</p>}
  </section>;
 }

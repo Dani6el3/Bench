@@ -1,4 +1,5 @@
 import { StudyExtras } from '../components/StudyExtras';
+import { LocalText } from '../components/LocalConfirmation';
 import { DailyDrill } from "../components/DailyDrill";
 import { completeLearning } from "../lib/learning";
 import { useState } from "react";
@@ -54,7 +55,7 @@ export function Study() {
               <h1>{card.q.question}</h1>
               {reveal ? (
                 <div className="quiz-answer">
-                  <p>{card.q.answer}</p>
+                  <p><LocalText p={card.p} text={card.q.answer}/></p>
                   <SourceLine p={card.p} ids={card.q.sourceIds} />
                   <a className="text-link" href={`#/p/${card.p.id}/qa`}>
                     Read in manual

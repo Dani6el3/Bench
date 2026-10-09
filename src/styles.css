@@ -1,4 +1,24 @@
 @import "tailwindcss";
+
+/* Recent reading replaces the full catalogue on Home. */
+.recent-manuals { margin-top: 32px; }
+.recent-manual-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0; margin: 16px 0 0; list-style: none; }
+.recent-manual-list li { min-width: 0; }
+.recent-manual-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 100%; min-height: 104px; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent, var(--brand)); border-radius: 16px; background: var(--surface); }
+.recent-manual-card:hover { background: var(--raised); }
+.recent-manual-card svg { flex-shrink: 0; }
+.recent-manual-copy { display: grid; gap: 6px; min-width: 0; }
+.recent-manual-copy strong { font-size: 1.05rem; line-height: 1.4; overflow-wrap: anywhere; }
+.recent-manual-copy .eyebrow { margin: 0; }
+.recent-manual-empty { padding: 24px; border: 1px dashed var(--line); border-radius: 16px; color: var(--muted); }
+.equation-card { display: block; max-width: 100%; margin: 16px 0; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--raised); color: var(--ink); }
+.equation-heading { display: block; font-size: .8rem; font-weight: 650; color: var(--muted); margin-bottom: 12px; }
+.equation-scroll { display: block; overflow-x: auto; max-width: 100%; padding: 8px 2px 16px; }
+.equation-scroll math { width: max-content; min-width: 100%; font-size: 1.15rem; line-height: 1.7; text-align: left; }
+.equation-scroll mtext { font-family: var(--font-sans); font-size: .9em; }
+.equation-toggle { display: inline-flex; align-items: center; min-height: 48px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: .9rem; }
+.equation-words:not([hidden]) { display: block; margin-top: 12px; font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+@media (max-width: 767px) { .recent-manual-list { grid-template-columns: 1fr; } .recent-manual-card { padding: 16px; } }
 @theme {
   --font-sans:
     system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;

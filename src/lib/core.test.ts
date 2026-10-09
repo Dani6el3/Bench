@@ -11,6 +11,38 @@ import {
 } from "./core";
 import { procedureSchema } from "../content/schema";
 import { adaptManual } from "../content/adapt-manual";
+import { recentManuals } from './recent-manuals';
+import { equations, splitEquations } from './equations';
+import { readdirSync } from 'node:fs';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { MathText } from '../components/MathText';
+test('formula markup renders fractions, exponents, accessible wording and escaped prose', () => {
+  const html = renderToStaticMarkup(createElement(MathText, { text:'INR = (patient PT ÷ mean normal PT)^ISI. <script>Example</script>' }));
+  assert.ok(html.includes('<mfrac>'));
+  assert.ok(html.includes('<msup>'));
+  assert.ok(html.includes('aria-expanded="false"'));
+  assert.ok(html.includes('raised to (ISI)'));
+  assert.ok(html.includes('&lt;script&gt;Example&lt;/script&gt;'));
+  assert.ok(!html.includes('<script>'));
+});
+test('recent manuals are unique, newest first, capped at five and ignore removed manuals', () => {
+  const manuals = ['a','b','c','d','e','f'].map(id => ({ id }));
+  assert.deepEqual(recentManuals(manuals, { a:1, b:2, c:3, d:4, e:5, f:6, removed:100 }, { id:'a', at:9 }).map(p => p.id), ['a','f','e','d','c']);
+  assert.deepEqual(recentManuals(manuals, {}, null), []);
+  assert.deepEqual(recentManuals(manuals, { b:NaN }, { id:'a', at:9 }).map(p => p.id), ['a']);
+});
+test('equation presentation preserves the exact source, examples and surrounding cautions', () => {
+  const texts = readdirSync('src/content/procedures').filter(f => f.endsWith('.json')).map(f => readFileSync(`src/content/procedures/${f}`, 'utf8')).join('\n');
+  for (const equation of equations) {
+    if (!equation.source.includes('C₁')) assert.ok(texts.includes(equation.source), `Unmatched formula: ${equation.source}`);
+    const original = `Confirm units. ${equation.source}. Example: 0.30 is not 30. Follow the SOP.`;
+    const parts = splitEquations(original);
+    assert.ok(parts.some(p => typeof p !== 'string'));
+    assert.equal(parts.map(p => typeof p === 'string' ? p : p.source).join(''), original);
+  }
+  assert.deepEqual(splitEquations('GNB = Gram-negative Bacilli; unknown x = y/2.'), ['GNB = Gram-negative Bacilli; unknown x = y/2.']);
+});
 test("Phlebotomy authoring content reaches native manual, search, steps and study without losing blocks", () => {
   const p = adaptManual(
     JSON.parse(readFileSync("content/procedures/venipuncture.json", "utf8")),

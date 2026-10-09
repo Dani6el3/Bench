@@ -1,4 +1,5 @@
 import type { Procedure } from '../content/schema';
+import { MathText } from './MathText';
 import { useStore } from '../lib/store';
 import { fieldsFor, readConfirmation } from '../lib/local-fields';
 export function LocalProgress({p}:{p:Procedure}) {
@@ -10,7 +11,7 @@ export function LocalProgress({p}:{p:Procedure}) {
 export function LocalText({p,text}:{p:Procedure;text:string}) {
  useStore();
  return <>{text.split(/(\[CONFIRM AT BENCH[^\]]*\])/g).map((part,i)=>{
- if(!part.startsWith('[CONFIRM AT BENCH')) return part;
+ if(!part.startsWith('[CONFIRM AT BENCH')) return <MathText key={i} text={part}/>;
  const label=part.replace(/^\[CONFIRM AT BENCH:?\s*/,'').replace(/\]$/,'');
  const field=fieldsFor(p).find(f=>f.label===label);
  const record=field?readConfirmation(p.id,field.id):null;

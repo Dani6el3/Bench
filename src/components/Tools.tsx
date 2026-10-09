@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { dilution } from "../lib/core";
 import { Sheet, Notice } from "./UI";
+import { MathText } from './MathText';
 export function Tools({ onClose }: { onClose: () => void }) {
   const [values, setValues] = useState(["", "", ""]);
   const [unit, setUnit] = useState("mL");
@@ -11,7 +12,9 @@ export function Tools({ onClose }: { onClose: () => void }) {
         Arithmetic only. Concentrations must use the same units. Final volume
         must use the selected volume unit.
       </p>
-      <div className="formula mono">C₁ × V₁ = C₂ × V₂</div>
+      <MathText text="C₁ × V₁ = C₂ × V₂"/>
+      <MathText text="V₁ = (C₂ × V₂) ÷ C₁"/>
+      <p className="small muted">C₁ = stock concentration · C₂ = target concentration · V₁ = stock volume to take · V₂ = final volume.</p>
       {[
         "Stock concentration (C₁)",
         "Target concentration (C₂)",

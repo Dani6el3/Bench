@@ -5,7 +5,7 @@ import { benches, departments } from "../content/catalogue";
 import { useStore } from "../lib/store";
 import { Icon } from "../components/UI";
 import type { IconName } from "../components/UI";
-import { ManualCard } from "./Library";
+import { recentManuals } from "../lib/recent-manuals";
 import { Greeting } from "../components/Account";
 
 export function Home({ openTools }: { openTools: () => void }) {
@@ -25,6 +25,7 @@ export function Home({ openTools }: { openTools: () => void }) {
     ? Math.round(((sectionIndex + 1) / last.sections.length) * 100)
     : 0;
   const recent = state.recentSearches.slice(0, 3);
+  const readingHistory = recentManuals(procedures, state.viewed, state.last);
   const searchLink = (q: string) => `#/search?q=${encodeURIComponent(q)}`;
   const pinnedRow = pinned && (
     <a
@@ -243,17 +244,20 @@ export function Home({ openTools }: { openTools: () => void }) {
         </a>
       </div>
       <BenchProgressList />
-      <div className="section-heading">
-        <h2>Your manual library</h2>
-        <span className="small muted">
-          {procedures.length} educational manuals
-        </span>
-      </div>
-      <div className="manual-grid">
-        {procedures.map((p) => (
-          <ManualCard key={p.id} p={p} />
-        ))}
-      </div>
+      <section aria-labelledby="recent-manuals-heading" className="recent-manuals">
+        <div className="section-heading">
+          <h2 id="recent-manuals-heading">Recently read</h2>
+          <a className="text-link" href="#/benches">All benches <Icon name="next" size={16}/></a>
+        </div>
+        {readingHistory.length ? <ol className="recent-manual-list">{readingHistory.map(p => {
+          const b = benches.find(b => b.id === p.benchId);
+          const resume = p.id === state.last?.id ? p.sections.find(s => s.id === state.last?.section) : undefined;
+          return <li key={p.id}><a className={`recent-manual-card ${b?.department.accent || "moss"}`} href={`#/p/${p.id}${resume ? `/${resume.id}` : ""}`}>
+            <span className="recent-manual-copy"><span className="eyebrow">{b?.name}</span><strong>{p.title}</strong><span className="small muted">{resume ? `Continue · ${resume.title}` : "Open manual"}</span></span>
+            <Icon name="chevron" size={20}/>
+          </a></li>;
+        })}</ol> : <div className="recent-manual-empty"><Icon name="clock"/><p>Your last five manuals will appear here as you read.</p><a className="text-link" href="#/benches">Explore your benches <Icon name="next" size={16}/></a></div>}
+      </section>
     </div>
   );
 }
